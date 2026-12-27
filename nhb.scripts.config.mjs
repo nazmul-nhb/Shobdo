@@ -1,6 +1,6 @@
 // @ts-check
 
-import { defineScriptConfig, expressMongooseZodTemplate } from "nhb-scripts";
+import { defineScriptConfig } from "nhb-scripts";
 
 export default defineScriptConfig({
 	format: {

@@ -12,3 +12,5 @@ Thumbs.db
 
 # Note: We intentionally keep the 'dist' folder in version control
 # because this repository serves as a dataset distribution point.
+
+.estimator

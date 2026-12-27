@@ -1,10 +1,12 @@
 {
   "name": "project-shobdo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
   "main": "index.js",
   "scripts": {
-    "build": "node scripts/build.js"
+    "build": "node scripts/build-mdx.mjs",
+    "process": "node scripts/index.mjs",
+    "commit": "nhb-commit"
   },
   "keywords": [
     "bengali",
@@ -13,9 +15,17 @@
     "nlp",
     "lexicon"
   ],
-  "author": "Iseer",
+  "author": {
+    "name": "Nazmul Hassan"
+  },
   "license": "CC-BY-SA-4.0",
   "devDependencies": {
-    "better-sqlite3": "^11.5.0"
+    "@biomejs/biome": "^2.6.12",
+    "better-sqlite3": "^11.5.0",
+    "nhb-scripts": "^1.9.2"
+  },
+  "dependencies": {
+    "chronos-date": "^2.8.14",
+    "toolbox-x": "^2.10.0"
   }
 }

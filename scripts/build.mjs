@@ -3,7 +3,9 @@
 
 import fsp from "node:fs/promises";
 import path from "node:path";
+import { setImmediate } from "node:timers/promises";
 import { estimator } from "nhb-scripts";
+import { Stylog } from "toolbox-x/stylog";
 import { DIST_DIR, DIST_SUBDIRS, green, red } from "./constants.mjs";
 import {
 	ensureDir,
@@ -13,13 +15,13 @@ import {
 	loadDictionary,
 	toSqlValue,
 } from "./utils.mjs";
-import { Stylog } from "toolbox-x/stylog";
 
 /**
  * Writes the minified JSON distribution file.
  * @param {Array<Word>} dictionary
  */
 async function buildMinJson(dictionary) {
+	await setImmediate();
 	await fsp.writeFile(
 		path.join(DIST_DIR, "json", "dictionary.min.json"),
 		JSON.stringify(dictionary),
@@ -32,6 +34,7 @@ async function buildMinJson(dictionary) {
  * @param {Array<Word>} dictionary
  */
 async function buildCsv(dictionary) {
+	await setImmediate();
 	const csvHeader = [
 		"word",
 		"pronunciation",
@@ -71,6 +74,7 @@ async function buildCsv(dictionary) {
  * @param {Array<Word>} dictionary
  */
 async function buildXml(dictionary) {
+	await setImmediate();
 	const chunks = [
 		`<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
@@ -135,6 +139,7 @@ async function buildXml(dictionary) {
  * @param {Array<Word>} dictionary
  */
 async function buildSql(dictionary) {
+	await setImmediate();
 	const chunks = [
 		`CREATE TABLE entries (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -209,6 +214,7 @@ async function main() {
 			loadDictionary(),
 			green.toANSI("Loading dictionary"),
 		);
+
 		green.log(`✓ Loaded ${dictionary.length} entries.`);
 
 		await estimator(

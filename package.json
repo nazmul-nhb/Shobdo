@@ -1,6 +1,6 @@
 {
   "name": "project-shobdo",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
   "main": "scripts/index.mjs",
   "type": "module",
@@ -18,16 +18,15 @@
     "lexicon"
   ],
   "author": {
-    "name": "Nazmul Hassan"
+    "name": "Nazmul Hassan",
+    "email": "nazmulnhb@gmail.com",
+    "url": "https://nazmul-nhb.vercel.app"
   },
   "license": "CC-BY-SA-4.0",
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "better-sqlite3": "^13.2.0",
-    "nhb-scripts": "^1.9.2"
-  },
-  "dependencies": {
-    "chronos-date": "^2.8.14",
+    "nhb-scripts": "^1.9.2",
     "toolbox-x": "^2.10.0"
   }
 }

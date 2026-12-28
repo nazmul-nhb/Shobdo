@@ -1,63 +1,24 @@
 // @ts-check
-import "./index.d.ts";
+/// <reference path="./index.d.ts" />
 
 import { execFile } from "node:child_process";
 import { once } from "node:events";
 import fs from "node:fs";
-import fsp from "node:fs/promises";
-import os from "node:os";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { estimator } from "nhb-scripts";
-import { isString } from "toolbox-x/guards";
-import { Stylog } from "toolbox-x/stylog";
+import {
+	DESC_FILE,
+	green,
+	MDX_DIR,
+	OUT_MDX,
+	OUT_TXT,
+	red,
+	TITLE_FILE,
+	VENV_MDICT,
+} from "./constants.mjs";
+import { ensureDir, escapeHtml, hasText, loadDictionary } from "./utils.mjs";
 
 const execFileAsync = promisify(execFile);
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT_DIR = path.resolve(__dirname, "..");
-const SOURCE_FILE = path.join(ROOT_DIR, "data", "dictionary.json");
-const OUT_DIR = path.join(ROOT_DIR, "dist", "mdx");
-const OUT_TXT = path.join(OUT_DIR, "shobdo.txt");
-const OUT_MDX = path.join(OUT_DIR, "Shobdo Bangla Dictionary.mdx");
-const TITLE_FILE = path.join(OUT_DIR, "title.html");
-const DESC_FILE = path.join(OUT_DIR, "description.html");
-const VENV_MDICT = path.join(
-	os.homedir(),
-	".venvs",
-	"mdict-utils",
-	"bin",
-	"mdict",
-);
-
-/**
- * @import { Uncertain } from 'toolbox-x/types'
- */
-
-/**
- * Escapes HTML special characters and collapses internal newlines.
- * @param {string} value
- * @returns {string}
- */
-function escapeHtml(value) {
-	return String(value)
-		.replace(/&/g, "&amp;")
-		.replace(/</g, "&lt;")
-		.replace(/>/g, "&gt;")
-		.replace(/"/g, "&quot;")
-		.replace(/'/g, "&#39;")
-		.replace(/\r?\n+/g, " ");
-}
-
-/**
- * Checks whether a nullable string has non-whitespace content.
- * @param {Uncertain<string>} value
- * @returns {value is string}
- */
-function hasText(value) {
-	return isString(value) && value.trim().length > 0;
-}
 
 /**
  * Renders a single dictionary entry into MDict-compatible HTML.
@@ -147,7 +108,7 @@ function renderEntryHtml(entry) {
 			);
 			if (hasSrc) {
 				parts.push(
-					`<span class="shobdo-etym-src">${escapeHtml(entry?.etymology?.source_language?.trim() || "")}</span>`,
+					`<span class="shobdo-etym-src">${escapeHtml(entry.etymology.source_language?.trim() || "")}</span>`,
 				);
 			}
 			if (hasDeriv) {
@@ -166,12 +127,14 @@ function renderEntryHtml(entry) {
 	return parts.join("");
 }
 
+/**
+ * Generates the MDict source text file from the dictionary JSON.
+ * @returns {Promise<number>}
+ */
 async function buildMdxTxt() {
 	try {
-		await fsp.mkdir(OUT_DIR, { recursive: true });
-		const raw = await fsp.readFile(SOURCE_FILE, "utf8");
-		/** @type {Array<Word>} */
-		const dictionary = JSON.parse(raw);
+		await ensureDir(MDX_DIR);
+		const dictionary = await loadDictionary();
 		const stream = fs.createWriteStream(OUT_TXT, { encoding: "utf8" });
 
 		let count = 0;
@@ -192,14 +155,17 @@ async function buildMdxTxt() {
 
 		return count;
 	} catch (error) {
-		Stylog.ansi16("redBright").log(error);
+		red.log(error);
 		throw error;
 	}
 }
 
+/**
+ * Packs the generated MDict source text file into an `.mdx` archive.
+ * @returns {Promise<void>}
+ */
 async function packMdx() {
 	const mdictBin = fs.existsSync(VENV_MDICT) ? VENV_MDICT : "mdict";
-
 	try {
 		await execFileAsync(
 			mdictBin,
@@ -215,19 +181,16 @@ async function packMdx() {
 			{ maxBuffer: 10 * 1024 * 1024 },
 		);
 	} catch (error) {
-		Stylog.ansi16("redBright").log(error);
+		red.log(error);
 		throw error;
 	}
 }
-
-const green = Stylog.ansi16("greenBright");
 
 async function main() {
 	const count = await estimator(
 		buildMdxTxt(),
 		green.toANSI("Generating MDX Text File"),
 	);
-
 	green.log(`✓ Generated ${OUT_TXT} with ${count} entries.`);
 
 	await estimator(packMdx(), green.toANSI("Packing MDX Dictionary"));

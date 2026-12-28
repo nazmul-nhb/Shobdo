@@ -1,96 +1,78 @@
 // @ts-check
-import "./index";
+/// <reference path="./index.d.ts" />
 
-import fs from "node:fs";
+import fsp from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { estimator } from "nhb-scripts";
+import { DIST_DIR, DIST_SUBDIRS, green, red } from "./constants.mjs";
+import {
+	ensureDir,
+	escapeCsv,
+	escapeXml,
+	hasText,
+	loadDictionary,
+	toSqlValue,
+} from "./utils.mjs";
+import { Stylog } from "toolbox-x/stylog";
 
 /**
- * @import { Uncertain } from 'toolbox-x/types'
+ * Writes the minified JSON distribution file.
+ * @param {Array<Word>} dictionary
  */
-
-// Configuration
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT_DIR = path.resolve(__dirname, "..");
-const SOURCE_FILE = path.join(ROOT_DIR, "data", "dictionary.json");
-const DIST_DIR = path.join(ROOT_DIR, "dist");
-
-// Ensure dist directories exist
-["json", "csv", "xml", "sql"].forEach((dir) => {
-	const fullPath = path.join(DIST_DIR, dir);
-	if (!fs.existsSync(fullPath)) {
-		fs.mkdirSync(fullPath, { recursive: true });
-	}
-});
-
-// Load Dictionary
-console.log("Loading dictionary...");
-const rawData = fs.readFileSync(SOURCE_FILE, "utf8");
-/** @type {Array<Word>} */
-const dictionary = JSON.parse(rawData);
-console.log(`Loaded ${dictionary.length} entries.`);
-
-// 1. JSON Minification
-console.log("Generating Minified JSON...");
-fs.writeFileSync(
-	path.join(DIST_DIR, "json", "dictionary.min.json"),
-	JSON.stringify(dictionary),
-);
-
-// 2. CSV Export
-console.log("Generating CSV...");
-const csvHeader = [
-	"word",
-	"pronunciation",
-	"part_of_speech",
-	"meanings",
-	"english_translation",
-	"examples",
-	"etymology_source",
-	"etymology_derivation",
-];
-const csvRows = [csvHeader.join(",")];
-
-dictionary.forEach((entry) => {
-	const row = [
-		escapeCsv(entry.word),
-		escapeCsv(entry.pronunciation),
-		escapeCsv(entry.part_of_speech),
-		escapeCsv((entry.meanings || []).join(" | ")),
-		escapeCsv(entry.english_translation),
-		escapeCsv((entry.examples || []).join(" | ")),
-		escapeCsv(entry.etymology?.source_language || ""),
-		escapeCsv(entry.etymology?.derivation || ""),
-	];
-	csvRows.push(row.join(","));
-});
-
-fs.writeFileSync(
-	path.join(DIST_DIR, "csv", "dictionary.csv"),
-	csvRows.join("\n"),
-);
-
-/**
- *
- * @param {Uncertain<string>} str
- * @returns
- */
-function escapeCsv(str) {
-	if (!str) return "";
-	const stringified = String(str).replace(/"/g, '""'); // Escape double quotes
-	if (
-		stringified.includes(",") ||
-		stringified.includes('"') ||
-		stringified.includes("\n")
-	) {
-		return `"${stringified}"`;
-	}
-	return stringified;
+async function buildMinJson(dictionary) {
+	await fsp.writeFile(
+		path.join(DIST_DIR, "json", "dictionary.min.json"),
+		JSON.stringify(dictionary),
+		"utf8",
+	);
 }
 
-// 3. TEI-XML Export (Strict)
-console.log("Generating TEI XML...");
-let xml = `<?xml version="1.0" encoding="UTF-8"?>
+/**
+ * Writes the CSV distribution file.
+ * @param {Array<Word>} dictionary
+ */
+async function buildCsv(dictionary) {
+	const csvHeader = [
+		"word",
+		"pronunciation",
+		"part_of_speech",
+		"meanings",
+		"english_translation",
+		"examples",
+		"etymology_source",
+		"etymology_derivation",
+	];
+	const csvRows = [csvHeader.join(",")];
+
+	for (const entry of dictionary) {
+		csvRows.push(
+			[
+				escapeCsv(entry.word),
+				escapeCsv(entry.pronunciation),
+				escapeCsv(entry.part_of_speech),
+				escapeCsv((entry.meanings || []).join(" | ")),
+				escapeCsv(entry.english_translation),
+				escapeCsv((entry.examples || []).join(" | ")),
+				escapeCsv(entry.etymology?.source_language),
+				escapeCsv(entry.etymology?.derivation),
+			].join(","),
+		);
+	}
+
+	await fsp.writeFile(
+		path.join(DIST_DIR, "csv", "dictionary.csv"),
+		csvRows.join("\n"),
+		"utf8",
+	);
+}
+
+/**
+ * Writes the TEI-XML distribution file.
+ * @param {Array<Word>} dictionary
+ */
+async function buildXml(dictionary) {
+	const chunks = [
+		`<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -106,63 +88,55 @@ let xml = `<?xml version="1.0" encoding="UTF-8"?>
     </fileDesc>
   </teiHeader>
   <text>
-    <body>`;
+    <body>`,
+	];
 
-dictionary.forEach((entry, index) => {
-	xml += `
+	dictionary.forEach((entry, index) => {
+		const hasEtymSrc = hasText(entry.etymology?.source_language);
+		const hasEtymDeriv = hasText(entry.etymology?.derivation);
+		const hasEtym = hasEtymSrc || hasEtymDeriv;
+
+		chunks.push(`
       <entry xml:id="entry_${index}">
         <form>
           <orth>${escapeXml(entry.word)}</orth>
-          ${entry.pronunciation ? `<pron>${escapeXml(entry.pronunciation)}</pron>` : ""}
+          ${hasText(entry.pronunciation) ? `<pron>${escapeXml(entry.pronunciation)}</pron>` : ""}
         </form>
-        <gramGrp>
+        ${
+					hasText(entry.part_of_speech)
+						? `<gramGrp>
           <pos>${escapeXml(entry.part_of_speech)}</pos>
-        </gramGrp>
+        </gramGrp>`
+						: ""
+				}
         <sense>
           ${(entry.meanings || []).map((m) => `<def>${escapeXml(m)}</def>`).join("\n          ")}
-          ${entry.english_translation ? `<cit type="translation" xml:lang="en"><quote>${escapeXml(entry.english_translation)}</quote></cit>` : ""}
+          ${hasText(entry.english_translation) ? `<cit type="translation" xml:lang="en"><quote>${escapeXml(entry.english_translation)}</quote></cit>` : ""}
           ${(entry.examples || []).map((ex) => `<cit type="example"><quote>${escapeXml(ex)}</quote></cit>`).join("\n          ")}
         </sense>
-        ${entry.etymology ? `<etym>${entry.etymology.source_language ? `<lang>${escapeXml(entry.etymology.source_language)}</lang>` : ""}${escapeXml(entry.etymology.derivation || "")}</etym>` : ""}
-      </entry>`;
-});
+        ${hasEtym ? `<etym>${hasEtymSrc ? `<lang>${escapeXml(entry.etymology?.source_language)}</lang>` : ""}${hasEtymDeriv ? escapeXml(entry.etymology?.derivation) : ""}</etym>` : ""}
+      </entry>`);
+	});
 
-xml += `
+	chunks.push(`
     </body>
   </text>
-</TEI>`;
+</TEI>`);
 
-fs.writeFileSync(path.join(DIST_DIR, "xml", "dictionary.xml"), xml);
-
-/**
- * @param {Uncertain<string>} unsafe
- */
-function escapeXml(unsafe) {
-	if (!unsafe) return "";
-
-	return unsafe.replace(/[<>&'"]/g, (c) => {
-		switch (c) {
-			case "<":
-				return "&lt;";
-			case ">":
-				return "&gt;";
-			case "&":
-				return "&amp;";
-			case "'":
-				return "&apos;";
-			case '"':
-				return "&quot;";
-
-			default:
-				return c;
-		}
-	});
+	await fsp.writeFile(
+		path.join(DIST_DIR, "xml", "dictionary.xml"),
+		chunks.join(""),
+		"utf8",
+	);
 }
 
-// 4. SQL Export (SQLite Compatible Dump)
-console.log("Generating SQL Dump...");
-let sql = `
-CREATE TABLE entries (
+/**
+ * Writes the SQLite-compatible SQL dump file.
+ * @param {Array<Word>} dictionary
+ */
+async function buildSql(dictionary) {
+	const chunks = [
+		`CREATE TABLE entries (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   word TEXT NOT NULL,
   pronunciation TEXT,
@@ -187,40 +161,70 @@ CREATE TABLE examples (
 );
 
 BEGIN TRANSACTION;
-`;
+`,
+	];
 
-dictionary.forEach((entry, index) => {
-	const entryId = index + 1;
-	const word = escapeSql(entry.word);
-	const pron = escapeSql(entry.pronunciation);
-	const pos = escapeSql(entry.part_of_speech);
-	const eng = escapeSql(entry.english_translation);
-	const etymSrc = escapeSql(entry.etymology?.source_language);
-	const etymDer = escapeSql(entry.etymology?.derivation);
+	dictionary.forEach((entry, index) => {
+		const entryId = index + 1;
+		const word = toSqlValue(entry.word);
+		const pron = toSqlValue(entry.pronunciation);
+		const pos = toSqlValue(entry.part_of_speech);
+		const eng = toSqlValue(entry.english_translation);
+		const etymSrc = toSqlValue(entry.etymology?.source_language);
+		const etymDer = toSqlValue(entry.etymology?.derivation);
 
-	sql += `INSERT INTO entries (id, word, pronunciation, part_of_speech, english_translation, etymology_source, etymology_derivation) VALUES (${entryId}, '${word}', '${pron}', '${pos}', '${eng}', '${etymSrc}', '${etymDer}');\n`;
+		chunks.push(
+			`INSERT INTO entries (id, word, pronunciation, part_of_speech, english_translation, etymology_source, etymology_derivation) VALUES (${entryId}, ${word}, ${pron}, ${pos}, ${eng}, ${etymSrc}, ${etymDer});\n`,
+		);
 
-	(entry.meanings || []).forEach((m) => {
-		sql += `INSERT INTO meanings (entry_id, meaning) VALUES (${entryId}, '${escapeSql(m)}');\n`;
+		for (const m of entry.meanings || []) {
+			chunks.push(
+				`INSERT INTO meanings (entry_id, meaning) VALUES (${entryId}, ${toSqlValue(m)});\n`,
+			);
+		}
+
+		for (const ex of entry.examples || []) {
+			chunks.push(
+				`INSERT INTO examples (entry_id, example) VALUES (${entryId}, ${toSqlValue(ex)});\n`,
+			);
+		}
 	});
 
-	(entry.examples || []).forEach((ex) => {
-		sql += `INSERT INTO examples (entry_id, example) VALUES (${entryId}, '${escapeSql(ex)}');\n`;
-	});
-});
+	chunks.push("COMMIT;\n");
 
-sql += "COMMIT;";
-
-fs.writeFileSync(path.join(DIST_DIR, "sql", "dictionary.sql"), sql);
-
-/**
- *
- * @param {Uncertain<string>} str
- * @returns
- */
-function escapeSql(str) {
-	if (!str) return "";
-	return str.replace(/'/g, "''");
+	await fsp.writeFile(
+		path.join(DIST_DIR, "sql", "dictionary.sql"),
+		chunks.join(""),
+		"utf8",
+	);
 }
 
-console.log("Build complete! Check dist/ folder.");
+async function main() {
+	try {
+		await Promise.all(
+			DIST_SUBDIRS.map((dir) => ensureDir(path.join(DIST_DIR, dir))),
+		);
+
+		const dictionary = await estimator(
+			loadDictionary(),
+			green.toANSI("Loading dictionary"),
+		);
+		green.log(`✓ Loaded ${dictionary.length} entries.`);
+
+		await estimator(
+			Promise.all([
+				buildMinJson(dictionary),
+				buildCsv(dictionary),
+				buildXml(dictionary),
+				buildSql(dictionary),
+			]),
+			green.toANSI("Generating JSON, CSV, XML, and SQL exports"),
+		);
+		green.log(`✓ Build complete! Check ${Stylog.bold.toANSI("dist/")} folder.`);
+	} catch (error) {
+		red.log(error);
+		throw error;
+	}
+}
+
+main().catch(console.dir);

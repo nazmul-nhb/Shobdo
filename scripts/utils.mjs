@@ -3,7 +3,12 @@
 
 import fsp from "node:fs/promises";
 import { isString } from "toolbox-x/guards";
-import { SOURCE_FILE } from "./constants.mjs";
+import {
+	banglaAlphabet,
+	englishAlphabet,
+	SOURCE_FILE,
+	sampleUrls,
+} from "./constants.mjs";
 
 /**
  * @import { Uncertain } from "toolbox-x/types";
@@ -99,4 +104,17 @@ export function escapeCsv(value) {
 export function toSqlValue(value) {
 	if (!hasText(value)) return "NULL";
 	return `'${String(value).replace(/'/g, "''")}'`;
+}
+
+/**
+ *
+ * @param {keyof (typeof sampleUrls)} type
+ * @returns {Array<string>}
+ */
+export function buildUrls(type) {
+	const baseUrl = sampleUrls[type];
+
+	const alphabets = type.startsWith("bn") ? banglaAlphabet : englishAlphabet;
+
+	return alphabets.map((letter) => baseUrl.concat(`?alp=${letter}&page=1`));
 }

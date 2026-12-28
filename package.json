@@ -1,6 +1,6 @@
 {
   "name": "project-shobdo",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
   "main": "scripts/index.mjs",
   "type": "module",

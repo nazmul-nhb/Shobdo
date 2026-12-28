@@ -44,5 +44,5 @@
 	});
 })();
 
-// mdict --title dist/mdx/title.html --description dist/mdx/description.html -a dist/mdx/shobdo.txt "dist/mdx/Shobod Bangla Dictionary.mdx"
-// mdict -q "অভিধান" "dist/mdx/Shobod Bangla Dictionary.mdx"
+// mdict --title dist/mdx/title.html --description dist/mdx/description.html -a dist/mdx/shobdo.txt "dist/mdx/Shobdo Bangla Dictionary.mdx"
+// mdict -q "অভিধান" "dist/mdx/Shobdo Bangla Dictionary.mdx"

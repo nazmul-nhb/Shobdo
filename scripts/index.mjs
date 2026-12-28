@@ -1,4 +1,5 @@
 // @ts-check
+import "./index.d.ts";
 
 import dict from "../data/dictionary.json" with { type: "json" };
 

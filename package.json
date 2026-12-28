@@ -1,10 +1,12 @@
 {
   "name": "project-shobdo",
-  "version": "1.1.1",
+  "version": "2.0.0",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
-  "main": "index.js",
+  "main": "scripts/index.mjs",
+  "type": "module",
   "scripts": {
     "build": "node scripts/build-mdx.mjs",
+    "build:others": "node scripts/build.mjs",
     "process": "node scripts/index.mjs",
     "commit": "nhb-commit"
   },

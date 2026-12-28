@@ -1,13 +1,39 @@
 // @ts-check
+import "./index.d.ts";
+
+import { execFile } from "node:child_process";
+import { once } from "node:events";
 import fs from "node:fs";
+import fsp from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
+import { estimator } from "nhb-scripts";
+import { isString } from "toolbox-x/guards";
+import { Stylog } from "toolbox-x/stylog";
+
+const execFileAsync = promisify(execFile);
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
 const SOURCE_FILE = path.join(ROOT_DIR, "data", "dictionary.json");
 const OUT_DIR = path.join(ROOT_DIR, "dist", "mdx");
 const OUT_TXT = path.join(OUT_DIR, "shobdo.txt");
+const OUT_MDX = path.join(OUT_DIR, "Shobdo Bangla Dictionary.mdx");
+const TITLE_FILE = path.join(OUT_DIR, "title.html");
+const DESC_FILE = path.join(OUT_DIR, "description.html");
+const VENV_MDICT = path.join(
+	os.homedir(),
+	".venvs",
+	"mdict-utils",
+	"bin",
+	"mdict",
+);
+
+/**
+ * @import { Uncertain } from 'toolbox-x/types'
+ */
 
 /**
  * Escapes HTML special characters and collapses internal newlines.
@@ -26,11 +52,11 @@ function escapeHtml(value) {
 
 /**
  * Checks whether a nullable string has non-whitespace content.
- * @param {string | null | undefined} value
+ * @param {Uncertain<string>} value
  * @returns {value is string}
  */
 function hasText(value) {
-	return typeof value === "string" && value.trim().length > 0;
+	return isString(value) && value.trim().length > 0;
 }
 
 /**
@@ -140,24 +166,72 @@ function renderEntryHtml(entry) {
 	return parts.join("");
 }
 
-function buildMdxTxt() {
-	fs.mkdirSync(OUT_DIR, { recursive: true });
-	/** @type {Array<Word>} */
-	const dictionary = JSON.parse(fs.readFileSync(SOURCE_FILE, "utf8"));
-	const stream = fs.createWriteStream(OUT_TXT, { encoding: "utf8" });
+async function buildMdxTxt() {
+	try {
+		await fsp.mkdir(OUT_DIR, { recursive: true });
+		const raw = await fsp.readFile(SOURCE_FILE, "utf8");
+		/** @type {Array<Word>} */
+		const dictionary = JSON.parse(raw);
+		const stream = fs.createWriteStream(OUT_TXT, { encoding: "utf8" });
 
-	let count = 0;
-	for (const entry of dictionary) {
-		if (!hasText(entry.word)) continue;
-		const headword = entry.word.trim().replace(/\r?\n+/g, " ");
-		const html = renderEntryHtml(entry);
-		stream.write(`${headword}\n${html}\n</>\n`);
-		count++;
+		let count = 0;
+		for (const entry of dictionary) {
+			if (!hasText(entry.word)) continue;
+			const headword = entry.word.trim().replace(/\r?\n+/g, " ");
+			const html = renderEntryHtml(entry);
+			if (!stream.write(`${headword}\n${html}\n</>\n`)) {
+				await once(stream, "drain");
+			}
+			count++;
+		}
+
+		await new Promise((resolve, reject) => {
+			stream.once("error", reject);
+			stream.end(resolve);
+		});
+
+		return count;
+	} catch (error) {
+		Stylog.ansi16("redBright").log(error);
+		throw error;
 	}
-
-	stream.end(() => {
-		console.log(`Generated ${OUT_TXT} with ${count} entries.`);
-	});
 }
 
-buildMdxTxt();
+async function packMdx() {
+	const mdictBin = fs.existsSync(VENV_MDICT) ? VENV_MDICT : "mdict";
+
+	try {
+		await execFileAsync(
+			mdictBin,
+			[
+				"--title",
+				TITLE_FILE,
+				"--description",
+				DESC_FILE,
+				"-a",
+				OUT_TXT,
+				OUT_MDX,
+			],
+			{ maxBuffer: 10 * 1024 * 1024 },
+		);
+	} catch (error) {
+		Stylog.ansi16("redBright").log(error);
+		throw error;
+	}
+}
+
+const green = Stylog.ansi16("greenBright");
+
+async function main() {
+	const count = await estimator(
+		buildMdxTxt(),
+		green.toANSI("Generating MDX Text File"),
+	);
+
+	green.log(`✓ Generated ${OUT_TXT} with ${count} entries.`);
+
+	await estimator(packMdx(), green.toANSI("Packing MDX Dictionary"));
+	green.log(`✓ Packed ${OUT_MDX}`);
+}
+
+main().catch(console.dir);

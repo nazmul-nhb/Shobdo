@@ -13,10 +13,16 @@ export const DIST_DIR = path.join(ROOT_DIR, "dist");
 export const DIST_SUBDIRS = ["json", "csv", "xml", "sql"];
 
 export const MDX_DIR = path.join(DIST_DIR, "mdx");
-export const OUT_TXT = path.join(MDX_DIR, "shobdo.txt");
-export const OUT_MDX = path.join(MDX_DIR, "Shobdo Bangla Dictionary.mdx");
-export const TITLE_FILE = path.join(MDX_DIR, "title.html");
-export const DESC_FILE = path.join(MDX_DIR, "description.html");
+
+export const SHOBDO_MDX_DIR = path.join(MDX_DIR, "Shobdo");
+export const SHOBDO_TXT = path.join(SHOBDO_MDX_DIR, "shobdo.txt");
+export const SHOBDO_OUT_MDX = path.join(
+	SHOBDO_MDX_DIR,
+	"Shobdo Bangla Dictionary.mdx",
+);
+export const SHOBDO_TITLE_FILE = path.join(SHOBDO_MDX_DIR, "title.html");
+export const SHOBDO_DESC_FILE = path.join(SHOBDO_MDX_DIR, "description.html");
+
 export const VENV_MDICT = path.join(
 	os.homedir(),
 	".venvs",

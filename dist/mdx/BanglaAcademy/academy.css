@@ -1,0 +1,54 @@
+@font-face {
+	font-family: "SolaimanLipi";
+	src: url("SolaimanLipi.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+.ba-entry {
+	font-family: "SolaimanLipi", "Noto Sans Bengali", "Hind Siliguri", sans-serif;
+	font-size: 16px;
+	line-height: 1.8;
+	color: #20302a;
+	background: #fffefa;
+	border: 1px solid #dce8dd;
+	border-left: 4px solid #34745b;
+	border-radius: 10px;
+	padding: 16px 19px;
+	margin: 8px 0;
+	box-sizing: border-box;
+}
+
+.ba-entry > div {
+	white-space: normal;
+}
+
+.ba-entry .headword,
+.ba-entry .separator,
+.ba-entry .separator-2 {
+	display: inline-block;
+	font-size: 1.22em;
+	font-weight: 700;
+	color: #174f3a;
+	margin: 0 0 8px;
+}
+
+.ba-entry b,
+.ba-entry strong {
+	font-weight: 700;
+	color: #243d31;
+}
+
+.ba-entry em {
+	color: #52695c;
+}
+
+.ba-entry a {
+	color: #176b91;
+	text-decoration: underline;
+}
+
+.ba-entry .mb {
+	font-weight: 600;
+	color: #75572a;
+}

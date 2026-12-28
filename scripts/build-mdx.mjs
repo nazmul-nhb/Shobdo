@@ -1,24 +1,23 @@
 // @ts-check
 /// <reference path="./index.d.ts" />
 
-import { execFile } from "node:child_process";
 import { once } from "node:events";
 import fs from "node:fs";
-import { promisify } from "node:util";
 import { estimator } from "nhb-scripts";
 import {
-	DESC_FILE,
 	green,
-	MDX_DIR,
-	OUT_MDX,
-	OUT_TXT,
 	red,
-	TITLE_FILE,
-	VENV_MDICT,
+	SHOBDO_MDX_DIR,
+	SHOBDO_OUT_MDX,
+	SHOBDO_TXT,
 } from "./constants.mjs";
-import { ensureDir, escapeHtml, hasText, loadDictionary } from "./utils.mjs";
-
-const execFileAsync = promisify(execFile);
+import {
+	ensureDir,
+	escapeHtml,
+	hasText,
+	loadDictionary,
+	packMdx,
+} from "./utils.mjs";
 
 /**
  * Renders a single dictionary entry into MDict-compatible HTML.
@@ -133,9 +132,9 @@ function renderEntryHtml(entry) {
  */
 async function buildMdxTxt() {
 	try {
-		await ensureDir(MDX_DIR);
+		await ensureDir(SHOBDO_MDX_DIR);
 		const dictionary = await loadDictionary();
-		const stream = fs.createWriteStream(OUT_TXT, { encoding: "utf8" });
+		const stream = fs.createWriteStream(SHOBDO_TXT, { encoding: "utf8" });
 
 		let count = 0;
 		for (const entry of dictionary) {
@@ -160,41 +159,23 @@ async function buildMdxTxt() {
 	}
 }
 
-/**
- * Packs the generated MDict source text file into an `.mdx` archive.
- * @returns {Promise<void>}
- */
-async function packMdx() {
-	const mdictBin = fs.existsSync(VENV_MDICT) ? VENV_MDICT : "mdict";
-	try {
-		await execFileAsync(
-			mdictBin,
-			[
-				"--title",
-				TITLE_FILE,
-				"--description",
-				DESC_FILE,
-				"-a",
-				OUT_TXT,
-				OUT_MDX,
-			],
-			{ maxBuffer: 10 * 1024 * 1024 },
-		);
-	} catch (error) {
-		red.log(error);
-		throw error;
-	}
-}
-
 async function main() {
 	const count = await estimator(
 		buildMdxTxt(),
 		green.toANSI("Generating MDX Text File"),
 	);
-	green.log(`✓ Generated ${OUT_TXT} with ${count} entries.`);
+	green.log(`✓ Generated ${SHOBDO_TXT} with ${count} entries.`);
 
-	await estimator(packMdx(), green.toANSI("Packing MDX Dictionary"));
-	green.log(`✓ Packed ${OUT_MDX}`);
+	await estimator(
+		packMdx(
+			"Shobdo/Shobdo Bangla Dictionary.mdx",
+			"Shobdo/shobdo.txt",
+			"Shobdo/title.html",
+			"Shobdo/description.html",
+		),
+		green.toANSI("Packing MDX Dictionary"),
+	);
+	green.log(`✓ Packed ${SHOBDO_OUT_MDX}`);
 }
 
 main().catch(console.dir);

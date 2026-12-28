@@ -2,8 +2,8 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">-অক্ত ১</span>  [অক্তো] (বিশেষণ) মিশ্রিত; লিপ্ত (তৈলাক্ত, কর্দমাক্ত)।
 {(তৎসম বা সংস্কৃত) √অন্জ্+ত(ক্ত)}</div></div>
 </>
-অ - বল্ ‌ গা
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অ - বল্ ‌ গা</span>  [অবল্‌গা] (বিশেষণ) বল্‌গাহীন; উদ্দাম; অবাধ (বলক দিয়ে ক্ষীর সায়রে ছুটছে পুলক অ-বলগা-সত্যেন্দ্রনাথ দত্ত)।
+অ - বল্ গা
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অ - বল্ গা</span>  [অবল্‌গা] (বিশেষণ) বল্‌গাহীন; উদ্দাম; অবাধ (বলক দিয়ে ক্ষীর সায়রে ছুটছে পুলক অ-বলগা-সত্যেন্দ্রনাথ দত্ত)।
 {(তৎসম বা সংস্কৃত)অ(নঞ্)+ বল্‌গা; (বহুব্রীহি সমাস)}</div></div>
 </>
 অ - হল্য
@@ -4978,7 +4978,7 @@
 </>
 অনূর্ধ্ব
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অনূর্ধ্ব</span>  [অনুর্‌ধো] (বিশেষণ) অনুচ্চ; উচ্চ নয়; অতিক্রম করেনি এমন; অনতিক্রান্ত (অনূর্ধ্ব দশ বছর)।
-{অন্ (নঞ্)+ঊর্ধ্ব; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{অন্ (নঞ্)+ঊর্ধ্ব; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অনূঢ়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অনূঢ়</span>  [অনুঢ়] (বিশেষণ) অবিবাহিত; অপরিণীত।
@@ -5991,7 +5991,7 @@
 </>
 অপরিস্ফুরণ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপরিস্ফুরণ</span>  [অপোরিস্‌ফুরন্] (বিশেষ্য) অস্ফুটতা; বিকাশের অভাব বা অনতিবিকাশ (তাহা বুদ্ধিবৃত্তির অপরিস্ফুরণ মাত্র-রবীন্দ্রনাথ ঠাকুর)।
-{(তৎসম বা সংস্কৃত)অ(নঞ্)+পরিস্ফুরণ; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত)অ(নঞ্)+পরিস্ফুরণ; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অপরিহার্য , অপরিহরণীয়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপরিহার্য , অপরিহরণীয়</span>  [অপোরিহার্‌জো, অপরিহরোনিয়ো] (বিশেষণ) অপরিত্যাজ্য; এড়ানো যায় না এমন।
@@ -6100,8 +6100,8 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপাক</span>  [অপাক্] (বিশেষ্য) অজীর্ণ।
 {(তৎসম বা সংস্কৃত)অ(নঞ্)+পাক; (নঞ্‌ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
 </>
-অপাঙ্ ‌ ক্তেয় , অপাংক্তেয়
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপাঙ্ ‌ ক্তেয় , অপাংক্তেয় </span>  (অশুদ্ধ কিন্তু প্রচলিত.) [অপাঙ্‌তেয়ো] (বিশেষণ) এক সারিতে বসার অযোগ্য; অসমকক্ষ, অনুপযুক্ত (বাংলা ভাষা তাদের কাছে ছিল কতকটা অপাঙ্‌ক্তেয়-সৈয়দ মুজতবা আলী)।
+অপাঙ্ ক্তেয় , অপাংক্তেয়
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপাঙ্ ক্তেয় , অপাংক্তেয় </span>  (অশুদ্ধ কিন্তু প্রচলিত.) [অপাঙ্‌তেয়ো] (বিশেষণ) এক সারিতে বসার অযোগ্য; অসমকক্ষ, অনুপযুক্ত (বাংলা ভাষা তাদের কাছে ছিল কতকটা অপাঙ্‌ক্তেয়-সৈয়দ মুজতবা আলী)।
 ২ একঘরে।
 {(তৎসম বা সংস্কৃত)অ(নঞ্)+পঙ্‌ক্তি+এয়; (নঞ্‌ তৎপুরুষ সমাস)}</div></div>
 </>
@@ -6331,7 +6331,7 @@
 </>
 অপ্রগাঢ়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপ্রগাঢ়</span>  [অপ্রোগাঢ়ো] (বিশেষণ) হালকা (অগভীর সেই অপ্রগাঢ় নিদ্রায় কপালকুণ্ডলা স্বপ্ন দেখিতে লাগিলেন-বঙ্কিমচন্দ্র চট্টোপাধ্যায়)।
-{(তৎসম বা সংস্কৃত)অ(নঞ্)+প্রগাঢ়; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত)অ(নঞ্)+প্রগাঢ়; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অপ্রচলিত , অচলিত
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপ্রচলিত , অচলিত </span>  [অপ্রোচোলিতো, অচোলিতো] (বিশেষণ) অব্যবহৃত; প্রচলিত নয় এমন।
@@ -6340,7 +6340,7 @@
 </>
 অপ্রজ্বলিত
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপ্রজ্বলিত</span>  [অপ্রোজ্‌জোলিতো] (বিশেষণ) অপ্রদীপ্ত; জ্বলে ওঠেনি এমন (সে ভালোবাসা অপ্রজ্বলিত ইন্ধনের মতো ছিল মাত্র-রবীন্দ্রনাথ ঠাকুর)।
-{(তৎসম বা সংস্কৃত)অ(নঞ্)+প্রজ্বলিত; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত)অ(নঞ্)+প্রজ্বলিত; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অপ্রণয়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অপ্রণয়</span>  [অপ্‌প্রোনয়] (বিশেষ্য) ১ অপ্রীতি; অনুরাগের অভাব।
@@ -6788,7 +6788,7 @@
 </>
 অবদ্ধ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অবদ্ধ</span>  [অবদ্‌ধো] (বিশেষণ) আবাঁধা; মুক্ত (অবদ্ধ নিবিড় কেশরাশি পশ্চাদ্ভাগ অন্ধকার করিয়া রহিয়াছিল-বঙ্কিমচন্দ্র চট্টোপাধ্যায়)।
-{(তৎসম বা সংস্কৃত)অ(নঞ্)+বদ্ধ; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত)অ(নঞ্)+বদ্ধ; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অবদ্য
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অবদ্য</span>  [অবোদ্‌দো] (বিশেষণ) অকথ্য; নিন্দনীয়।
@@ -7510,7 +7510,7 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অবিমিশ্র </span>  [অবিমিস্‌স্রো] (বিশেষণ) ১ ভেজালমুক্ত।
 ২ বিশুদ্ধ; খাঁটি।
 ৩ অমিশ্র।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+বিমিশ্র; (নঞ্ ‌ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+বিমিশ্র; (নঞ্ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
 </>
 অবিমৃষ্য
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অবিমৃষ্য</span>  [অবিমৃশ্‌শো] (বিশেষণ) ১ অবিবেচক; অসহনশীল।
@@ -8581,7 +8581,7 @@
 &#9633 (বিশেষ্য) দুর্গা।
 অভয়ারণ্য (বিশেষ্য) যে বরে পশু-পাখি নির্ভয়ে বিচরণ করতে পারে।
 অভয়ে (ক্রিয়াবিশেষণ) নির্ভয়ে; অকাতরে (যুঝিব আমরা অভয়ে-মাইকেল মধুসূদন দত্ত)।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+ভয়; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+ভয়; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অমঙ্গল
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমঙ্গল</span>  [অমোঙ্‌গোল্] (বিশেষ্য) ১ অকল্যাণ; মঙ্গলের অভাব।
@@ -8654,7 +8654,7 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমনোযোগ </span>  [অমনোজোগ্] (বিশেষ্য) ১ মনোযোগের অভাব; উদাসীনতা; অনবধানতা।
 ২ উপেক্ষা; অবহেলা।
 অমনোযোগী (-গিন্) (বিশেষণ) উদাসীন; মনোযোগী নয় এরূপ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+মনোযোগ; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+মনোযোগ; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অমন্দ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমন্দ</span>  [অমন্‌দো] (বিশেষণ) অমন্থর; অধীর (অমন্দ মারুত)।
@@ -8681,7 +8681,7 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমর্ত , অমর্ত্য </span>  [অমর্‌তো/অমোর্‌তো] (বিশেষণ) ১ অপার্থিব; স্বর্গীয় (তোমার মর্ত্যেই ওই অমর্ত্য রোশনাই-হাসান হাফিজুর রহমান)।
 ২ অমর; অবিনাশী &#9633 (বিশেষ্য) দেবতা।
 অমর্তলোক (বিশেষ্য) বেহেশ্‌ত।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+মর্ত, মর্ত্য; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+মর্ত, মর্ত্য; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অমর্যাদা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমর্যাদা</span>  [অমর্‌জাদা] (বিশেষ্য) ১ অপমান; অসম্মান।
@@ -8800,7 +8800,7 @@
 ৪ স্নেহশীল; প্রাতিপূর্ণ।
 ৫ মধুর স্বভাব।
 অমায়িকতা (বিশেষ্য)।
-{(তৎসম বা সংস্কৃত) অ+মায়িক; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ+মায়িক; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অমিঞা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অমিঞা</span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%85%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE" rel="nofollow" class="linkSelf"> অমিয়া</a></div></div>
@@ -9765,7 +9765,7 @@
 ৩ অনির্ণেয়।
 &#9633 (বিশেষ্য) ১ অন্তরাল; অদৃশ্য স্থান (অলক্ষ্য হইতে)।
 ২ শূন্য; স্বর্গ (অলক্ষ্যের পানে-রবীন্দ্রনাথ ঠাকুর)।
-{(তৎসম বা সংস্কৃত) অ(নঞ্‌)+লক্ষ্য; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্‌)+লক্ষ্য; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অলখ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অলখ</span>  [অলখ্‌] (বিশেষণ) দৃষ্টির অগোচর; লক্ষ্যের বহির্ভূত (দুই হাত তুলি বলো জয় জয় অলখ নিরঞ্জন-রবীন্দ্রনাথ ঠাকুর)।
@@ -10130,13 +10130,13 @@
 অশিব
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অশিব</span>  [অশিব্] (বিশেষ্য) অমঙ্গল; অকল্যাণ (আমি অশিব তিক্ত অভিশাপ-কাজী নজরুল ইসলাম )।
 &#9633 (বিশেষণ) অমঙ্গলযুক্ত বা অমঙ্গল আনয়ন করে এমন; অশুভ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+শিব; (নঞ্ ‌ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+শিব; (নঞ্ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
 </>
 অশিষ্ট
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অশিষ্ট </span>  [অশিশ্‌টো] (বিশেষণ) ১ অসভ্য; অভদ্র; অভব্য।
 ২ দুরন্ত; অশান্ত।
 অশিষ্টতা (বিশেষ্য) অশিষ্টাচরণ, অশিষ্টাচার (বিশেষ্য) অভদ্র ব্যবহার; অমার্জিত আচরণ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+শিষ্ট, (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+শিষ্ট, (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অশীতি
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অশীতি</span>  [অশিতি] (বিশেষ্য) (বিশেষণ) আশি।
@@ -10179,7 +10179,7 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অশুষ্ক </span>  [অশুশ্‌কো] (বিশেষণ) ১ শুষ্ক নয় এমন, ভিজা।
 ২ সরস; তাজা।
 ৩ অনুভূতিপূর্ণ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+শুষ্ক; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+শুষ্ক; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অশেষ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অশেষ</span>  [অশেশ্] (বিশেষণ) ১ শেষ নেই এমন; অন্তহীন (আমারে তুমি অশেষ করেছ-রবীন্দ্রনাথ ঠাকুর)।
@@ -10548,7 +10548,7 @@
 </>
 অসংশ্লিষ্ট
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসংশ্লিষ্ট</span>  [অশঙ্‌শ্লিশ্‌টো] (বিশেষণ) সংশ্লিষ্ট নয় এমন; অম্পর্কিত; সম্বন্ধশূন্য।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+সংশ্লিষ্ট; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+সংশ্লিষ্ট; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অসংশয়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসংশয়</span>  [অশঙ্‌শয়্] (বিশেষণ) ১ নিঃসন্দেহ; অসন্দিগ্ধ।
@@ -10580,7 +10580,7 @@
 </>
 অসংহত
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসংহত</span>  [অশঙ্‌হতো] (বিশেষণ) সংলগ্ন বা একত্র নয় এমন; বিক্ষিপ্ত; অসংবদ্ধ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+সংহত; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+সংহত; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অসওয়াসা , ওয়াসওয়াসা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসওয়াসা , ওয়াসওয়াসা</span>  [অস্‌ওয়াশা, ওয়াস্‌ওয়াশা] (বিশেষ্য) কুমন্ত্রণা (খান্নাসের অসওয়াসা চিরদিন চেয়েছে যেমন-ফররুখ আহমদ; বেশক দুনিয়ার ধন দওলৎ শয়তানের ওয়াসওয়াসা- আবুল মনসুর আহমদ)।
@@ -10761,7 +10761,7 @@
 </>
 অসমতল
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসমতল</span>  [অশমোতল্] (বিশেষণ) অসমান; বন্ধুর; উঁচুনিচু; এবড়ো-থেবড়ো।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+সমতল; (বহুব্রীহি সমাস); (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+সমতল; (বহুব্রীহি সমাস); (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অসমতা , অসমদর্শী
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসমতা , অসমদর্শী </span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%85%E0%A6%B8%E0%A6%AE" rel="nofollow" class="linkSelf"> অসম</a></div></div>
@@ -10977,7 +10977,7 @@
 ২ সচরাচর দুর্লভ।
 ৩ অসামান্য; সমান দেখা যায় না এমন।
 ৪ বিশিষ্ট।
-৫ অনন্যসাধারণ।অসাধারণত্ব, অসাধারণতা (বিশেষ্য) {(তৎসম বা সংস্কৃত) অ(নঞ্)+সাধারণ; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+৫ অনন্যসাধারণ।অসাধারণত্ব, অসাধারণতা (বিশেষ্য) {(তৎসম বা সংস্কৃত) অ(নঞ্)+সাধারণ; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অসাধু
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসাধু </span>  [অশাধু] (বিশেষণ) ১ অসৎ; মন্দ।
@@ -11043,7 +11043,7 @@
 ২ সাদৃশ্যের অভাব।
 ৩ অমিল।
 ৪ একতার অভাব।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+সাম্য; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+সাম্য; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অসাময়িক
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসাময়িক</span>  [অশামোয়িক্] (বিশেষণ) ১ সময়ের উপযোগী নয় এমন।
@@ -11156,7 +11156,7 @@
 ২ দৈত্য; দানব (কালো মেয়ের কটাক্ষেরি ভয়ে অসুর আছে থেমে-সত্যেন্দ্রনাথ দত্ত)।
 অসুরী স্ত্রী.।
 আসুরিক বিণ।
-{(তৎসম বা সংস্কৃত) অ+সুর, √অস্+উর(উরন্); (নঞ্ ‌ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ+সুর, √অস্+উর(উরন্); (নঞ্ তৎপুরুষ সমাস); (বহুব্রীহি সমাস)}</div></div>
 </>
 অসুলভ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অসুলভ</span>  [অশুলভ্] (বিশেষণ) ১ সহজলভ্য নয় এমন।
@@ -11224,7 +11224,7 @@
 অস্খলিত
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্খলিত</span>  [অস্‌খোলিতো] (বিশেষণ) ১ অবিচ্যুত; অপতিত।
 ২ অচঞ্চল; অবিচলিত; স্থির।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্খলিত; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্খলিত; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অস্ট্রেলিয়ান , অস্ট্রেলীয়
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্ট্রেলিয়ান , অস্ট্রেলীয় </span>  [অস্‌ট্রেলিয়ান্ অস্‌ট্রেলিয়ো] (বিশেষণ) অস্ট্রেলিয়া মহাদেশীয়; অস্ট্রেলিয়া মহাদেশে জাত।
@@ -11345,7 +11345,7 @@
 অস্থাবর
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্থাবর</span>  [অস্‌থাবর্] (বিশেষণ) ১ স্থানান্তরকরণযোগ্য; গমনশীল, জঙ্গম।
 ২ অস্থিতিশীল।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্থাবর; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্থাবর; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অস্থায়ী
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্থায়ী</span>  [অস্‌থায়ি] (বিশেষণ) ১ অল্পকাল স্থায়ী; ক্ষণস্থায়ী।
@@ -11436,7 +11436,7 @@
 অস্বচ্ছন্দ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্বচ্ছন্দ</span>  [অশচ্‌ছন্‌দো] (বিশেষণ) ১ সহজ বা সাবলীল নয় এমন।
 ২ অস্বস্তিপূর্ণ।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্বচ্ছন্দ; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+স্বচ্ছন্দ; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অস্বচ্ছল
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অস্বচ্ছল</span>  [অশচ্‌ছো] (বিশেষণ) ১ পরিষ্কার নয় এমন; ঘোলা; আবিল।
@@ -11667,7 +11667,7 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অহৃদ্য</span>  [অহ্রিদ্‌দো] (বিশেষণ) ১ অপ্রিয়; মনোমতো নয় এমন।
 ২ নিরানন্দজনক।
 ৩ অরুচিকর।
-{(তৎসম বা সংস্কৃত) অ(নঞ্)+হৃদ্য; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(তৎসম বা সংস্কৃত) অ(নঞ্)+হৃদ্য; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 অহে
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">অহে</span>  [ওহে] (অব্যয়) সম্বোধনসূচক শব্দ; ওহে (অহে যুবরাজ) শুন রসের সায়র-ভবানন্দ)।
@@ -13100,8 +13100,8 @@
 আকেবত
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আকেবত </span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%86%E0%A6%95%E0%A6%AC%E0%A6%A4" rel="nofollow" class="linkSelf"> আকবত</a></div></div>
 </>
-আক্ ‌ তা
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আক্ ‌ তা</span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%86%E0%A6%96%E0%A6%A4%E0%A6%BE" rel="nofollow" class="linkSelf"> আখতা</a></div></div>
+আক্ তা
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আক্ তা</span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%86%E0%A6%96%E0%A6%A4%E0%A6%BE" rel="nofollow" class="linkSelf"> আখতা</a></div></div>
 </>
 আক্কেল
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আক্কেল</span>  [আক্‌কেল] (বিশেষ্য) ১ বুদ্ধি; বিবেচনা; কাণ্ডজ্ঞান।
@@ -13339,7 +13339,7 @@
 </>
 আখোলা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আখোলা</span>  [আখোলা] (বিশেষণ) খোলা নয় এমন; আবদ্ধ; বন্ধ; আটকানো।
-{(বাংলা) আ(নঞ্)+খোলা; (নঞ্ ‌ তৎপুরুষ সমাস)}</div></div>
+{(বাংলা) আ(নঞ্)+খোলা; (নঞ্ তৎপুরুষ সমাস)}</div></div>
 </>
 আখ্যা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আখ্যা</span>  [আক্‌খা] (বিশেষ্য) ১ সংজ্ঞা; উপাধি; নাম।
@@ -14022,8 +14022,8 @@
 ২ আচাঁছা; অমসৃণ (আছোলাতক্তা)।
 {(আরবি )(নঞর্থক)+ছুল্ +আ=আছোলা}</div></div>
 </>
-আছ্ ‌ প , আস্ ‌ প
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আছ্ ‌ প , আস্ ‌ প</span>  [আছ্‌প] (বিশেষ্য) অশ্ব; ঘোড়া।
+আছ্ প , আস্ প
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আছ্ প , আস্ প</span>  [আছ্‌প] (বিশেষ্য) অশ্ব; ঘোড়া।
 {(ফারসি) আসপ }</div></div>
 </>
 আছড়া
@@ -17228,8 +17228,8 @@
 আমদানি শুমার ( বিশেষ্য) মোট আয়।
 {(ফারসি) আমাদানী}</div></div>
 </>
-আমদ্ ‌ রপ্ত
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আমদ্ ‌ রপ্ত </span>  [আম্‌দ্‌রপ্‌ত্] (বিশেষ্য) ১ আমদানি রপ্তানি।
+আমদ্ রপ্ত
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">আমদ্ রপ্ত </span>  [আম্‌দ্‌রপ্‌ত্] (বিশেষ্য) ১ আমদানি রপ্তানি।
 ২ আসা-যাওয়া।
 {(ফারসি) আমদ্‌ + রফত}</div></div>
 </>
@@ -23010,8 +23010,8 @@
 উদ্‌যাপিত (বিশেষণ) উদ্‌যাপন করা হয়েছে এমন।
 {(তৎসম বা সংস্কৃত) উৎ+যাপন}</div></div>
 </>
-উদ্ ‌ যুক্ত , উদ্যুক্ত
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">উদ্ ‌ যুক্ত , উদ্যুক্ত</span>  [উদ্‌জুক্‌তো, উদ্‌দুক্‌তো] (বিশেষণ) যত্নশীল; চেষ্টাবান; উদ্যোগবিশিষ্ট (শিশুদ্বয়ের উদ্ধারার্থে উদ্যুক্ত হইলেন- ঈশ্বরচন্দ্র বিদ্যাসাগর)।
+উদ্ যুক্ত , উদ্যুক্ত
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">উদ্ যুক্ত , উদ্যুক্ত</span>  [উদ্‌জুক্‌তো, উদ্‌দুক্‌তো] (বিশেষণ) যত্নশীল; চেষ্টাবান; উদ্যোগবিশিষ্ট (শিশুদ্বয়ের উদ্ধারার্থে উদ্যুক্ত হইলেন- ঈশ্বরচন্দ্র বিদ্যাসাগর)।
 {(তৎসম বা সংস্কৃত) উৎ+ √যুজ্‌+ত(ক্ত)}</div></div>
 </>
 উদ্ ‌ভ্রম
@@ -28461,8 +28461,8 @@
 এশিয়াবাসী (বিশেষ্য) এশিয়া মহাদেশে যার জন্ম ও বাস।
 {(ইংরেজি) Asia}</div></div>
 </>
-এশ্ ‌ ক , এস্ক , আশক
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">এশ্ ‌ ক , এস্ক , আশক</span>  [এশ্‌ক্‌, এস্‌ক্‌, আশক্‌] (বিশেষ্য) ১ প্রেম; প্রণয় (এশ্‌ক হাসেল করিয়া ফেলিলি নাকি?-মুহম্মদ মনসুরউদ্দীন; আশকে আকুল হৈয়া করে হায় হায়-সৈয়দ হামজা; পিরীতি আসকে সদাই থাকিব-চণ্ডীদাস)।
+এশ্ ক , এস্ক , আশক
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">এশ্ ক , এস্ক , আশক</span>  [এশ্‌ক্‌, এস্‌ক্‌, আশক্‌] (বিশেষ্য) ১ প্রেম; প্রণয় (এশ্‌ক হাসেল করিয়া ফেলিলি নাকি?-মুহম্মদ মনসুরউদ্দীন; আশকে আকুল হৈয়া করে হায় হায়-সৈয়দ হামজা; পিরীতি আসকে সদাই থাকিব-চণ্ডীদাস)।
 ২ আসক্তি; অনুরাগ।
 এস্কে দেওয়ানা (বিশেষ্য) প্রেমের পাগল(তিনি এস্কে দেওয়ানা বা প্রেমের পাগল নামক মারফতী গীতের পুথি লেখেন-সৈয়দ মুজতবা আলী)।
 {(আরবি) ‘ইশ্‌ক}</div></div>
@@ -29029,8 +29029,8 @@
 বে-ওকুফ, বেকুব (বিশেষণ) বুদ্ধিবিবেচনাহীন ব্যক্তি (তোমার মত বে-ওকুফ খুব কমই দেখা যায়; তোমার মত বেকুব আর নাই)।
 {(আরবি) র্‌কুফ }</div></div>
 </>
-ওক্ত , ওক্ ‌ ত , অক্ত , ওয়াক্ত
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ওক্ত , ওক্ ‌ ত , অক্ত , ওয়াক্ত </span>  [ওক্‌তো, ওক্‌ত, অক্‌তো, ওয়াক্‌ত্] (বিশেষ্য) ১ সময়কাল (এই তরে ভাই ওক্ত খুশীর-কাজী নজরুল ইসলাম)।
+ওক্ত , ওক্ ত , অক্ত , ওয়াক্ত
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ওক্ত , ওক্ ত , অক্ত , ওয়াক্ত </span>  [ওক্‌তো, ওক্‌ত, অক্‌তো, ওয়াক্‌ত্] (বিশেষ্য) ১ সময়কাল (এই তরে ভাই ওক্ত খুশীর-কাজী নজরুল ইসলাম)।
 ২ সুযোগ; উপযুক্ত সময় (কমবক্‌তি ওক্‌ত গেল তক্ত যাবে ফাঁক-হেব)।
 ৩ নির্দিষ্ট সময়-বিশেষত নামাজের সময় (পঞ্চ ওক্ত তুমি সবে নমাজ গুজারি-সৈয়দ সুলতান)।
 ওক্তিয়া, ওয়াক্তি, ওয়াক্তিয়া (বিশেষণ) নির্ধারিত; সময়ের নির্দিষ্ট ওক্তের (ওক্তিয়া নমাজ মোরা যে পাঁচ ওয়াক্তি নমাজ করি- বঙ্কিচন্দ্র চট্টোপাধ্যায়)।
@@ -29629,8 +29629,8 @@
 ওয়াকেফ , ওয়াকেব
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ওয়াকেফ , ওয়াকেব</span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%AB" rel="nofollow" class="linkSelf"> ওয়াকিফ</a></div></div>
 </>
-ওয়াক্ ‌ ফ , অক্ ‌ ফ
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ওয়াক্ ‌ ফ , অক্ ‌ ফ</span>  [ওয়াক্‌ফ্‌, অক্‌ফ্‌] (বিশেষ্য) ধর্ম বা পুণ্যের উদ্দেশ্যে প্রদত্ত দান; একপ্রকার উইল (ওয়াক্‌ফ করিয়া ইসলামের সেবায় বিলাইয়া দিয়াছিলেন-হবা)।
+ওয়াক্ ফ , অক্ ফ
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ওয়াক্ ফ , অক্ ফ</span>  [ওয়াক্‌ফ্‌, অক্‌ফ্‌] (বিশেষ্য) ধর্ম বা পুণ্যের উদ্দেশ্যে প্রদত্ত দান; একপ্রকার উইল (ওয়াক্‌ফ করিয়া ইসলামের সেবায় বিলাইয়া দিয়াছিলেন-হবা)।
 ওয়াক্‌ফনামা (বিশেষ্য) ধর্ম বা খোদার নামে প্রদত্ত দানপত্র বা দেবত্রের (দেবোত্তর) দলিল।
 [(আরবি) রকফ }</div></div>
 </>
@@ -29868,8 +29868,8 @@
 উদ্ধত (বিশেষণ) ।
 {(তৎসম বা সংস্কৃত) উদ্ধত+য(ষ্যঞ্)}</div></div>
 </>
-ঔদ্বাহিক , ঔদ্ ‌ বাহিক
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ঔদ্বাহিক , ঔদ্ ‌ বাহিক </span>  [ওউদ্‌বাহিক্] (বিশেষণ) ১ বিবাহলব্ধ; বিবাহে প্রাপ্ত।
+ঔদ্বাহিক , ঔদ্ বাহিক
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ঔদ্বাহিক , ঔদ্ বাহিক </span>  [ওউদ্‌বাহিক্] (বিশেষণ) ১ বিবাহলব্ধ; বিবাহে প্রাপ্ত।
 ২ বিবাহ সম্বন্ধীয়।
 &#9633 (বিশেষণ) বিবাহের পণ বা যৌতুকাদি।
 {(তৎসম বা সংস্কৃত) উদ্বাহ+ইক(ঠক্)}</div></div>
@@ -38684,8 +38684,8 @@
 কুচ্ছা
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুচ্ছা </span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%95%E0%A7%81%E0%A7%8E%E0%A6%B8%E0%A6%BE" rel="nofollow" class="linkSelf"> কুৎসা</a></div></div>
 </>
-কুচ্ছিত , কুচ্ ‌ ছিত
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুচ্ছিত , কুচ্ ‌ ছিত </span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%95%E0%A7%81%E0%A7%8E%E0%A6%B8%E0%A6%BF%E0%A6%A4" rel="nofollow" class="linkSelf"> কুৎসিত </a></div></div>
+কুচ্ছিত , কুচ্ ছিত
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুচ্ছিত , কুচ্ ছিত </span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%95%E0%A7%81%E0%A7%8E%E0%A6%B8%E0%A6%BF%E0%A6%A4" rel="nofollow" class="linkSelf"> কুৎসিত </a></div></div>
 </>
 কুজ
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুজ</span>  [কুজ্‌] (বিশেষ্য) মঙ্গলবার; মঙ্গল গ্রহ (শনি কুজ বারেতে করিহ মোর জাত।
@@ -38705,8 +38705,8 @@
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুজা ১ ,কুজো, কুঁজা, কুঁজো </span>  [কুজা, কুজো, কুঁজা, কুঁজো] (বিশেষ্য) সুরাহি; মৃম্ময় বা মাটির জলপাত্র বিশেষ; জগ।
 {(ফারসি) কুজাহ্‌}</div></div>
 </>
-কুজ্ ‌ ঝটিকা , কুজ্ ‌ ঝটি
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুজ্ ‌ ঝটিকা , কুজ্ ‌ ঝটি </span>  [কুজ্‌ঝোটিকা, কুজ্‌ঝোটি] কুহেলিকা; কুয়াশা (কুজ্‌ঝটিকা কুটিল নভে বুলায় তুলি রঙ্গিলা-সত্যেন্দ্রনাথ দত্ত)।
+কুজ্ ঝটিকা , কুজ্ ঝটি
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কুজ্ ঝটিকা , কুজ্ ঝটি </span>  [কুজ্‌ঝোটিকা, কুজ্‌ঝোটি] কুহেলিকা; কুয়াশা (কুজ্‌ঝটিকা কুটিল নভে বুলায় তুলি রঙ্গিলা-সত্যেন্দ্রনাথ দত্ত)।
 {( তৎসম বা সংস্কৃত শব্দ) কু+√ঝট্‌+ই(ইন্‌)+ ক(কন্‌)+আ(টাপ্‌)}</div></div>
 </>
 কুজড়া , কুজড়ো
@@ -42637,8 +42637,8 @@
 কৌড়ি, কৌড়ী
 <link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">কৌড়ি, কৌড়ী</span>  ⇒<a href="/inc/inc_bn_bn.php?q=%E0%A6%95%E0%A7%9C%E0%A6%BF%E0%A7%A7" rel="nofollow" class="linkSelf"> কড়ি১</a></div></div>
 </>
-ক্ ‌ দ , আক্ত
-<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ক্ ‌ দ , আক্ত </span>  [আকদ্, আক্‌ত্‌] (বিশেষ্য) ১ বিবাহ; বিবাহ-বন্ধন।
+ক্ দ , আক্ত
+<link rel="stylesheet" type="text/css" href="academy.css" /><div class="ba-entry"><div><span class="headword">ক্ দ , আক্ত </span>  [আকদ্, আক্‌ত্‌] (বিশেষ্য) ১ বিবাহ; বিবাহ-বন্ধন।
 ২ গ্রন্থি; চুক্তি।
 {(আরবি)আক&দ}</div></div>
 </>

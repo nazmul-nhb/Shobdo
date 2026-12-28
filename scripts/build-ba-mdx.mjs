@@ -9,7 +9,7 @@ import { green, MDX_DIR, ROOT_DIR } from "./constants.mjs";
 import { ensureDir, packMdx } from "./utils.mjs";
 
 const DICT_DIR = path.join(MDX_DIR, "BanglaAcademy");
-const FONT_SOURCE = path.join(MDX_DIR, "Shobdo", "TiroBangla-Regular.ttf");
+
 const dictionaries = [
 	{
 		source: path.join(ROOT_DIR, "data", "scraped", "bn-bn.json"),
@@ -62,7 +62,6 @@ async function writeDictionaryTxt(dictionary) {
 }
 
 await ensureDir(DICT_DIR);
-// await fsp.copyFile(FONT_SOURCE, path.join(DICT_DIR, "TiroBangla-Regular.ttf"));
 
 for (const dictionary of dictionaries) {
 	const titlePath = path.join(DICT_DIR, `${dictionary.base} title.html`);

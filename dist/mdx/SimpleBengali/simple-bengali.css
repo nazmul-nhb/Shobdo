@@ -1,0 +1,230 @@
+@font-face {
+	font-family: "TiroBangla";
+	src: url("TiroBangla-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+:root {
+	--simple-bg: #ffffff;
+	--simple-surface: #f8fafc;
+	--simple-surface-alt: #f1f5f9;
+	--simple-border: #e2e8f0;
+	--simple-text: #0f172a;
+	--simple-muted: #475569;
+	--simple-accent: #0f766e;
+	--simple-accent-soft: #ccfbf1;
+	--simple-accent-text: #115e59;
+	--simple-en-bg: #eff6ff;
+	--simple-en-border: #bfdbfe;
+	--simple-en-text: #1e40af;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--simple-bg: #0f172a;
+		--simple-surface: #1e293b;
+		--simple-surface-alt: #334155;
+		--simple-border: #334155;
+		--simple-text: #f1f5f9;
+		--simple-muted: #94a3b8;
+		--simple-accent: #2dd4bf;
+		--simple-accent-soft: #134e4a;
+		--simple-accent-text: #99f6e4;
+		--simple-en-bg: #172554;
+		--simple-en-border: #1e40af;
+		--simple-en-text: #bfdbfe;
+	}
+}
+
+.simple-entry {
+	font-family:
+		"TiroBangla", "Noto Sans Bengali", "Hind Siliguri", "SolaimanLipi",
+		"Kalpurush", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	font-size: calc(15px * var(--simple-scale, 1));
+	line-height: 1.65;
+	color: var(--simple-text);
+	background: var(--simple-bg);
+	border: 1px solid var(--simple-border);
+	border-radius: 12px;
+	padding: 18px 20px;
+	margin: 8px 0;
+	max-width: 780px;
+	box-sizing: border-box;
+}
+
+.simple-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--simple-border);
+}
+
+.simple-heading {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 10px;
+}
+
+.simple-word {
+	margin: 0;
+	font-size: 1.65em;
+	font-weight: 700;
+	color: var(--simple-text);
+	letter-spacing: -0.01em;
+}
+
+.simple-pron {
+	font-size: 0.95em;
+	color: var(--simple-muted);
+	background: var(--simple-surface-alt);
+	padding: 2px 9px;
+	border-radius: 6px;
+}
+
+.simple-counterpart {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 8px;
+	margin: 12px 0 0;
+	padding: 8px 12px;
+	background: var(--simple-en-bg);
+	border: 1px solid var(--simple-en-border);
+	border-radius: 8px;
+}
+
+.simple-counterpart span {
+	font-size: 0.78em;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	color: var(--simple-en-text);
+}
+
+.simple-counterpart b {
+	font-weight: 600;
+	color: var(--simple-text);
+}
+
+.simple-actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.simple-btn {
+	appearance: none;
+	border: 1px solid var(--simple-border);
+	background: var(--simple-surface);
+	color: var(--simple-muted);
+	font-family: inherit;
+	font-size: 0.8em;
+	font-weight: 600;
+	padding: 4px 9px;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.simple-btn:hover,
+.simple-btn:focus-visible {
+	background: var(--simple-surface-alt);
+	color: var(--simple-text);
+}
+
+.simple-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	margin: 14px 0 10px;
+	padding-bottom: 9px;
+	border-bottom: 1px solid var(--simple-border);
+}
+
+.simple-tab {
+	appearance: none;
+	border: 1px solid var(--simple-border);
+	background: var(--simple-surface);
+	color: var(--simple-muted);
+	font-family: inherit;
+	font-size: 0.9em;
+	font-weight: 600;
+	padding: 6px 12px;
+	border-radius: 7px;
+	cursor: pointer;
+}
+
+.simple-tab.is-active {
+	border-color: var(--simple-accent);
+	background: var(--simple-accent-soft);
+	color: var(--simple-accent-text);
+}
+
+.simple-panel[hidden] {
+	display: none;
+}
+
+.simple-panel-title,
+.simple-examples h3 {
+	margin: 0 0 9px;
+	font-size: 0.9em;
+	font-weight: 700;
+	color: var(--simple-accent);
+}
+
+.simple-synonyms {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.simple-synonyms li {
+	padding: 5px 10px;
+	background: var(--simple-surface);
+	border: 1px solid var(--simple-border);
+	border-radius: 7px;
+}
+
+.simple-empty {
+	margin: 0;
+	padding: 10px 12px;
+	background: var(--simple-surface);
+	border-radius: 7px;
+	color: var(--simple-muted);
+}
+
+.simple-examples {
+	margin-top: 17px;
+	padding-top: 13px;
+	border-top: 1px solid var(--simple-border);
+}
+
+.simple-examples ol {
+	margin: 0;
+	padding-left: 22px;
+}
+
+.simple-examples li {
+	margin: 0 0 8px;
+	padding: 8px 11px;
+	background: var(--simple-en-bg);
+	border-left: 3px solid var(--simple-en-border);
+	border-radius: 0 7px 7px 0;
+}
+
+.simple-examples li:last-child {
+	margin-bottom: 0;
+}
+
+.simple-examples b,
+.simple-examples strong {
+	color: var(--simple-en-text);
+}

@@ -33,6 +33,16 @@ The Bangla Academy collection was gathered from [Accessible Dictionary](https://
 
 These dictionaries share `academy.css` and `SolaimanLipi.ttf` in `dist/mdx/BanglaAcademy/`. Copy the selected `.mdx` beside those two files in your MDict reader. The PNG files in that folder are optional dictionary icons.
 
+### Simple Bengali
+
+[`data/BengaliDictionary.json`](data/BengaliDictionary.json) is based on the [BengaliDictionary project by Minhas Kamal](https://github.com/MinhasKamal/BengaliDictionary). Its MDX has a Bengali and an English lookup entry for each source object. Each entry shows its headword pronunciation and paired word, then Bengali and English meaning/synonym tabs. English examples appear only in the English tab.
+
+| Lookup headwords | MDict file |
+| --- | --- |
+| Bengali and English | [`dist/mdx/SimpleBengali/Simple Bengali Dictionary.mdx`](dist/mdx/SimpleBengali/Simple%20Bengali%20Dictionary.mdx) |
+
+The dictionary uses the shared `simple-bengali.css`, `simple-bengali.js`, and `TiroBangla-Regular.ttf` files in `dist/mdx/SimpleBengali/`.
+
 ## Building
 
 ### Requirements
@@ -58,6 +68,12 @@ Build the Bangla Academy MDicts from `data/scraped/*.json`:
 
 ```bash
 pnpm run build:mdx:ba
+```
+
+Build the Simple Bengali dictionary from `data/BengaliDictionary.json`:
+
+```bash
+pnpm run build:mdx:simple-bengali
 ```
 
 Build the ProjectShobdo JSON, CSV, SQL, and XML distributions:

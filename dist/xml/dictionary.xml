@@ -48117,7 +48117,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>শ্বাস-গ্রহণ ও দহনকার্যের জন্য অপরিহার্য এমন স্বাদ বর্ণ ও গন্ধহীন বায়বীয় মৌলিক পদার্থবিশেষ এবং বায়ুমণ্ডলের অন্যতম উপাদান (প্রায় ২০%) যার পারমাণবিক সংখ্যা ৮. অক্সিজেন, oxygen.</def>
+          <def>শ্বাস-গ্রহণ ও দহনকার্যের জন্য অপরিহার্য এমন স্বাদ বর্ণ ও গন্ধহীন বায়বীয় মৌলিক পদার্থবিশেষ এবং বায়ুমণ্ডলের অন্যতম উপাদান (প্রায় ২০%) যার পারমাণবিক সংখ্যা ৮, অক্সিজেন, oxygen.</def>
           <cit type="translation" xml:lang="en"><quote>Oxygen</quote></cit>
           <cit type="example"><quote>মানুষ শ্বাসগ্রহণের সময় বাতাস থেকে অম্লজান গ্রহণ করে।</quote></cit>
         </sense>
@@ -56085,7 +56085,7 @@
         <sense>
           <def>শোনা যায়নি বা শোনা হয়নি এমন (ধ্বনিল কি অশ্রুত সঙ্গীত অন্তরীক্ষতলে! অন্নদা)।</def>
           <def>অশ্রুপূর্ণ, সজল।</def>
-          <cit type="translation" xml:lang="en"><quote>Unheard (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Unheard</quote></cit>
           <cit type="example"><quote>তার মুখে এমন অশ্রুত কাহিনী শুনে সবাই অবাক হলো।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>ন+√শ্রু+ত</etym>
@@ -56924,7 +56924,7 @@
           <def>৮ সংখ্যক;</def>
           <def>৮ স্থানীয়।</def>
           <def>আটের পূরণবাচক রূপ।</def>
-          <cit type="translation" xml:lang="en"><quote>Eighth (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Eighth</quote></cit>
           <cit type="example"><quote>ক্লাসে সে অষ্টম স্থান অধিকার করেছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>অষ্ট+ম</etym>
@@ -62332,7 +62332,7 @@
         <sense>
           <def>নিমন্ত্রিত নয় এমন, অনাহূত।</def>
           <def>হরণ করা হয়নি এমন</def>
-          <cit type="translation" xml:lang="en"><quote>Not stolen (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Not stolen</quote></cit>
           <cit type="example"><quote>চোর পালালেও সম্পদ অহৃত রয়ে গেছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>ন+√হ্বৃ+ত</etym>
@@ -62548,7 +62548,7 @@
         <sense>
           <def>ভাগ গ্রহণ (লাভের অংশ গ্রহণ)।</def>
           <def>যোগদান (বিতর্কে অংশগ্রহণ)।</def>
-          <cit type="translation" xml:lang="en"><quote>Participation (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Participation</quote></cit>
           <cit type="example"><quote>খেলায় সবাইকে অংশগ্রহণ করতে বলা হয়েছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>অংশ+গ্রহণ</etym>
@@ -66974,7 +66974,7 @@
         <sense>
           <def>ক্রিবিণ. অগ্রপশ্চাৎ, পূর্বাপর। আগ বাড়া /আগ বাড়া/ ক্রিবি. অগ্রসর হওয়া।</def>
           <def>পূর্বাপর, অগ্রপশ্চাৎ।</def>
-          <cit type="translation" xml:lang="en"><quote>Pros and cons (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Pros and cons</quote></cit>
           <cit type="example"><quote>কোনো কাজ করার আগে আগপাছ ভেবে নেওয়া ভালো।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>অগ্রপশ্চাৎ &gt;</etym>
@@ -80015,8 +80015,8 @@
         </gramGrp>
         <sense>
           <def>অন্য বিষয়ের ওপর নির্ভরশীল, সাপেক্ষ; পরস্পর নির্ভরশীল, relative.</def>
-          <def>অপেক্ষাকৃত, তুলনামূলক। আপেক্ষিক গুরুত্ব /আপেক্ষিক গুরুত্ব/ বি.</def>
-          <def>তুলনামূলক গুরুত্ব। ২. কোনো কঠিন অথবা তরল পদার্থের একক আয়তনের ভর, specific gravity. আপেক্ষিক তত্ত্ব /আপেক্ষিক তত্ত্ব/ বি. স্থান কাল ভর গতি প্রভৃতির পারস্পরিক আপেক্ষিক সম্পর্ক বিষয়ে আইনস্টাইনের মতবাদ, theory of relativity.</def>
+          <def>অপেক্ষাকৃত, তুলনামূলক। আপেক্ষিক গুরুত্ব /আপেক্ষিক গুরুত্ব/ বি. তুলনামূলক গুরুত্ব।</def>
+          <def>কোনো কঠিন অথবা তরল পদার্থের একক আয়তনের ভর, specific gravity. আপেক্ষিক তত্ত্ব /আপেক্ষিক তত্ত্ব/ বি. স্থান কাল ভর গতি প্রভৃতির পারস্পরিক আপেক্ষিক সম্পর্ক বিষয়ে আইনস্টাইনের মতবাদ, theory of relativity.</def>
           <cit type="translation" xml:lang="en"><quote>Relative / Comparative</quote></cit>
           <cit type="example"><quote>সুখ বিষয়টি আপেক্ষিক।</quote></cit>
         </sense>
@@ -82485,7 +82485,7 @@
         </gramGrp>
         <sense>
           <def>মুসলমানদের কাছে অতি পবিত্র বলে বিবেচিত মক্কা নগরীতে অবস্থিত জমজম কূপের পানি।</def>
-          <cit type="translation" xml:lang="en"><quote>Zamzam water (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Zamzam water</quote></cit>
           <cit type="example"><quote>হাজিরা মক্কা থেকে আব-এ-জমজম নিয়ে আসেন।</quote></cit>
         </sense>
         <etym><lang>আরবি</lang></etym>
@@ -83080,7 +83080,7 @@
         <sense>
           <def>প্রশ্রয়, লাই।</def>
           <def>তদন্তের পর রহস্য বা গুপ্ত বিষয় প্রকাশ। আশকারা দেওয়া /আঙ্কারা দেওআ/ ক্রিবি. প্রশ্রয় দেওয়া।</def>
-          <cit type="translation" xml:lang="en"><quote>Indulgence (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Indulgence</quote></cit>
           <cit type="example"><quote>বেশি আশকারা দিয়ে সন্তানকে মাথায় তুলো না।</quote></cit>
         </sense>
         <etym><lang>ফারসি</lang></etym>
@@ -83095,7 +83095,7 @@
         </gramGrp>
         <sense>
           <def>ত্রাসযোগ্য, ভীতিপ্রদ, ভয়াবহ।</def>
-          <cit type="translation" xml:lang="en"><quote>To be feared (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>To be feared</quote></cit>
           <cit type="example"><quote>রোগীর অবস্থা এখন আশঙ্কনীয়।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শঙ্ক+অনীয়</etym>
@@ -83111,7 +83111,7 @@
         <sense>
           <def>সংশয়, সন্দেহ, শঙ্কা।</def>
           <def>ভয়।</def>
-          <cit type="translation" xml:lang="en"><quote>Apprehension (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Apprehension</quote></cit>
           <cit type="example"><quote>আকাশে কালো মেঘ দেখে ঝড়ের আশঙ্কা করছি।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শঙ্ক+অ+আ(টাপ্)</etym>
@@ -83127,7 +83127,7 @@
         <sense>
           <def>সংকটাপন্ন।</def>
           <def>ভীতিপ্রদ।</def>
-          <cit type="translation" xml:lang="en"><quote>Alarming (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Alarming</quote></cit>
           <cit type="example"><quote>বন্যা পরিস্থিতি আশঙ্কাজনক হারে বাড়ছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আশঙ্কা+জনক</etym>
@@ -83142,7 +83142,7 @@
         </gramGrp>
         <sense>
           <def>ভয় বা সন্দেহের স্থান।</def>
-          <cit type="translation" xml:lang="en"><quote>Place of danger (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Place of danger</quote></cit>
           <cit type="example"><quote>এটি একটি আশঙ্কাস্থল বা ভয়ের জায়গা।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আশঙ্কা+স্থল</etym>
@@ -83159,7 +83159,7 @@
           <def>সংশয়িত, সন্দিগ্ধ।</def>
           <def>ভয় পেয়েছে এমন, ত্রস্ত।</def>
           <def>আশঙ্কা করা হয়েছে এমন।</def>
-          <cit type="translation" xml:lang="en"><quote>Apprehensive (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Apprehensive</quote></cit>
           <cit type="example"><quote>তার দেরি দেখে আমি আশঙ্কিত হয়ে পড়েছি।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শঙ্ক+ত</etym>
@@ -83175,7 +83175,7 @@
         <sense>
           <def>প্রণয়ী, প্রেমিক।</def>
           <def>পরিচিত ব্যক্তি; বন্ধু।</def>
-          <cit type="translation" xml:lang="en"><quote>Friend (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Friend</quote></cit>
           <cit type="example"><quote>সে আমার পুরনো আশনা বা বন্ধু।</quote></cit>
         </sense>
         <etym><lang>ফারসি</lang></etym>
@@ -83193,7 +83193,7 @@
           <def>অবৈধ প্রণয়।</def>
           <def>বন্ধুত্ব।</def>
           <def>প্রেম, প্রণয়, বিণ. আশাযুক্ত। স্ত্রী. আশান্বিতা/আশান্বিতা/।</def>
-          <cit type="translation" xml:lang="en"><quote>Illicit love (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Illicit love</quote></cit>
           <cit type="example"><quote>তাদের মধ্যে গোপন আশনাই বা প্রেম চলছে।</quote></cit>
         </sense>
         <etym><lang>ফারসি</lang></etym>
@@ -83212,7 +83212,7 @@
           <def>নিকট-বর্তী।</def>
           <def>চারদিকের</def>
           <def>নিকটবর্তী।</def>
-          <cit type="translation" xml:lang="en"><quote>Surroundings (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Surroundings</quote></cit>
           <cit type="example"><quote>বাড়ির আশপাশ পরিষ্কার রাখা উচিত।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>পার্শ্ব &gt;</etym>
@@ -83230,7 +83230,7 @@
           <def>ঐশ্বর্য, বিভব (বিষয়-আশয়)।</def>
           <def>অন্তঃকরণ; প্রবৃত্তি (সদাশয়)।</def>
           <def>বাসনা, অভিলাষ; আশা (আশয় পূরণ)।</def>
-          <cit type="translation" xml:lang="en"><quote>Intention (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Intention</quote></cit>
           <cit type="example"><quote>তার হৃদয়ের আশয় বা অভিপ্রায় বোঝা কঠিন।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শী+অ</etym>
@@ -83246,7 +83246,7 @@
         <sense>
           <def>আনুমানিক</def>
           <def>গ্রাম ওজনের অধুনালুপ্ত স্বর্ণমুদ্রাবিশেষ।</def>
-          <cit type="translation" xml:lang="en"><quote>Gold coin (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Gold coin</quote></cit>
           <cit type="example"><quote>রাজা ভিখারিকে একটি স্বর্ণের আশরফি দান করলেন।</quote></cit>
         </sense>
         <etym><lang>ফারসি</lang></etym>
@@ -83261,7 +83261,7 @@
         </gramGrp>
         <sense>
           <def>ভদ্রলোক, সম্ভ্রান্ত ব্যক্তি। আশরাফুল মখলুকাত /আশ্রাফুল মখলুকাত্/ বি. সৃষ্টির সেরা জীব; মানব জাতি।</def>
-          <cit type="translation" xml:lang="en"><quote>Noble (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Noble</quote></cit>
           <cit type="example"><quote>আশরাফ বা অভিজাত বংশে তার জন্ম।</quote></cit>
         </sense>
         <etym><lang>আরবি</lang></etym>
@@ -83294,7 +83294,7 @@
           <def>কামনা, ইচ্ছা।</def>
           <def>সম্ভাবনা।</def>
           <def>সন্দেহ, সংশয়।</def>
-          <cit type="translation" xml:lang="en"><quote>Wishing (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Wishing</quote></cit>
           <cit type="example"><quote>আমি তোমার সাফল্য আশংসন বা কামনা করি।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শনস্+অন</etym>
@@ -83311,7 +83311,7 @@
           <def>আশা</def>
           <def>সম্ভাবনা</def>
           <def>প্রশংসা।</def>
-          <cit type="translation" xml:lang="en"><quote>Hope (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Hope</quote></cit>
           <cit type="example"><quote>তার মনে জয়ের আশংসা বা আশা জেগে উঠল।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√শস্+অ+আ(টাপ্)</etym>
@@ -83326,7 +83326,7 @@
           <def>কাঙ্ক্ষিত কোনো কিছু পাওয়ার বাসনা; প্রত্যাশা (চাকরি পাওয়ার আশা)।</def>
           <def>আশ্বাস; ভরসা (আশা দেওয়া)।</def>
           <def>দিক (পূর্বাশা)।</def>
-          <cit type="translation" xml:lang="en"><quote>Hope (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Hope</quote></cit>
           <cit type="example"><quote>আমি আশা করি তুমি ভালো আছ।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আ+√অশ্+অ+আ(টাপ্)</etym>
@@ -83341,7 +83341,7 @@
         </gramGrp>
         <sense>
           <def>আশা করা হয়নি এমন, অপ্রত্যাশিত (আশাতীত সাফল্য)। আশা দেওয়া /আশা দেওআ/ ক্রিবি. আশ্বাস বা ভরসা দেওয়া।</def>
-          <cit type="translation" xml:lang="en"><quote>Unexpected (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Unexpected</quote></cit>
           <cit type="example"><quote>ব্যবসায় এবার আশাতীত লাভ হয়েছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>আশা+অতি+√ই+ত</etym>
@@ -88266,8 +88266,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ফুট-পাউন্ড পদ্ধতিতে দৈর্ঘ্যের পরিমাপবিশেষ, এক ফুট দৈর্ঘ্যের বারো ভাগের এক ভাগ বা আনুমানিক ২.৫</def>
-          <def>সেন্টিমিটার দৈর্ঘ্য, inch.</def>
+          <def>ফুট-পাউন্ড পদ্ধতিতে দৈর্ঘ্যের পরিমাপবিশেষ, এক ফুট দৈর্ঘ্যের বারো ভাগের এক ভাগ বা আনুমানিক ২.৫ সেন্টিমিটার দৈর্ঘ্য, inch.</def>
           <cit type="translation" xml:lang="en"><quote>Inch</quote></cit>
           <cit type="example"><quote>টেবিলটি দৈর্ঘ্যে ত্রিশ ইঞ্চি।</quote></cit>
         </sense>
@@ -92064,7 +92063,7 @@
           <def>গুরু।</def>
           <def>দেবতার স্থান বা তীর্থক্ষেত্র জ্ঞাপক চিহ্নবিশেষ।</def>
           <def>বিণ. শ্রেষ্ঠ; প্রধান।</def>
-          <cit type="translation" xml:lang="en"><quote>God (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>God</quote></cit>
           <cit type="example"><quote>ঈশ্বর সবার মঙ্গল করুন।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>ঈশ্বর</etym>
@@ -132045,11 +132044,7 @@
         </form>
         
         <sense>
-          <def>, করিয়ে ৫.</def>
-          <def>কাট্ ধাতু কাটতাম, কেটেছিলাম, কাটছিলাম, কাটলাম, কেটেছি, কাটছি, কাটি, কাটব; কাটাতাম, কাটিয়েছিলাম, কাটাচ্ছিলাম, কাটালাম, কাটিয়েছি, কাটাচ্ছি, কাটাই, কাটাব কাটাতে, কেটেছিলে, কাটছিলে, কাটলে, কেটেছ, কাটছ, কাটো, কাটবে, কেটো; কাটাতে, কাটিয়েছিলে, কাটাচ্ছিলে, কাটালে, কাটিয়েছ, কাটাচ্ছ, কাটাও, কাটাবে, কাটিয়ো কাটতি(স), কেটেছিলি, কাটছিলি, কাটলি, কেটেছিস, কাটছিস, কাটিস, কাট, কাটবি; কাটাতি, কাটিয়েছিলি, কাটাচ্ছিলি, কাটালি, কাটিয়েছিস, কাটাচ্ছিস, কাটাস, কাটা, কাটাবি কাটত, কেটেছিল, কাটছিল, কাটল, কেটেছে, কাটছে, কাটে, কাটুক, কাটবে; কাটাত, কাটিয়েছিল, কাটাচ্ছিল, কাটাল, কাটিয়েছে, কাটাচ্ছে, কাটায়, কাটাক, কাটাবে কাটতেন, কেটেছিলেন, কাটছিলেন, কাটলেন, কেটেছেন, কাটছেন, কাটেন, কাটেন, কাটবেন; কাটাতেন, কাটিয়েছিলেন, কাটাচ্ছিলেন, কাটালেন, কাটিয়েছেন, কাটাচ্ছেন, কাটান, কাটাবেন কেটে, কাটিয়ে 5.4 খা ধাতু খেতাম, খেয়েছিলাম, খাচ্ছিলাম, খেলাম, খেয়েছি, খাচ্ছি, খাই, খাব; খাওয়াতাম, খাইয়েছিলাম, খাওয়াচ্ছিলাম, খাওয়ালাম, খাইয়েছি, খাওয়াচ্ছি, খাওয়াই, খাওয়াব 1 1 খেতে, খেয়েছিলে, খাচ্ছিলে, খেলে, খেয়েছ, খাচ্ছ, খাও, খেয়ো, খাবে; খাওয়াতে, খাইয়েছিলে, খাওয়াচ্ছিলে, খাওয়ালে, খাইয়েছ, খাওয়াচ্ছ, খাওয়াও, খাইয়ো, খাওয়াবে খেতি(স), খেয়েছিলি, খাচ্ছিলি, খেলি, খেয়েছিস, খাওয়াচ্ছিস, খাস, খাবি, খা; খাওয়াতি, খাইয়েছিলি, খাওয়াচ্ছিলি, খাওয়ালি, খাইয়েছিস, খাওয়াচ্ছিস, খাওয়াস, খাওয়াবি, খাওয়া খেতো, খেয়েছিল, খাচ্ছিল, খেলো, খেয়েছে, খাচ্ছে, খায়, খাবে, খাক; খাওয়াত, খাইয়েছিল, খাওয়াচ্ছিল, খাওয়াল, খাইয়েছে, খাওয়াচ্ছে, খাওয়ায়, খাওয়াবে, খাওয়াক খেতেন, খেয়েছিলেন, খাচ্ছিলেন, খেলেন, খেয়েছেন, খাচ্ছেন, খান, খাবেন; খাওয়াতেন, খাইয়েছিলেন, খাওয়াচ্ছিলেন, খাওয়ালেন, খাইয়েছেন, খাওয়াচ্ছেন, খাওয়ান, খাওয়াবেন খেয়ে, খাইয়ে ৫.</def>
-          <def>দি ধাতু দিতাম, দিয়েছিলাম, দিচ্ছিলাম, দিলাম, দিয়েছি, দিচ্ছি, দিই, দেবো; দেওয়াতাম, দিইয়েছিলাম, দেওয়াচ্ছিলাম, দেওয়ালাম, দিইয়েছি, দেওয়াচ্ছি, দেওয়াই, দেওয়াব দিতে, দিয়েছিলে, দিচ্ছিলে, দিলে, দিয়েছ, দিচ্ছ, দাও, দিয়ো, দেবে; দেওয়াতে, দিইয়েছিলে, দেওয়াচ্ছিলে, দেওয়ালে, দিইয়েছ, দেওয়াচ্ছ, দেওয়াও, দিইয়ো, দেওয়াবে দিতি(স), দিয়েছিলি, দিচ্ছিলি, দিলি, দিয়েছিস, দিচ্ছিস, দিস, দিবি, দে; দেওয়াতি, দিইয়েছিলি, দেওয়াচ্ছিলি, দেওয়ালি, দিইয়েছিস, দেওয়াচ্ছিস, দেওয়াস, দেওয়াবি, দেওয়া দিত, দিয়েছিল, দিচ্ছিল, দিলো, দিয়েছে, দিচ্ছে, দেয়, দেবে দিক; দেওয়াত, দিইয়েছিল, দেওয়াচ্ছিল, দেওয়ালো, দিইয়েছে, দেওয়াচ্ছে, দেওয়ায়, দেওয়াবে, দেওয়াক দিতেন, দিয়েছিলেন, দিচ্ছিলেন, দিলেন, দিয়েছেন, দিচ্ছেন, দেন, দেবেন, দিন; দেওয়াতেন, দিইয়েছিলেন, দেওয়াচ্ছিলেন, দিইয়েছেন, দেওয়াচ্ছেন, দেওয়াবেন, দেওয়ান দিয়ে দেওয়ালেন, 1 1 ৫.</def>
-          <def>দৌড়া ধাতু দৌড়াতাম, দৌড়েছিলাম, দৌড়াচ্ছিলাম, দৌড়ালাম, দৌড়েছি, দৌড়াচ্ছি, দৌড়াই, দৌড়াব দৌড়াতে, দৌড়েছিলে, দৌড়াচ্ছিলে, দৌড়ালে, দৌড়েছ, দৌড়াচ্ছ, দৌড়াও, দৌড়াবে দৌড়াতি(স), দৌড়েছিলি, দৌড়াচ্ছিলি, দৌড়ালি, দৌড়েছিস, দৌড়াচ্ছিস, দৌড়াস, দৌড়াবি, দৌড়া দৌড়াত, দৌড়েছিল, দৌড়াচ্ছিল, দৌড়াল, দৌড়েছে, দৌড়াচ্ছে, দৌড়ায়, দৌড়াবে, দৌড়াক দৌড়াতেন, দৌড়েছিলেন, দৌড়াচ্ছিলেন, দৌড়ালেন, দৌড়েছেন, দৌড়াচ্ছেন, দৌড়ান, দৌড়াবেন দৌড়ে 5.7 যা ধাতু যেতাম, গিয়েছিলাম, যাচ্ছিলাম, গেলাম, গিয়েছি, যাচ্ছি, যাই, যাব; যাওয়াতাম, যাইয়েছিলাম, যাওয়াচ্ছিলাম, যাওয়ালাম, যাইয়েছি, যাওয়াচ্ছি, যাওয়াই, যাওয়াব যেতে, গিয়েছিলে, যাচ্ছিলে, গেলে, গিয়েছ, যাচ্ছ, যাও, যেয়ো, যাবে; যাওয়াতে, যাইয়েছিলে, যাওয়াচ্ছিলে, যাওয়ালে, যাইয়েছ, যাওয়াচ্ছ, যাওয়াও, যাইয়ো, যাওয়াবে যেতি(স), গিয়েছিলি, যাচ্ছিলি, গেলি, গিয়েছিস, যাচ্ছিস, যাস, যাবি, যা; যাওয়াতি, যাইয়েছিলি, যাওয়াচ্ছিলি, যাওয়ালি, যাইয়েছিস, যাওয়াচ্ছিস, যাওয়াস, যাওয়াবি, যাওয়া যেত, গিয়েছিল, যাচ্ছিল, গেল, গিয়েছে, যাচ্ছে, যায়, যাবে, যাক; যাওয়াত, যাইয়েছিল, যাওয়াচ্ছিল, যাওয়াল, যাইয়েছে, যাওয়াচ্ছে, যাওয়ায়, যাওয়াবে, যাওয়াক যেতেন, গিয়েছিলেন, যাচ্ছিলেন, গেলেন, গিয়েছেন, যাচ্ছেন, যান, যাবেন; যাওয়াতেন, যাইয়েছিলেন, যাওয়াচ্ছিলেন, যাওয়ালেন, যাইয়েছেন, যাওয়াচ্ছেন, যাওয়ান, যাওয়াবেন গিয়ে 1 1 ৫.</def>
-          <def>শিখ্ ধাতু শিখতাম, শিখেছিলাম, শিখছিলাম, শিখলাম, শিখেছি, শিখছি, শিখি, শিখব; শেখাতাম, শিখিয়েছিলাম, শেখাচ্ছিলাম, শেখালাম, শিখিয়েছি, শেখাচ্ছি, শেখাই, শেখাব শিখতে, শিখেছিলে, শিখছিলে, শিখলে, শিখেছ, শিখছ, শেখো, শিখো, শিখবে; শেখাতে, শিখিয়েছিলে, শেখাচ্ছিলে, শেখালে, শিখিয়েছ, শেখাচ্ছ, শেখাও, শিখিয়ো, শেখাবে শিখতি(স), শিখেছিলি, শিখছিলি, শিখলি, শিখেছিস, শিখছিস, শিখিস, শিখবি, শেখ; শেখাতি, শিখিয়েছিলি, শেখাচ্ছিলি, শেখালি, শিখিয়েছিস, শেখাচ্ছিস, শেখাস, শেখাবি, শেখা শিখত, শিখেছিল, শিখছিল, শিখল, শিখেছে, শিখছে, শেখে, শিখবে, শিখুক; শেখাত, শিখিয়েছিল, শেখাচ্ছিল, শেখাল, শিখিয়েছে, শেখাচ্ছে, শেখায়, শেখাবে, শেখাক শিখতেন, শিখেছিলেন, শিখছিলেন, শিখলেন, শিখেছেন, শিখছেন, শেখেন, শিখবেন; শেখাতেন, শিখিয়েছিলেন, শেখাচ্ছিলেন, শেখালেন, শিখিয়েছেন, শেখাচ্ছেন, শেখান, শেখাবেন শিখে, শিখিয়ে ৫.</def>
+          <def>করিয়ে</def>
           <cit type="translation" xml:lang="en"><quote>Doing / By hand</quote></cit>
           <cit type="example"><quote>সে খুব মনোযোগ দিয়ে কাজ করে।</quote></cit>
         </sense>
@@ -140122,9 +140117,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>জমির পরিমাপবিশেষ (৬৬.৮</def>
-          <def>বর্গমিটার বা</def>
-          <def>বর্গফুট আয়তন)।</def>
+          <def>জমির পরিমাপবিশেষ (৬৬.৮ বর্গমিটার)।</def>
           <cit type="translation" xml:lang="en"><quote>Katha (unit of land measure)</quote></cit>
           <cit type="example"><quote>পাঁচ কাঠা জমিতে বাড়িটি তৈরি হয়েছে।</quote></cit>
         </sense>
@@ -141423,8 +141416,7 @@
           <def>ছেঁড়া কাপড়ের টুকরো।</def>
           <def>মনসামঙ্গল কাব্যে মনসাকে প্রদত্ত নাম।</def>
           <def>তবলা প্রভৃতি বাদ্যযন্ত্রের প্রান্তদেশ।</def>
-          <def>জমির আয়তনবিশেষ (আনুমানিক ২৯১৮.০</def>
-          <def>বর্গমিটার)।</def>
+          <def>জমির আয়তনবিশেষ (আনুমানিক ২৯১৮.০ বর্গমিটার)।</def>
           <cit type="translation" xml:lang="en"><quote>Rag / Small piece of cloth</quote></cit>
           <cit type="example"><quote>এক কানি জমিতে এবার ভালো ধানের ফলন হয়েছে।</quote></cit>
         </sense>
@@ -144372,7 +144364,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>১. বন্দিরূপে কারাগারে বাস বা অবস্থিতি।</def>
+          <def>বন্দিরূপে কারাগারে বাস বা অবস্থিতি।</def>
           <def>বন্দিত্ব দশা।</def>
           <cit type="translation" xml:lang="en"><quote>Incarceration</quote></cit>
           <cit type="example"><quote>দীর্ঘ দশ বছর কারাবাস শেষে তিনি মুক্তি পেলেন।</quote></cit>
@@ -148099,8 +148091,7 @@
         </gramGrp>
         <sense>
           <def>সীমা (পরাকাষ্ঠা)।</def>
-          <def>সময়ের অতি সূক্ষ্ম পরিমাপ বিশেষ (প্রায় ০.২</def>
-          <def>সেকেন্ড)।</def>
+          <def>সময়ের অতি সূক্ষ্ম পরিমাপ বিশেষ (প্রায় ০.২ সেকেন্ড)।</def>
           <cit type="translation" xml:lang="en"><quote>Limit / Direction</quote></cit>
           <cit type="example"><quote>দৌড় প্রতিযোগিতার শেষ সীমানা বা কাষ্ঠা স্পর্শ করলেই জয়ী হবে।</quote></cit>
         </sense>
@@ -149547,10 +149538,9 @@
         </gramGrp>
         <sense>
           <def>সংশয়সূচক প্রশ্নবাচক শব্দ যার উত্তর &apos;হ্যাঁ&apos; কিংবা &apos;না&apos; (সে কি আসবে?)।</def>
-          <def>অথবা (ছেলে কি মেয়ে কেউ একজন)। তুল. কী (পৃ ৩০৮)। কিছু কিছু /কিছু কিছু / বিণ. অল্পস্বল্প (কিছু কিছু কাজ বাকি রয়েছে)। ক্রিবিণ, সামান্য পরিমাণে। কিউবিক টন /কিউবিক্ টন্/ বি.</def>
-          <def>ঘনফুট বা ১.১৩২</def>
-          <def>ঘনমিটার আয়তন (জাহাজে পণ্য পরিবহণের জন্য</def>
-          <def>ঘনফুট আয়তনকে এক টন ওজনরূপে গণ্য করা হয়)।</def>
+          <def>অথবা (ছেলে কি মেয়ে কেউ একজন)। তুল. কী (পৃ ৩০৮)। কিছু কিছু /কিছু কিছু / বিণ. অল্পস্বল্প (কিছু কিছু কাজ বাকি রয়েছে)।</def>
+          <def>ক্রিবিণ. সামান্য পরিমাণে।</def>
+          <def>কিউবিক টন /কিউবিক্ টন্/ বি. ঘনফুট বা ১.১৩২ ঘনমিটার আয়তন (জাহাজে পণ্য পরিবহণের জন্য ঘনফুট আয়তনকে এক টন ওজনরূপে গণ্য করা হয়)।</def>
           <cit type="translation" xml:lang="en"><quote>What</quote></cit>
           <cit type="example"><quote>তুমি কি খাবে? (প্রশ্নবোধক অব্যয়)।</quote></cit>
         </sense>
@@ -172430,9 +172420,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>যে মাটির pH মান ৭.</def>
-          <def>বা তার</def>
-          <def>বেশি, সাজিমাটি, লোনা মাটি।</def>
+          <def>যে মাটির pH মান ৭ বা তার বেশি, সাজিমাটি, লোনা মাটি।</def>
           <cit type="translation" xml:lang="en"><quote>Saline soil</quote></cit>
           <cit type="example"><quote>ক্ষারমৃত্তিকা বা লবণাক্ত মাটিতে নারকেল ভালো জন্মে।</quote></cit>
         </sense>
@@ -187285,8 +187273,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ইঞ্চি বা ৯১.</def>
-          <def>সেন্টি মিটার দৈর্ঘ্যের পরিমাপ, আনুমানিক দুই হাত।</def>
+          <def>৩৬ ইঞ্চি বা ৯১.৪৪ সেন্টিমিটার দৈর্ঘ্যের পরিমাপ, আনুমানিক দুই হাত।</def>
           <cit type="translation" xml:lang="en"><quote>Elephant</quote></cit>
           <cit type="example"><quote>দর্জি জামা তৈরির জন্য দুই গজ কাপড় মেপে নিল।</quote></cit>
         </sense>
@@ -192259,8 +192246,9 @@
           <def>কড়া, তীব্র।</def>
           <def>উত্তেজক।</def>
           <def>মহার্ঘ, চড়া (বাজার গরম)।</def>
-          <def>টাটকা (গরম খবর)। ৭. শীতনিবারক (গরম কাপড়)। বি.</def>
-          <def>তাপ।</def>
+          <def>টাটকা (গরম খবর)।</def>
+          <def>শীতনিবারক (গরম কাপড়)।</def>
+          <def>বি. তাপ।</def>
           <def>গ্রীষ্ম (গরমকাল)।</def>
           <def>দর্প, অহংকার (টাকার গরম)।</def>
           <def>ঔদ্ধত্য, উগ্রতা।</def>
@@ -208166,7 +208154,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>গোশালা। ২. গোচারণভূমি।</def>
+          <def>গোশালা।</def>
+          <def>গোচারণভূমি।</def>
           <def>সভাস্থল।</def>
           <def>জোট।</def>
           <cit type="translation" xml:lang="en"><quote>Pasture</quote></cit>
@@ -209432,11 +209421,7 @@
         </form>
         
         <sense>
-          <def>[ই.] বি. তরল পদার্থের আয়তনের অধুনালুপ্ত একক (</def>
-          <def>ব্রিটিশ গ্যালন = ৪.৫</def>
-          <def>লিটার।</def>
-          <def>মার্কিন গ্যালন = ৩.৭</def>
-          <def>লিটার), gallon.</def>
+          <def>[ই.] বি. তরল পদার্থের আয়তনের অধুনালুপ্ত একক (ব্রিটিশ গ্যালন = ৪.৫ লিটার। মার্কিন গ্যালন = ৩.৭ লিটার), gallon.</def>
           <cit type="translation" xml:lang="en"><quote>Gallon</quote></cit>
           <cit type="example"><quote>গাড়িটাতে দশ গ্যালন তেল ধরে।</quote></cit>
         </sense>
@@ -210377,7 +210362,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>১. পাড়াগাঁ, পল্লি।</def>
+          <def>পাড়াগাঁ, পল্লি।</def>
           <def>ক্ষুদ্র জনপদ।</def>
           <def>সংগীতের ত্রিবিধ স্বরবিভাগ (ষড়জ মধ্যম ও গান্ধার)।</def>
           <def>প্রবাহ, স্বরগ্রামের ওঠানামা (উচ্চগ্রাম)।</def>
@@ -214092,19 +214077,21 @@
           <orth>ঘাট¹</orth>
           <pron>ঘাট্</pron>
         </form>
-        
+        <gramGrp>
+          <pos>বিশেষ্য</pos>
+        </gramGrp>
         <sense>
-          <def>[স. ঘট্ট&gt;] বি.</def>
           <def>পুকুর নদী বা জলাশয়ে নামার জায়গা।</def>
           <def>নৌকা বা জাহাজ ভিড়ানোর স্থান।</def>
           <def>বাদ্যযন্ত্রের সুরের পর্দা, reed.</def>
           <def>প্রবেশ পথ; ঘাঁটি।</def>
-          <def>নৌবাহিত পণ্যের ওপর ধার্য শুল্ক, কুর। ৭. পর্বত (পশ্চিমঘাট)।</def>
+          <def>নৌবাহিত পণ্যের ওপর ধার্য শুল্ক, কুর।</def>
+          <def>পর্বত (পশ্চিমঘাট)।</def>
           <def>গিরিসংকট।</def>
           <cit type="translation" xml:lang="en"><quote>Ghat / Landing place / Wharf</quote></cit>
           <cit type="example"><quote>নৌকাটি নদীর ঘাট¹-এ বাঁধা আছে।</quote></cit>
         </sense>
-        
+        <etym><lang>সংস্কৃত</lang>ঘট্ট &gt;</etym>
       </entry>
       <entry xml:id="entry_13733">
         <form>
@@ -218051,14 +218038,20 @@
         </gramGrp>
         <sense>
           <def>চাকা।</def>
-          <def>চাকার</def>
-          <def>আকৃতিযুক্ত বস্তু; কোনো নগরকে বেষ্টন করে নির্মিত চক্রাকার পথ (চক্ররেল)।</def>
+          <def>চাকার আকৃতিযুক্ত বস্তু; কোনো নগরকে বেষ্টন করে নির্মিত চক্রাকার পথ (চক্ররেল)।</def>
           <def>আবর্তনশীল বস্তু (কুম্ভচক্র)।</def>
           <def>ক্রম, পরম্পরা (ঘটনাচক্র)।</def>
           <def>ঘুরপাক।</def>
           <def>প্রাচীন অস্ত্রবিশেষ (সুদর্শন চক্র)।</def>
           <def>পুরাণোক্ত ব্যূহ তৈরির কৌশলবিশেষ (চক্রব্যূহ)।</def>
-          <def>হাতের তালু আঙুল ও পদতলের মণ্ডলাকার রেখা। ৯. কয়েকটি গ্রামের সমষ্টি। ১১. সাপের ফণা। ১২. চক্রান্ত। ১৩. গুচ্ছ। ১৪. তান্ত্রিক সাধনার জন্য উপবেশনের ভঙ্গি (চক্রাসন)। ১৫. যোগশাস্ত্রমতে দেহমধ্যস্থ বিভাগ (নাভিচক্র)। ১৬. গ্রহনক্ষত্রের অবস্থান-নির্দেশক ছক (রাশিচক্র)।</def>
+          <def>হাতের তালু আঙুল ও পদতলের মণ্ডলাকার রেখা।</def>
+          <def>কয়েকটি গ্রামের সমষ্টি।</def>
+          <def>সাপের ফণা।</def>
+          <def>চক্রান্ত।</def>
+          <def>গুচ্ছ।</def>
+          <def>তান্ত্রিক সাধনার জন্য উপবেশনের ভঙ্গি (চক্রাসন)।</def>
+          <def>যোগশাস্ত্রমতে দেহমধ্যস্থ বিভাগ (নাভিচক্র)।</def>
+          <def>গ্রহনক্ষত্রের অবস্থান-নির্দেশক ছক (রাশিচক্র)।</def>
           <cit type="translation" xml:lang="en"><quote>Wheel / Cycle / Circle / Plot</quote></cit>
           <cit type="example"><quote>কুমোর তার চাকা বা চক্র ঘুরিয়ে মাটির পাত্র বানাচ্ছে।</quote></cit>
         </sense>
@@ -226314,8 +226307,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>শুক্ল প্রতিপদ থেকে অমাবস্যা পর্যন্ত চন্দ্রের গতিদ্বারা নিরূপিত মাস (আনুমানিক ২৯.</def>
-          <def>দিন)।</def>
+          <def>শুক্ল প্রতিপদ থেকে অমাবস্যা পর্যন্ত চন্দ্রের গতিদ্বারা নিরূপিত মাস (আনুমানিক ২৯ দিন)।</def>
           <cit type="translation" xml:lang="en"><quote>Lunar month</quote></cit>
           <cit type="example"><quote>২৯ বা ৩০ দিনে এক চান্দ্রমাস পূর্ণ হয়।</quote></cit>
         </sense>
@@ -241011,11 +241003,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ওজনের অধুনালুপ্ত পরিমাপ (আনুমানিক ৫৮.</def>
-          <def>গ্রাম)।</def>
-          <def>ভূমির পরিমাপবিশেষ (আনুমানিক এক কাঠার</def>
-          <def>ভাগের এক ভাগ বা ৪.১৮০</def>
-          <def>বর্গমিটার)।</def>
+          <def>ওজনের অধুনালুপ্ত পরিমাপ (আনুমানিক ৫৮.৩ গ্রাম)।</def>
+          <def>ভূমির পরিমাপবিশেষ (আনুমানিক এক কাঠার ১৬ ভাগের এক ভাগ বা ৪.১৮০ বর্গমিটার)।</def>
           <cit type="translation" xml:lang="en"><quote>Chatak (Unit of weight/measure)</quote></cit>
           <cit type="example"><quote>আমাকে এক ছটাক আদা দিন।</quote></cit>
         </sense>
@@ -261650,8 +261639,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>আফ্রিকার বনাঞ্চলে বিচরণ করে এমন লম্বা গলাবিশিষ্ট তৃণভোজী স্তন্যপায়ী চতুষ্পদ প্রাণী যার সামনের পা পেছনের পায়ের চেয়ে লম্বা (পৃথিবীর সবচেয়ে উঁচু প্রাণী যার উচ্চতা আনুমানিক ৫.</def>
-          <def>মিটার), giraffe.</def>
+          <def>আফ্রিকার বনাঞ্চলে বিচরণ করে এমন লম্বা গলাবিশিষ্ট তৃণভোজী স্তন্যপায়ী চতুষ্পদ প্রাণী যার সামনের পা পেছনের পায়ের চেয়ে লম্বা (পৃথিবীর সবচেয়ে উঁচু প্রাণী যার উচ্চতা আনুমানিক ৫ মিটার), giraffe.</def>
           <cit type="translation" xml:lang="en"><quote>Giraffe</quote></cit>
           <cit type="example"><quote>জিরাফ একটি লম্বা গলার প্রাণী।</quote></cit>
         </sense>
@@ -267960,15 +267948,10 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>লং টন (২ পাউন্ড বা ১০১৬.০</def>
-          <def>কিলোগ্রাম)।</def>
-          <def>শর্ট টন (২ পাউন্ড বা ৯০৭.১</def>
-          <def>কিলোগ্রাম)।</def>
-          <def>মেট্রিক টন (১ কিলোগ্রাম বা</def>
-          <def>পাউন্ড)।</def>
-          <def>কিউবিক টন (১.১৩২</def>
-          <def>ঘনমিটার বা</def>
-          <def>ঘনফুট আয়তন)।</def>
+          <def>লং টন (২ পাউন্ড বা ১০১৬.০ কিলোগ্রাম)।</def>
+          <def>শর্ট টন (২ পাউন্ড বা ৯০৭.১ কিলোগ্রাম)।</def>
+          <def>মেট্রিক টন (১ কিলোগ্রাম)।</def>
+          <def>কিউবিক টন (১.১৩২ ঘনমিটার আয়তন)।</def>
           <cit type="translation" xml:lang="en"><quote>Tone</quote></cit>
           <cit type="example"><quote>টন বা সুর ঠিক করে গান গাও।</quote></cit>
         </sense>
@@ -279135,11 +279118,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>মুদ্রণশিল্পে ব্যবহৃত ৫৫.৮</def>
-          <def>সেন্টিমিটার লম্বা ও ৪৫.৭</def>
-          <def>সেন্টিমিটার চওড়া (২</def>
-          <def>×</def>
-          <def>ইঞ্চি) মাপের কাগজ, demy.</def>
+          <def>মুদ্রণশিল্পে ব্যবহৃত ৫৫.৮ সেন্টিমিটার লম্বা ও ৪৫.৭ সেন্টিমিটার চওড়া মাপের কাগজ, demy.</def>
           <cit type="translation" xml:lang="en"><quote>Demy (paper size)</quote></cit>
           <cit type="example"><quote>এটি একটি ডিমাই বা বিশেষ মাপের কাগজ।</quote></cit>
         </sense>
@@ -280893,9 +280872,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>তরল পদার্থের পরিমাপবিশেষ (৩.৮৮</def>
-          <def>গ্রাম বা</def>
-          <def>গ্রেন), dram.</def>
+          <def>তরল পদার্থের পরিমাপবিশেষ (৩.৮৮ গ্রাম), dram.</def>
           <cit type="translation" xml:lang="en"><quote>Drum (musical)</quote></cit>
           <cit type="example"><quote>তেলের ড্রাম¹ -টি গড়িয়ে নিয়ে যাওয়া হচ্ছে।</quote></cit>
         </sense>
@@ -290650,7 +290627,8 @@
           <def>নবযৌবন লাভ করেছে এমন।</def>
           <def>নতুন (তরুণ পত্র)।</def>
           <def>নবোদিত (তরুণ সূর্য)।</def>
-          <def>অপরিণত (তরুণ বয়স)। বি. ১. নবযুবক।</def>
+          <def>অপরিণত (তরুণ বয়স)।</def>
+          <def>বি. নবযুবক।</def>
           <def>কিশোর বালক।</def>
           <cit type="translation" xml:lang="en"><quote>Young / Youthful</quote></cit>
           <cit type="example"><quote>তরুণ সমাজ দেশের ভবিষ্যৎ।</quote></cit>
@@ -305655,9 +305633,7 @@
         </gramGrp>
         <sense>
           <def>ওজনের পরিমাপবিশেষ;</def>
-          <def>রতি, এক সেরে</def>
-          <def>ভাগের একভাগ, (আনুমানিক ১১.৬৬</def>
-          <def>গ্রাম)।</def>
+          <def>রতি, এক সেরের ৮০ ভাগের একভাগ, (আনুমানিক ১১.৬৬ গ্রাম)।</def>
           <cit type="translation" xml:lang="en"><quote>To lift / To pluck / To collect</quote></cit>
           <cit type="example"><quote>বাগান থেকে ফুল তোলা নিষেধ।</quote></cit>
         </sense>
@@ -365504,7 +365480,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>১. বেদ; তন্ত্র- শাস্ত্রবিশেষ।</def>
+          <def>বেদ; তন্ত্র-শাস্ত্রবিশেষ।</def>
           <def>নগর, লোকালয়।</def>
           <def>বণিকসঙ্ঘ।</def>
           <def>পথ।</def>
@@ -398457,7 +398433,8 @@
           <pos>বিশেষণ</pos>
         </gramGrp>
         <sense>
-          <def>বর্ধিত করা হয়েছে এমন, amplified. ২. সম্প্রসারিত, enlarged.</def>
+          <def>বর্ধিত করা হয়েছে এমন, amplified.</def>
+          <def>সম্প্রসারিত, enlarged.</def>
           <cit type="translation" xml:lang="en"><quote>Enlarged / Expanded</quote></cit>
           <cit type="example"><quote>বইটির পরিবর্ধিত সংস্করণ শীঘ্রই প্রকাশিত হবে।</quote></cit>
         </sense>
@@ -403437,8 +403414,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>পাঁচসের ওজনের বাটখারা। বিণ. আনুমানিক ৪.৬</def>
-          <def>কেজি ওজনবিশিষ্ট।</def>
+          <def>পাঁচসের ওজনের বাটখারা।</def>
+          <def>বিণ. আনুমানিক ৪.৬ কেজি ওজনবিশিষ্ট।</def>
           <cit type="translation" xml:lang="en"><quote>A measure of weight (five seers)</quote></cit>
           <cit type="example"><quote>সুন্দরবনে পসুরি গাছ দেখা যায়।</quote></cit>
         </sense>
@@ -403822,9 +403799,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>তরল পদার্থের আয়তনের পরিমাপ (ব্রিটিশ পাইন্ট = ০.৫৬</def>
-          <def>লিটার; মার্কিন পাইন্ট = ০.৪৭</def>
-          <def>লিটার)।</def>
+          <def>তরল পদার্থের আয়তনের পরিমাপ (ব্রিটিশ পাইন্ট = ০.৫৬ লিটার; মার্কিন পাইন্ট = ০.৪৭ লিটার)।</def>
           <cit type="translation" xml:lang="en"><quote>Pint</quote></cit>
           <cit type="example"><quote>এক পাইন্ট রক্ত দিতে হবে।</quote></cit>
         </sense>
@@ -403917,8 +403892,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ওজনের পরিমাপ (৪৫৩.</def>
-          <def>গ্রাম)।</def>
+          <def>ওজনের পরিমাপ (৪৫৩.৫৯২ গ্রাম)।</def>
           <def>ব্রিটিশ মুদ্রার একক।</def>
           <cit type="translation" xml:lang="en"><quote>Pound</quote></cit>
           <cit type="example"><quote>কেকের ওজন দুই পাউন্ড।</quote></cit>
@@ -404780,9 +404754,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>জমির পরিমাপবিশেষ (৩৯,২৭২.</def>
-          <def>বর্গফুট বা</def>
-          <def>ডেসিম্যাল পরিমাণ জমি)।</def>
+          <def>জমির পরিমাপবিশেষ (৩৯,২৭২ বর্গফুট পরিমাণ জমি)।</def>
           <cit type="translation" xml:lang="en"><quote>Transformed</quote></cit>
           <cit type="example"><quote>শিকারি পাখিত বা ফাঁদে পাখি ধরেছে।</quote></cit>
         </sense>
@@ -421797,7 +421769,8 @@
         </gramGrp>
         <sense>
           <def>পুরুষত্ব, পৌরুষ।</def>
-          <def>শৌর্য। ৩. (ব্যা.) শব্দের পুরুষবাচকতা।</def>
+          <def>শৌর্য।</def>
+          <def>(ব্যা.) শব্দের পুরুষবাচকতা।</def>
           <cit type="translation" xml:lang="en"><quote>Manhood / Virility</quote></cit>
           <cit type="example"><quote>তার পুংস্ত্ব বা পুরুষত্ব নিয়ে প্রশ্ন তোলা ঠিক নয়।</quote></cit>
         </sense>
@@ -445373,8 +445346,8 @@
         </gramGrp>
         <sense>
           <def>প্রান্তবর্তী।</def>
-          <def>প্রান্তসংক্রান্ত। প্রান্তিক চাষি /প্রাতিক্ চাশি/ বি. যে ভূমিহীন চাষিকে (বা যার কৃষিজমির পরিমাণ ০.</def>
-          <def>একরের কম) জীবিকানির্বাহের জন্য কৃষিকাজ ব্যতীত অন্য কাজ করতে হয়;</def>
+          <def>প্রান্তসংক্রান্ত।</def>
+          <def>প্রান্তিক চাষি /প্রাতিক্ চাশি/ বি. যে ভূমিহীন চাষিকে (বা যার কৃষিজমির পরিমাণ ০.৪৯ একরের কম) জীবিকানির্বাহের জন্য কৃষিকাজ ব্যতীত অন্য কাজ করতে হয়;</def>
           <cit type="translation" xml:lang="en"><quote>Marginal</quote></cit>
           <cit type="example"><quote>সরকার প্রান্তিক কৃষকদের জন্য ঋণের ব্যবস্থা করেছে।</quote></cit>
         </sense>
@@ -467932,7 +467905,7 @@
         </gramGrp>
         <sense>
           <def>বল দেয় এমন, বলদায়ক।</def>
-          <cit type="translation" xml:lang="en"><quote>Ox (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Ox</quote></cit>
           <cit type="example"><quote>অংকটা এত সহজ, তুমি কি একটা বলদ যে বুঝতে পারছ না?</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বল+√দা+অ</etym>
@@ -479795,7 +479768,7 @@
           <def>সুন্দর (বামলোচনা)।</def>
           <def>জলপথের গভীরতা (সাড়ে তিন বা চার হাত) মাপার এককবিশেষ।</def>
           <def>বিণ. ওই গভীরতাবিশিষ্ট; বাঁও -এর সাধু রূপ।</def>
-          <cit type="translation" xml:lang="en"><quote>Left (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Left</quote></cit>
           <cit type="example"><quote>রাস্তার বাম দিক দিয়ে হাঁটা নিরাপদ।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>√বাম</etym>
@@ -479831,7 +479804,7 @@
           <def>পুরাণে বর্ণিত অবতারবিশেষ।</def>
           <def>খর্বাকৃতি বা খুব বেঁটে মানুষ, dwarf.</def>
           <def>বিণ. খুব বেঁটে।</def>
-          <cit type="translation" xml:lang="en"><quote>Dwarf (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Dwarf</quote></cit>
           <cit type="example"><quote>সার্কাসে একজন বামন খেলা দেখাচ্ছিল।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>ব্রাহ্মণ &gt;</etym>
@@ -480144,7 +480117,7 @@
           <def>[স. √বায়ি+অন] বি.</def>
           <def>পূজন।</def>
           <def>পিঠাবিশেষ।</def>
-          <cit type="translation" xml:lang="en"><quote>Weaving (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Weaving</quote></cit>
           <cit type="example"><quote>তাঁতি বায়ন কার্যে ব্যস্ত।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বাদন &gt;</etym>
@@ -481157,7 +481130,7 @@
         <sense>
           <def>ক্রিবি. বন্ধন ছিন্ন করা।</def>
           <def>বন্ধন ছিন্ন হয়েছে এমন।</def>
-          <cit type="translation" xml:lang="en"><quote>Breaking bonds (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Breaking bonds</quote></cit>
           <cit type="example"><quote>বাঁধনছেঁড়া আনন্দে সে নেচে উঠল।</quote></cit>
         </sense>
         <etym><lang>বাংলা</lang></etym>
@@ -483320,8 +483293,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ভূমি পরিমাপের একক বিশেষ, ১৩৩৭.</def>
-          <def>বর্গমিটার (১৪ বর্গফুট),</def>
+          <def>ভূমি পরিমাপের একক বিশেষ, ১৩৩৭ বর্গমিটার (১৪ বর্গফুট),</def>
           <def>কাঠা।</def>
           <cit type="translation" xml:lang="en"><quote>Bigha (Land measure)</quote></cit>
           <cit type="example"><quote>কৃষকের পাঁচ বিঘা জমি আছে।</quote></cit>
@@ -483503,7 +483475,7 @@
           <def>বিণ.</def>
           <def>ইতস্তত বিচরণ করে এমন।</def>
           <def>ইতস্তত ভ্রমণকারী।</def>
-          <cit type="translation" xml:lang="en"><quote>Obstacle (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Obstacle</quote></cit>
           <cit type="example"><quote>শুভ কাজে অনেক বিঘ্ন আসে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√জি+ত</etym>
@@ -496268,7 +496240,7 @@
           <def>সর্বত্র ব্যাপ্ত, সর্বব্যাপী।</def>
           <def>পরমেশ্বর।</def>
           <def>মহাভারতে বর্ণিত প্রাচীন নগর (যেখানে পাণ্ডবগণ অজ্ঞাতবাসে ছিলেন)।</def>
-          <cit type="translation" xml:lang="en"><quote>Huge (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Huge</quote></cit>
           <cit type="example"><quote>মাঠের মাঝখানে একটি বিরাট বটগাছ আছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√রাজ+ক্বিপ্</etym>
@@ -496956,7 +496928,7 @@
           <def>/ [স. বি+লয়] বিণ.</def>
           <def>ত্রুটিপূর্ণ লয়- বিশিষ্ট।</def>
           <def>বেতালা।</def>
-          <cit type="translation" xml:lang="en"><quote>Dissolution (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Dissolution</quote></cit>
           <cit type="example"><quote>প্রলয়ে সৃষ্টির বিলয় ঘটে।</quote></cit>
         </sense>
         
@@ -497025,7 +496997,7 @@
           <def>ইউরোপ।</def>
           <def>বিদেশ।</def>
           <def>অনাদায়ি টাকা।</def>
-          <cit type="translation" xml:lang="en"><quote>England (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>England</quote></cit>
           <cit type="example"><quote>তিনি ব্যারিস্টারি পড়তে বিলাত গিয়েছিলেন।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বিলয় &gt;</etym>
@@ -497635,7 +497607,7 @@
           <def>বি. শিব, মহাদেব।</def>
           <def>চোখ।</def>
           <def>দর্শন।</def>
-          <cit type="translation" xml:lang="en"><quote>Eye (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Eye</quote></cit>
           <cit type="example"><quote>ত্রিনেত্র বা বিলোচন খুললে সৃষ্টি ধ্বংস হবে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+লোচন</etym>
@@ -497806,14 +497778,15 @@
         <sense>
           <def>/ [বা.] বি. স্রোতোহীন বড়ো জলাশয়, হাওড়।</def>
           <def>/ [ই. bill] বি.</def>
-          <def>বিক্রেতা কর্তৃক ক্রেতাকে প্রদত্ত পণ্যাদির পরিমাণ ও মূল্যসংবলিত রশিদ। ২. বেতন বা পারিশ্রমিক হিসাবে প্রাপ্য অর্থের বিবরণ।</def>
+          <def>বিক্রেতা কর্তৃক ক্রেতাকে প্রদত্ত পণ্যাদির পরিমাণ ও মূল্যসংবলিত রশিদ।</def>
+          <def>বেতন বা পারিশ্রমিক হিসাবে প্রাপ্য অর্থের বিবরণ।</def>
           <def>পণ্য সরবরাহ বা পরিষেবার মূল্য হিসেবে প্রদেয় অর্থ।</def>
           <def>সংসদ বা বিধানসভায় উপস্থাপিত আইনের খসড়া।</def>
           <def>হুন্ডি।</def>
           <def>/ [স. √বিল্+অ] বি.</def>
           <def>ছিদ্র।</def>
           <def>সুড়ঙ্গ।</def>
-          <cit type="translation" xml:lang="en"><quote>Bill (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Bill</quote></cit>
           <cit type="example"><quote>বর্ষাকালে বিল জলে ভরে যায়।</quote></cit>
         </sense>
         
@@ -497924,7 +497897,7 @@
         <sense>
           <def>কার্তিকেয়।</def>
           <def>শাখা নেই এমন, শাখাহীন।</def>
-          <cit type="translation" xml:lang="en"><quote>Branched (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Branched</quote></cit>
           <cit type="example"><quote>দেবসেনাপতি বিশাখ ময়ূরে চড়ে যুদ্ধে গেলেন।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বিশাখা+অ</etym>
@@ -498471,7 +498444,7 @@
         <sense>
           <def>শোকহীন, অশোক। স্ত্রী. বিশোকা /বিশোকা/।</def>
           <def>লালচে কমলা রঙের মৃদুগন্ধ ফুল বা তার চিরহরিৎ বৃক্ষ, অশোক।</def>
-          <cit type="translation" xml:lang="en"><quote>Free from grief (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Free from grief</quote></cit>
           <cit type="example"><quote>অশোক বনে সীতা বিশোক ছিলেন না।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+শোক</etym>
@@ -501409,7 +501382,7 @@
         <sense>
           <def>‘বিষ্ণু’-র আঞ্চলিক রূপ।</def>
           <def>জগতের পালন কর্তা, নারায়ণ।</def>
-          <cit type="translation" xml:lang="en"><quote>Vishnu (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Vishnu</quote></cit>
           <cit type="example"><quote>হিন্দুরা ভগবান বিষ্ণুর পূজা করে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বিষ্ণু &gt;</etym>
@@ -501534,7 +501507,7 @@
           <def>উদ্ভব।</def>
           <def>প্রবাহ।</def>
           <def>‘বিস্মরণ’- এর কোমল রূপ।</def>
-          <cit type="translation" xml:lang="en"><quote>Spreading (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Spreading</quote></cit>
           <cit type="example"><quote>গ্যাসের বিসরণ দ্রুত ঘটে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√সৃ+অন</etym>
@@ -501641,7 +501614,7 @@
           <def>মানব দেহের মুখমণ্ডল বা পায়ে উদ্গত স্ট্রেপটোকক্কাস জীবাণু-আক্রান্ত দুরারোগ্য ক্ষতবিশেষ, erysipe- las.</def>
           <def>ছড়িয়ে পড়া</def>
           <def>এক প্রকার চর্মরোগ</def>
-          <cit type="translation" xml:lang="en"><quote>Spreading (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Spreading</quote></cit>
           <cit type="example"><quote>বিসর্প রোগে তার ত্বক লাল হয়ে গেছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√সৃপ্+অ</etym>
@@ -501844,7 +501817,7 @@
           <def>প্রবাহিত।</def>
           <def>পরিস্রুত।</def>
           <def>বি. বিসৃতি /বিসৃতি/। বিহগ। বীজকোষ</def>
-          <cit type="translation" xml:lang="en"><quote>Spread out (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Spread out</quote></cit>
           <cit type="example"><quote>গাছের শিকড় মাটির গভীরে বিসৃত।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√সৃ+ত</etym>
@@ -502884,7 +502857,7 @@
           <def>বৌদ্ধ ধর্মাবলম্বীদের মঠ (বৌদ্ধবিহার)।</def>
           <def>ভ্রমণ, বিচরণ (নৌবিহার)।</def>
           <def>ক্রীড়া; রতিক্রীড়া।</def>
-          <cit type="translation" xml:lang="en"><quote>Roaming / Bihar (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Roaming / Bihar</quote></cit>
           <cit type="example"><quote>নালন্দা একটি প্রাচীন বৌদ্ধ বিহার।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√হৃ+অ</etym>
@@ -502965,7 +502938,7 @@
           <def>উচিত।</def>
           <def>যথোচিত ব্যবস্থা।</def>
           <def>(বাংলায়) প্রতিবিধান, প্রতিকার (সমস্যার বিহিত করা)।</def>
-          <cit type="translation" xml:lang="en"><quote>Proper (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Proper</quote></cit>
           <cit type="example"><quote>এই সমস্যার একটি বিহিত করা দরকার।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বি+√ধা+ত</etym>
@@ -504283,7 +504256,7 @@
           <def>অনুরোধ করে বা অগ্রিম মূল্যের বিনিময়ে আসন সংরক্ষণ (সিট বুক করা)।</def>
           <def>জাহাজ বা রেলপথে দ্রব্যসামগ্রী প্রেরণের ব্যবস্থা। বুক কাঁপা /বুক কাঁপা/ ক্রিবি. ভয় পাওয়ার ফলে হৃদযন্ত্রের কম্পনের হার বেড়ে যাওয়া।</def>
           <def>বুক; হৃৎপিণ্ড।</def>
-          <cit type="translation" xml:lang="en"><quote>Chest / Book (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Chest / Book</quote></cit>
           <cit type="example"><quote>ভয়ে তার বুক দুরুদুরু করছে।</quote></cit>
         </sense>
         <etym><lang>সংস্কৃত</lang>বক্ষঃ &gt;</etym>
@@ -504671,7 +504644,7 @@
         <sense>
           <def>এশিয়া মহাদেশের গ্রীষ্মমণ্ডলীয় অঞ্চলে জাত এবং শীতকালে ফোটে এমন ছোটো সাদা ফুল বা তার বহু শাখাবিশিষ্ট শিম্বগোত্রীয় উদ্ভিদের বীজ যা মানুষ ও ঘোড়ার খাদ্যরূপে ব্যবহৃত হয়, ছোলা, চণক, চানা।</def>
           <def>গোড়ালি পর্যন্ত আবৃত করে এমন বুটি। বুদ্ধিভ্রম মোটা তলাযুক্ত চামড়া, প্লাস্টিক প্রভৃতির পাদুকা, বুটজুতা, boot.</def>
-          <cit type="translation" xml:lang="en"><quote>Boot / Gram (Duplicate)</quote></cit>
+          <cit type="translation" xml:lang="en"><quote>Boot / Gram</quote></cit>
           <cit type="example"><quote>বিকেলে মুড়ির সাথে বুট খেলাম।</quote></cit>
         </sense>
         <etym><lang>হিন্দি</lang></etym>
@@ -507054,8 +507027,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>তাপমাত্রা কমে যাওয়ার ফলে বাতাসের জলীয় বাষ্প জলবিন্দুতে (০.২</def>
-          <def>মিলিমিটার বা ততোধিক ব্যাসার্ধবিশিষ্ট) পরিণত হয়ে ভূমিতে পতন, বর্ষণ (আয় বৃষ্টি ঝেপে/ধান দেব মেপে)।</def>
+          <def>তাপমাত্রা কমে যাওয়ার ফলে বাতাসের জলীয় বাষ্প জলবিন্দুতে (০.২ মিলিমিটার বা ততোধিক ব্যাসার্ধবিশিষ্ট) পরিণত হয়ে ভূমিতে পতন, বর্ষণ (আয় বৃষ্টি ঝেপে/ধান দেব মেপে)।</def>
           <def>ওপর থেকে ছড়িয়ে ফেলা ফুলের রেণু (পুষ্পবৃষ্টি)।</def>
           <cit type="translation" xml:lang="en"><quote>Rain</quote></cit>
           <cit type="example"><quote>আষাঢ় মাসে খুব বৃষ্টি হয়।</quote></cit>
@@ -511170,8 +511142,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>সমুদ্রগর্ভে তীব্র ভূকম্পন (রিখটার স্কেলে ৬.</def>
-          <def>মাত্রার ঊর্ধ্বে) বা অগ্ন্যুৎপাতের ফলে সমুদ্র উপকূলকে প্লাবিত করে এমন প্রবল বেগে ধেয়ে আসা জলোচ্ছ্বাস, সুনামি, tsunami.</def>
+          <def>সমুদ্রগর্ভে তীব্র ভূকম্পন (রিখটার স্কেলে ৬.৫ মাত্রার ঊর্ধ্বে) বা অগ্ন্যুৎপাতের ফলে সমুদ্র উপকূলকে প্লাবিত করে এমন প্রবল বেগে ধেয়ে আসা জলোচ্ছ্বাস, সুনামি, tsunami.</def>
           <cit type="translation" xml:lang="en"><quote>Rolling waves</quote></cit>
           <cit type="example"><quote>সাগরের বেলোর্মি তীরে আছড়ে পড়ছে।</quote></cit>
         </sense>
@@ -524471,8 +524442,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>সোনা, রুপা প্রভৃতি মূল্যবান ধাতুর ওজনের এককবিশেষ, এক তোলা (আনুমানিক ১১.৬৬</def>
-          <def>গ্রাম)।</def>
+          <def>সোনা, রুপা প্রভৃতি মূল্যবান ধাতুর ওজনের এককবিশেষ, এক তোলা (আনুমানিক ১১.৬৬ গ্রাম)।</def>
           <cit type="translation" xml:lang="en"><quote>Tola (weight measure, approx 11.66g)</quote></cit>
           <cit type="example"><quote>এক ভরি সোনার দাম অনেক বেড়ে গেছে।</quote></cit>
         </sense>
@@ -543835,8 +543805,8 @@
           <def>নিষ্ঠা (মন দিয়ে কাজ করা)।</def>
           <def>মনোযোগ (লেখাপড়ায় মনোনিবেশ)।</def>
           <def>পছন্দ (মনের মতো)।</def>
-          <def>ওজনের অধুনালুপ্ত একক- বিশেষ; চল্লিশ সের (আনুমানিক ৩৭.৩২</def>
-          <def>কিলোগ্রাম)। মন ওঠা /মোন্ ওঠা / ক্রিবি.</def>
+          <def>ওজনের অধুনালুপ্ত একক-বিশেষ; চল্লিশ সের (আনুমানিক ৩৭.৩২ কিলোগ্রাম)।</def>
+          <def>মন ওঠা /মোন্ ওঠা / ক্রিবি.</def>
           <def>আশা মেটা; তৃপ্ত হওয়া।</def>
           <def>আগ্রহ চলে যাওয়া।</def>
           <cit type="translation" xml:lang="en"><quote>Maund (approx 37 kg)</quote></cit>
@@ -554733,9 +554703,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>দূরত্ব বা দৈর্ঘ্যের একক বিশেষ, ১৬০৯.</def>
-          <def>মিটার বা</def>
-          <def>গজ, mile.</def>
+          <def>দূরত্ব বা দৈর্ঘ্যের একক বিশেষ, ১৬০৯ মিটার বা গজ, mile.</def>
           <cit type="translation" xml:lang="en"><quote>Mile</quote></cit>
           <cit type="example"><quote>আমরা হেঁটে গ্রামের মেঠো পথ ধরে অনেক মাইল পথ পাড়ি দিলাম।</quote></cit>
         </sense>
@@ -561152,9 +561120,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>পৃথিবী থেকে ১৪.</def>
-          <def>কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩.</def>
-          <def>লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী সৌরমণ্ডলের গ্রহ উপগ্রহ প্রদক্ষিণ করে, সূর্য, দিবাকর, ভানু, তপন, প্রভাকর, দিনমণি, বিবস্বান, বিভাবসু, মিহির, সবিতা, ভাস্কর।</def>
+          <def>পৃথিবী থেকে ১৪ কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩ লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী সৌরমণ্ডলের গ্রহ উপগ্রহ প্রদক্ষিণ করে, সূর্য, দিবাকর, ভানু, তপন, প্রভাকর, দিনমণি, বিবস্বান, বিভাবসু, মিহির, সবিতা, ভাস্কর।</def>
           <cit type="translation" xml:lang="en"><quote>The Sun</quote></cit>
           <cit type="example"><quote>মধ্যগগনে মার্তণ্ড প্রখর কিরণ দিচ্ছে।</quote></cit>
         </sense>
@@ -563447,10 +563413,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>১. মেট্রিক পদ্ধতিতে দৈর্ঘ্যের এককবিশেষ (</def>
-          <def>মিটার =</def>
-          <def>সেন্টিমিটার), ৩৯.৩</def>
-          <def>ইঞ্চি।</def>
+          <def>মেট্রিক পদ্ধতিতে দৈর্ঘ্যের এককবিশেষ (১ মিটার = ১০০ সেন্টিমিটার), ৩৯.৩৭ ইঞ্চি।</def>
           <def>বিদ্যুৎ গ্যাস প্রভৃতি প্রবাহের পরিমাণ মাপার সরঞ্জাম, meter.</def>
           <cit type="translation" xml:lang="en"><quote>Meter</quote></cit>
           <cit type="example"><quote>ট্যাক্সিতে উঠলে মিটার দেখে ভাড়া দেবেন।</quote></cit>
@@ -564967,8 +564930,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>এক গ্রামের এক হাজার ভাগের এক ভাগ, ০.০৩৫২</def>
-          <def>আউন্স, milligram.</def>
+          <def>এক গ্রামের এক হাজার ভাগের এক ভাগ, ০.০৩৫২ আউন্স, milligram.</def>
           <cit type="translation" xml:lang="en"><quote>Milligram</quote></cit>
           <cit type="example"><quote>সোনার ওজন মিলিগ্রামে মাপা হয়।</quote></cit>
         </sense>
@@ -565652,10 +565614,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>পৃথিবী থেকে ১৪.</def>
-          <def>কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩.</def>
-          <def>লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা</def>
-          <def>সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী ও মুকুলিকা। মুক্তিস্নান</def>
+          <def>পৃথিবী থেকে ১৪ কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ যাকে কেন্দ্র করে পৃথিবী ও মুকুলিকা।</def>
+          <def>মুক্তিস্নান</def>
           <cit type="translation" xml:lang="en"><quote>Sun</quote></cit>
           <cit type="example"><quote>পূর্ব আকাশে মিহির উদিত হচ্ছে।</quote></cit>
         </sense>
@@ -588473,9 +588433,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>পৃথিবী থেকে ১৪.</def>
-          <def>কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকট- তম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩.</def>
-          <def>লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী ও সৌর- মণ্ডলের গ্রহ উপগ্রহ প্রদক্ষিণ করে, আদিত্য, দিবাকর, ভানু, তপন, দিনমণি, ভাস্কর।</def>
+          <def>পৃথিবী থেকে ১৪ কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩ লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী ও সৌরমণ্ডলের গ্রহ উপগ্রহ প্রদক্ষিণ করে।</def>
+          <def>আদিত্য, দিবাকর, ভানু, তপন, দিনমণি, ভাস্কর।</def>
           <cit type="translation" xml:lang="en"><quote>Sun</quote></cit>
           <cit type="example"><quote>পুব আকাশে রবি উদিত হয়েছে।</quote></cit>
         </sense>
@@ -604260,7 +604219,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>অগভীর জলে নৌকা ঠেলে চালানোর জন্য ব্যবহৃত বাঁশের সরু ও লম্বা দণ্ড। ২. আঁকশি।</def>
+          <def>অগভীর জলে নৌকা ঠেলে চালানোর জন্য ব্যবহৃত বাঁশের সরু ও লম্বা দণ্ড।</def>
+          <def>আঁকশি।</def>
           <cit type="translation" xml:lang="en"><quote>Pole (for boat)</quote></cit>
           <cit type="example"><quote>মাঝি লগি দিয়ে নৌকা ঠেলে নিয়ে যাচ্ছে।</quote></cit>
         </sense>
@@ -604873,7 +604833,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>বাসস্থান ২. জায়গির থাকার ব্যবস্থা।</def>
+          <def>বাসস্থান</def>
+          <def>জায়গির থাকার ব্যবস্থা।</def>
           <cit type="translation" xml:lang="en"><quote>Lodging</quote></cit>
           <cit type="example"><quote>ছাত্রজীবনে তিনি এক বাড়িতে লজিং থেকে পড়াশোনা করতেন।</quote></cit>
         </sense>
@@ -610765,9 +610726,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>সূর্যের চেয়ে</def>
-          <def>গুণ উজ্জ্বলতর ও দ্বিগুণ আকৃতিবিশিষ্ট এবং সৌরমণ্ডল থেকে ৮.</def>
-          <def>আলোকবর্ষ দূরে অবস্থিত আকাশে দৃশ্যমান উজ্জ্বলতম যুগ্ম নক্ষত্রবিশেষ, Sirius.</def>
+          <def>সূর্যের চেয়ে ২৩ গুণ উজ্জ্বলতর ও দ্বিগুণ আকৃতিবিশিষ্ট এবং সৌরমণ্ডল থেকে ৮.৬ আলোকবর্ষ দূরে অবস্থিত আকাশে দৃশ্যমান উজ্জ্বলতম যুগ্ম নক্ষত্রবিশেষ, Sirius.</def>
           <def>ব্যাধ।</def>
           <def>লম্পট।</def>
           <cit type="translation" xml:lang="en"><quote>Sirius star/Hunter</quote></cit>
@@ -617443,8 +617402,7 @@
         </gramGrp>
         <sense>
           <def>সপ্তাহের বার বিশেষ, শুক্রবারের পরবর্তী বা রবিবারের পূর্ববর্তী দিন (শনিবার)।</def>
-          <def>সৌরমণ্ডলের বৃহস্পতি ও ইউরেনাস গ্রহের মধ্যবর্তী স্থানে (সূর্য থেকে ৪২.</def>
-          <def>কোটি কিলোমিটার দূরে) আবর্তমান বড়ো চ্যাপটা বলয় দিয়ে ঘেরা হাইড্রোজেনসমৃদ্ধ বায়ুমণ্ডলবিশিষ্ট গ্রহবিশেষ যার ১৮টি উপগ্রহ আছে, saturn.</def>
+          <def>সৌরমণ্ডলের বৃহস্পতি ও ইউরেনাস গ্রহের মধ্যবর্তী স্থানে (সূর্য থেকে ৪২ কোটি কিলোমিটার দূরে) আবর্তমান বড়ো চ্যাপটা বলয় দিয়ে ঘেরা হাইড্রোজেনসমৃদ্ধ বায়ুমণ্ডলবিশিষ্ট গ্রহবিশেষ যার ১৮টি উপগ্রহ আছে, saturn.</def>
           <def>পুরাণে কল্পিত সূর্যের ঔরসে ও ছায়ার গর্ভজাত পুত্র।</def>
           <def>অশুভ বলে কল্পিত গ্রহ (শনির দশা)। (আল.) শত্রু।</def>
           <cit type="translation" xml:lang="en"><quote>Saturn/Shani</quote></cit>
@@ -643974,7 +643932,7 @@
           <pos>বিশেষণ</pos>
         </gramGrp>
         <sense>
-          <def>১. সম্যক আশ্রয়প্রাপ্ত।</def>
+          <def>সম্যক আশ্রয়প্রাপ্ত।</def>
           <def>আচ্ছন্ন, সমাচ্ছন্ন।</def>
           <cit type="translation" xml:lang="en"><quote>Sheltered</quote></cit>
           <cit type="example"><quote>লতাটি গাছটিকে সমাশ্রিত করে বেড়ে উঠছে।</quote></cit>
@@ -649956,7 +649914,8 @@
           <def>সম্যক যোগ, মিলন।</def>
           <def>সংঘটন (অগ্নিসংযোগ)।</def>
           <def>সংলগ্নতা।</def>
-          <def>সম্পর্ক। ৫. বিবাহ।</def>
+          <def>সম্পর্ক।</def>
+          <def>বিবাহ।</def>
           <cit type="translation" xml:lang="en"><quote>Connection / Contact</quote></cit>
           <cit type="example"><quote>ঝড়ের কারণে বিদ্যুতের সংযোগ বিচ্ছিন্ন হয়ে গেছে।</quote></cit>
         </sense>
@@ -665038,8 +664997,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>সমুদ্রগর্ভে তীব্র ভূকম্পন (রিখটার স্কেলে ৬.</def>
-          <def>মাত্রার ঊর্ধ্বে) বা অগ্ন্যুৎ- পাতের ফলে সমুদ্র উপকূলকে প্লাবিত করে এমন প্রবল বেগে ধেয়ে আসা জলোচ্ছ্বাস, সুনামি, tsunami.</def>
+          <def>সমুদ্রগর্ভে তীব্র ভূকম্পন (রিখটার স্কেলে ৬.৫ মাত্রার ঊর্ধ্বে) বা অগ্ন্যুৎপাতের ফলে সমুদ্র উপকূলকে প্লাবিত করে এমন প্রবল বেগে ধেয়ে আসা জলোচ্ছ্বাস, সুনামি, tsunami.</def>
           <cit type="translation" xml:lang="en"><quote>Tsunami</quote></cit>
           <cit type="example"><quote>২০০৪ সালের সুনামি অনেক প্রাণহানি ঘটিয়েছিল।</quote></cit>
         </sense>
@@ -668082,8 +668040,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>যে কাল্পনিক রেখা পৃথিবীকে উত্তর মেরু থেকে ২৩.</def>
-          <def>ডিগ্রি অক্ষাংশ দূরে বেষ্টন করে আছে।</def>
+          <def>যে কাল্পনিক রেখা পৃথিবীকে উত্তর মেরু থেকে ২৩ ডিগ্রি অক্ষাংশ দূরে বেষ্টন করে আছে।</def>
           <cit type="translation" xml:lang="en"><quote>Arctic Circle</quote></cit>
           <cit type="example"><quote>সুমেরুবৃত্তের কাছে দিন অনেক বড় হয়।</quote></cit>
         </sense>
@@ -672195,9 +672152,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>পৃথিবী থেকে ১৪.</def>
-          <def>কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩.</def>
-          <def>লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী ও সৌর মণ্ডলের গ্রহ-উপগ্রহ প্রদক্ষিণ করে, দিবাকর, রবি, ভানু, তপন, প্রভাকর, দিনমণি, বিবস্বান, বিভাবসু, মিত্র, মিহির, সবিতা, ভাস্কর, আদিত্য, মার্তণ্ড, অর্ক, পুষা, সূর, অর্যমা।</def>
+          <def>পৃথিবী থেকে ১৪ কোটি কিলোমিটার দূরে অবস্থিত পৃথিবীর নিকটতম উজ্জ্বল জ্যোতিষ্কবিশেষ (যার ব্যাস ১৩ লক্ষ কিলোমিটার এবং পৃষ্ঠদেশের তাপমাত্রা ৬০০° সেলসিয়াস) যাকে কেন্দ্র করে পৃথিবী ও সৌর মণ্ডলের গ্রহ-উপগ্রহ প্রদক্ষিণ করে।</def>
+          <def>দিবাকর, রবি, ভানু, তপন, প্রভাকর, দিনমণি, বিবস্বান, বিভাবসু, মিত্র, মিহির, সবিতা, ভাস্কর, আদিত্য, মার্তণ্ড, অর্ক, পুষা, সূর, অর্যমা।</def>
           <cit type="translation" xml:lang="en"><quote>Sun</quote></cit>
           <cit type="example"><quote>সূর্য পূর্ব দিকে উদিত হয়।</quote></cit>
         </sense>
@@ -674146,8 +674102,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>(অধুনালুপ্ত) ওজনের এককবিশেষ (আনুমানিক ৯৩৩.</def>
-          <def>গ্রাম)।</def>
+          <def>(অধুনালুপ্ত) ওজনের এককবিশেষ (আনুমানিক ৯৩৩ গ্রাম)।</def>
           <cit type="translation" xml:lang="en"><quote>Seer (unit of weight)</quote></cit>
           <cit type="example"><quote>এক সের দুধ দিন।</quote></cit>
         </sense>
@@ -682068,7 +682023,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ফোড়া। ২. অর্বুদ।</def>
+          <def>ফোড়া।</def>
+          <def>অর্বুদ।</def>
           <cit type="translation" xml:lang="en"><quote>Abscess / Boil / Explosive</quote></cit>
           <cit type="example"><quote>এই রাসায়নিকটি শক্তিশালী স্ফোটক হিসেবে কাজ করে।</quote></cit>
         </sense>
@@ -690562,9 +690518,7 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>ওজনের পরিমাপবিশেষ (১১</def>
-          <def>পাউন্ড বা ৫০.</def>
-          <def>কেজি), hundredweight, cwt.।</def>
+          <def>ওজনের পরিমাপবিশেষ (১১ পাউন্ড বা ৫০ কেজি), hundredweight, cwt.</def>
           <cit type="translation" xml:lang="en"><quote>Hundredweight (cwt)</quote></cit>
           <cit type="example"><quote>বস্তাটি ওজনে প্রায় এক হন্দর হবে।</quote></cit>
         </sense>
@@ -693934,7 +693888,8 @@
           <pos>বিশেষ্য</pos>
         </gramGrp>
         <sense>
-          <def>আশ্রয়হীন ব্যক্তি; নিঃস্ব। ২. হীনবংশ।</def>
+          <def>আশ্রয়হীন ব্যক্তি; নিঃস্ব।</def>
+          <def>হীনবংশ।</def>
           <cit type="translation" xml:lang="en"><quote>Homelessness / Destitution</quote></cit>
           <cit type="example"><quote>বন্যায় ঘরবাড়ি হারিয়ে অনেকের হাঘর দশা হয়েছে।</quote></cit>
         </sense>
@@ -705828,29 +705783,6 @@
         </gramGrp>
         <sense>
           <def>আহ্লাদযুক্ত, সহর্ষ।</def>
-          <def>সালে।</def>
-          <def>1429</def>
-          <def>তৎসম শব্দ ১.</def>
-          <def>এই নিয়মে বর্ণিত ব্যতিক্রম ছাড়া তৎসম বা সংস্কৃত শব্দের নির্দিষ্ট বানান অপরিবর্তিত থাকবে। ১.</def>
-          <def>যেসব তৎসম শব্দে ই ঈ বা উ ঊ উভয় শুদ্ধ কেবল সেসব শব্দে ই বা উ এবং তার কারচিহ্ন হবে। যেমন : ১.</def>
-          <def>কিংবদন্তি, খঞ্জনি, চিৎকার, চুল্লি, তরণি, ধমনি, ধরণি, নাড়ি, পঞ্জি, পদবি, পল্লি, ভঙ্গি, মঞ্জরি, মসি, যুবতি, রচনাবলি, লহরি, শ্রেণি, সরণি, সূচিপত্র: ঊর্ণা, ঊষা। রেফের পর ব্যঞ্জনবর্ণের দ্বিত্ব হবে না। যেমন : ১.</def>
-          <def>অর্জুন, ঊর্ধ্ব, কর্ম, কার্তিক, কার্য, বার্ধক্য, মূর্ছা, সূর্য ইত্যাদির পরিবর্তে যথাক্রমে অর্জন, ঊর্ধ্ব, কর্ম, কার্তিক, কার্য, বার্ধক্য, মূর্ছা, সূর্য ইত্যাদি হবে। সন্ধির ক্ষেত্রে ক খ গ ঘ পরে থাকলে পূর্ব পদের অন্তস্থিত ম্ স্থানে অনুস্বার (ং) হবে। যেমন : অহম্ + কার = অহংকার এভাবে ভয়ংকর, সংগীত, শুভংকর, হৃদয়ংগম, সংঘটন। 1 ১.</def>
-          <def>সন্ধিবদ্ধ না হলে ঙ স্থানে ং হবে না। যেমন : অঙ্ক, অঙ্গ, আকাঙ্ক্ষা, আতঙ্ক, কঙ্কাল, গঙ্গা, বঙ্কিম, বঙ্গ, লঙ্ঘন, শঙ্কা, শৃঙ্খলা, সঙ্গে, সঙ্গী। সংস্কৃত ইন্-প্রত্যয়ান্ত শব্দের দীর্ঘ ঈ-কারান্ত রূপ সমাসবদ্ধ হলে সংস্কৃত ব্যাকরণের নিয়ম অনুযায়ী সেগুলিতে হ্রস্ব ই- কার হয়। যেমন : গুণী→ গুণিজন, প্রাণী → প্রাণিবিদ্যা, মন্ত্রী → মন্ত্রিপরিষদ। তবে এগুলির সমাসবদ্ধ রূপে ঈ-কারের ব্যবহারও চলতে পারে। যেমন : গুণী→ গুণীজন, প্রাণী→ প্রাণীবিদ্যা, মন্ত্রী⇒ মন্ত্রীপরিষদ। ইন্-প্রত্যয়ান্ত শব্দের সঙ্গে -ত্ব ও -তা প্রত্যয় যুক্ত হলে ই- কার হবে। যেমন : কৃতী→ কৃতিত্ব, প্রতিযোগিতা, দায়ী⇒ দায়িত্ব, প্রতিযোগী→ মন্ত্রী মন্ত্রিত্ব, সহযোগী→ সহযোগিতা। ১.</def>
-          <def>বিসর্গ (ঃ) শব্দের শেষে বিসর্গ (ঃ) থাকবে না। যেমন : ইতস্তত, কার্যত, ক্রমশ, পুনঃপুন, প্রথমত, প্রধানত, প্রয়াত, প্রায়শ, ফলত, বস্তুত, মূলত। এছাড়া নিম্নলিখিত ক্ষেত্রে শব্দমধ্যস্থ বিসর্গ-বর্জিত রূপ গৃহীত হবে। যেমন : দুস্থ, নিস্তব্ধ, নিস্পৃহ, নিশ্বাস। 1 1 অতৎসম শব্দ ২.</def>
-          <def>ই, ঈ, উ, ঊ সকল অতৎসম অর্থাৎ তদ্ভব, দেশি, বিদেশি, মিশ্র শব্দে কেবল ই এবং উ এবং এদের কারচিহ্ন ব্যবহৃত হবে। যেমন : আরবি, আসামি, ইংরেজি, ইমান, ইরানি, উনিশ, ওকালতি, কাহিনি, কুমির, কেরামতি, খুশি, খেয়ালি, গাড়ি, গোয়ালিনি, চাচি, জমিদারি, জাপানি, জার্মানি, টুপি, তরকারি, দাড়ি, দাদি, দাবি, দিঘি, দিদি, নানি, নিচু, পশমি, পাখি, পাগলামি, পাগলি, পিসি, ফরাসি, ফরিয়াদি, ফারসি, ফিরিঙ্গি, বর্ণালি, বাঁশি, বাঙালি, বাড়ি, বিবি, বুড়ি, বেআইনি, বেশি, বোমাবাজি, ভারি (অত্যন্ত অর্থে), মামি, মালি, মাসি, মাস্টারি, রানি, রুপালি, রেশমি, শাড়ি, সরকারি, সিন্ধি, সোনালি, হাতি, হিজরি, হিন্দি, হেঁয়ালি। চুন, পুজো, পুব, মুলা, মুলো। পদাশ্রিত নির্দেশক টি-তে ই-কার হবে। যেমন : ছেলেটি, বইটি, লোকটি। সর্বনাম, বিশেষণ, ক্রিয়া-বিশেষণ ও যোজক পদরূপে কী শব্দটি ঈ-কার দিয়ে লেখা হবে। যেমন : এটা কী বই? কী আনন্দ! কী আর বলব? কী করছ? কী করে যাব? কী খেলে? কী জানি? কী দুরাশা! তোমার কী! কী বুদ্ধি নিয়ে এসেছিলে! কী পড়ো? কী যে করি! কী বাংলা কী ইংরেজি উভয় ভাষায় তিনি পারদর্শী। 1 1 কীভাবে, কীরকম, কীরূপে প্রভৃতি শব্দেও ঈ-কার হবে। যেসব প্রশ্নবাচক বাক্যের উত্তর হ্যাঁ বা না হবে, সেইসব বাক্যে ব্যবহৃত ‘কি&apos; হ্রস্ব ই-কার দিয়ে লেখা হবে। যেমন : তুমি কি যাবে? সে কি এসেছিল? এ, অ্যা বাংলায় এ বর্ণ বা -েকার দিয়ে এ এবং অ্যা এই উভয় ধ্বনি নিদের্শিত হয়। যেমন : কেন, কেনো (ক্রয় করো); খেলা, খেলি; গেল, গেলে, গেছে; দেখা, দেখি; জেনো, যেন। তবে কিছু তদ্ভব এবং বিশেষভাবে দেশি শব্দ রয়েছে যেগুলির ্যা-কার যুক্ত রূপ বহুল পরিচিত। যেমন : ব্যাঙ, ল্যাঠা। এসব শব্দে ্যা অপরিবর্তিত থাকবে। বিদেশি শব্দে ক্ষেত্র-অনুযায়ী অ্যা বা ্যা-কার ব্যবহৃত হবে। যেমন : ২.</def>
-          <def>অ্যাকাউন্ট, অ্যান্ড (and), অ্যাসিড, ক্যাসেট, ব্যাংক, ভ্যাট, ম্যানেজার, হ্যাট। বাংলা অ-ধ্বনির উচ্চারণ বহু ক্ষেত্রে ও-র মতো হয়। শব্দশেষের এসব অ-ধ্বনি ও-কার দিয়ে লেখা যেতে পারে। যেমন : কালো, খাটো, ছোটো, ভালো; এগারো, বারো, তেরো, পনেরো, ষোলো, সতেরো, আঠারো; করানো, খাওয়ানো, চড়ানো, চরানো, চালানো, দেখানো, নামানো, হাসানো; পাঠানো, বসানো, শেখানো, শোনানো, 1 1 কুড়ানো, নিকানো, বাঁকানো, বাঁধানো, ঘোরালো, জোরালো, ধারালো, প্যাচানো; করো, চড়ো, জেনো, ধরো, পড়ো, বলো, বসো, শেখো; করাতো, কেনো, দেবো, হতো, হবো, হলো; কোনো, মতো। ভবিষ্যৎ অনুজ্ঞায় শব্দের আদিতেও ও-কার লেখা যেতে পারে। যেমন : ২.</def>
-          <def>কোরো, বোলো, বোসো। শব্দের শেষে প্রাসঙ্গিক ক্ষেত্রে সাধারণভাবে অনুস্বার (ং) ব্যবহৃত হবে। যেমন : গাং, ঢং, পালং, রং, রাং, সং। তবে অনুস্বারের সঙ্গে স্বর যুক্ত হলে ও হবে। যেমন : বাঙালি, ভাঙা, রঙিন, রঙের। বাংলা ও বাংলাদেশ শব্দে অনুস্বার থাকবে। 2.5 ক্ষ, খ অতৎসম শব্দ খিদে, খুদ, খুদে, খুর (গবাদি পশুর পায়ের শেষ প্রান্ত), খেত, খ্যাপা ইত্যাদি লেখা হবে। 2.6 জ, য বাংলায় প্রচলিত বিদেশি শব্দ সাধারণভাবে বাংলা ভাষার ধ্বনিপদ্ধতি-অনুযায়ী লিখতে হবে। যেমন : কাগজ, জাদু, জাহাজ, জুলুম, জেব্রা, বাজার, হাজার। 1 1 ইসলাম ধর্ম-সংক্রান্ত কয়েকটি শব্দে বিকল্পে ‘য’ লেখা যেতে পারে। যেমন : আযান, ওযু, কাযা, নামায, মুয়াজ্জিন, যোহর, রমযান, হযরত। ২.</def>
-          <def>মূর্ধন্য ণ, দন্ত্য ন অতৎসম শব্দের বানানে ণ ব্যবহার করা হবে না। যেমন : অঘ্রান, ইরান, কান, কোরান, গভর্নর, গুনতি, গোনা, ঝরনা, ধরন, পরান, রানি, সোনা, হর্ন তৎসম শব্দে ট ঠ ড ঢ-য়ের পূর্বে যুক্ত নাসিক্যবর্ণ ণ হয়, যেমন : কণ্টক, প্রচণ্ড, লুণ্ঠন। কিন্তু অতৎসম শব্দের ক্ষেত্রে ট ঠ ড ঢ-য়ের আগে কেবল ন হবে। যেমন : ২.</def>
-          <def>গুন্ডা, ঝান্ডা, ঠান্ডা, ডান্ডা, লন্ঠন। শ, ষ, স বিদেশি শব্দের ক্ষেত্রে &apos;ষ&apos; ব্যবহারের প্রয়োজন নেই। যেমন : কিশমিশ, নাশতা, পোশাক, বেহেশত, শখ, শয়তান, শরবত, শরম, শহর, শামিয়ানা, শার্ট, শৌখিন; আপস, জিনিস, মসলা, সন, সাদা, সাল (বৎসর), স্মার্ট, হিসাব; স্টল, স্টাইল, স্টিমার, স্ট্রিট, স্টুডিয়ো, স্টেশন, স্টোর। ইসলাম, তসলিম, মুসলমান, মুসলিম, সালাত, সালাম; এশা, শাওয়াল (হিজরি মাস), শাবান (হিজরি মাস)। ইংরেজি ও ইংরেজির মাধ্যমে আগত বিদেশি s ধ্বনির জন্য স এবং - sh, -sion, -ssion, -tion প্রভৃতি বর্ণগুচ্ছ বা ধ্বনির জন্য শ ব্যবহৃত হবে। যেমন : 1 1 পাসপোর্ট, বাস; ক্যাশ; টেলিভিশন; মিশন, সেশন; রেশন, স্টেশন। যেখানে বাংলায় বিদেশি শব্দের বানান পরিবর্তিত হয়ে স ছ - এর রূপ লাভ করেছে সেখানে ছ-এর ব্যবহার থাকবে। যেমন : তছনছ, পছন্দ, মিছরি, মিছিল। ২.</def>
-          <def>বিদেশি শব্দ ও যুক্তবর্ণ বাংলায় বিদেশি শব্দের আদিতে বর্ণবিশ্লেষ সম্ভব নয়। এগুলো যুক্তবর্ণ দিয়ে লিখতে হবে। যেমন : স্টেশন, স্ট্রিট, স্প্রিং। তবে অন্য ক্ষেত্রে বিশ্লেষ করা যায়। যেমন : ২.১০ মার্কস, শেকসপিয়র, ইসরাফিল। হস-চিহ্ন হস-চিহ্ন যথাসম্ভব বর্জন করা হবে। যেমন : কলকল, করলেন, কাত, চট, চেক, জজ, ঝরঝর, টক, টন, টাক, ডিশ, তছনছ, ফটফট, বললেন, শখ, হুক। তবে যদি অর্থবিভ্রান্তি বা ভুল উচ্চারণের আশঙ্কা থাকে তাহলে হস-চিহ্ন ব্যবহার করা যেতে পারে। যেমন : 2.11 উহ্, বাহ্, যাহ্। ঊর্ধ্ব-কমা ঊর্ধ্ব-কমা যথাসম্ভব বর্জন করা হবে। যেমন : বলে (বলিয়া), হয়ে, দুজন, চাল (চাউল), আল (আইল)। 1 1 বিবিধ ৩.</def>
-          <def>সমাসবদ্ধ শব্দগুলি যথাসম্ভব একসঙ্গে লিখতে হবে। যেমন : অদৃষ্টপূর্ব, অনাস্বাদিতপূর্ব, নেশাগ্রস্ত, পিতাপুত্র, পূর্বপরিচিত, বিষাদমণ্ডিত, মঙ্গলবার, রবিবার, লক্ষ্যভ্রষ্ট, সংবাদপত্র, সংযতবাক, সমস্যাপূর্ণ, স্বভাবগতভাবে। বিশেষ প্রয়োজনে সমাসবদ্ধ শব্দটিকে এক বা একাধিক হাইফেন (-) দিয়ে যুক্ত করা যায়। যেমন : ৩.</def>
-          <def>কিছু-না-কিছু, জল-স্থল-আকাশ, বাপ-বেটা, বেটা-বেটি, মা-ছেলে, মা-মেয়ে। বিশেষণ পদ সাধারণভাবে পরবর্তী পদের সঙ্গে যুক্ত হবে না। যেমন : ৩.</def>
-          <def>ভালো দিন, লাল গোলাপ, সুগন্ধ ফুল, সুনীল আকাশ, সুন্দরী মেয়ে, স্তব্ধ মধ্যাহ্ন। না-বাচক না এবং নি-এর প্রথমটি (না) স্বতন্ত্র পদ হিসেবে এবং দ্বিতীয়টি (নি) সমাসবদ্ধ হিসেবে ব্যবহৃত হবে। যেমন : করি না, কিন্তু করিনি। এছাড়া শব্দের পূর্বে না-বাচক উপসর্গ ‘না’ উত্তরপদের সঙ্গে যুক্ত থাকবে। যেমন : নাবালক, নারাজ, নাহক। অর্থ পরিস্ফুট করার জন্য কোনো কোনো ক্ষেত্রে প্রয়োজন অনুভূত হলে না-এর পর হাইফেন ব্যবহার করা যায়। যেমন : না-গোনা পাখি, না-বলা বাণী, না-শোনা কথা। 1 1 ৩.</def>
-          <def>অধিকন্তু অর্থে ব্যবহৃত ‘ও’ প্রত্যয় শব্দের সঙ্গে কার-চিহ্ন রূপে যুক্ত না হয়ে পূর্ণ রূপে শব্দের পরে যুক্ত হবে। যেমন : আজও, আমারও, কালও, তোমারও ৩.</def>
-          <def>নিশ্চয়ার্থক ‘ই” শব্দের সঙ্গে কার-চিহ্ন রূপে যুক্ত না হয়ে পূর্ণ রূপে শব্দের পরে যুক্ত হবে। যেমন : আজই, এখনই।</def>
-          <def>ব্যক্তি, প্রতিষ্ঠান বা সংস্থার নাম ব্যক্তি, প্রতিষ্ঠান বা সংস্থার নাম এই নিয়মের আওতাভুক্ত নয়।</def>
-          <def>উঠ ধাতু উঠতাম, উঠেছিলাম, উঠছিলাম, উঠলাম, উঠেছি, উঠছি, উঠি, উঠব; ওঠাতাম, উঠিয়েছিলাম, ওঠাচ্ছিলাম, ওঠালাম, উঠিয়েছি, ওঠাচ্ছি, ওঠাই, ওঠাব 1 1 (তুমি) উঠতে, উঠেছিলে, উঠছিলে, উঠলে, উঠেছ, উঠছ, ওঠো, উঠবে, উঠো; ওঠাতে, উঠিয়েছিলে, ওঠাচ্ছিলে, ওঠালে, উঠিয়েছ, ওঠাচ্ছ, ওঠাও, ওঠাবে, উঠিয়ো (তুই) উঠতি(স), উঠেছিলি, উঠছিলি, উঠলি, উঠেছিস, উঠছিস, উঠিস, উঠবি, ওঠ; ওঠাতি, উঠিয়েছিলি, ওঠাচ্ছিলি, ওঠালি, উঠিয়েছিস, ওঠাচ্ছিস, ওঠাস, ওঠাবি, ওঠা (সে) উঠত, উঠেছিল, উঠছিল, উঠল, উঠেছে, উঠছে, ওঠে, উঠবে, উঠুক; ওঠাত, উঠিয়েছিল, ওঠাচ্ছিল, ওঠাল, উঠিয়েছে, ওঠাচ্ছে, ওঠায়, ওঠাবে, ওঠাক (আপনি/তিনি) উঠতেন, উঠেছিলেন, উঠছিলেন, উঠলেন, উঠেছেন, উঠছেন, ওঠেন, উঠবেন, উঠুন; ওঠাতেন, উঠিয়েছিলেন, ওঠাচ্ছিলেন, ওঠালেন, উঠিয়েছেন, ওঠাচ্ছেন, ওঠাবেন, ওঠান উঠে, উঠিয়ে ৫.</def>
-          <def>কর্ ধাতু করতাম, করেছিলাম, করছিলাম, করলাম, করেছি, করছি, করি, করব; করাতাম, করিয়েছিলাম, করাচ্ছিলাম, করালাম, করিয়েছি, করাচ্ছি, করাই, করা করতে, করেছিলে, করছিলে, করলে, করেছ, করছ, করো, করবে, কোরো; করাতে, করিয়েছিলে, করাচ্ছিলে, করালে, করিয়েছ, করাচ্ছ, করাও, করাবে, কোরিয়ো করতি(স), করেছিলি, করছিলি, করলি, করেছিস, করছিস, করিস, করবি, কর; করাতি, করিয়েছিলি, করাচ্ছিলি, করালি, করিয়েছিস, করাচ্ছিস, করাস, করাবি, করা করত, করেছিল, করছিল, করল, করেছে, করছে, করে, করবে, করুক; করাতো, করিয়েছিল, করাচ্ছিল, করালো, করিয়েছে, করাচ্ছে, করায়, করাবে, করাক 1 1 করতেন, করেছিলেন, করছিলেন, করলেন, করেছেন, করছেন, করেন, করবেন, করুন; করাতেন, করিয়েছিলেন, করাচ্ছিলেন, করালেন, করিয়েছেন, করাচ্ছেন, করাবেন, করান</def>
           <cit type="translation" xml:lang="en"><quote>Gladdening / Delighting</quote></cit>
           <cit type="example"><quote>এই সংবাদটি অত্যন্ত হ্লাদি বা আনন্দদায়ক।</quote></cit>
         </sense>
@@ -706034,225 +705966,7 @@
         </form>
         
         <sense>
-          <def>মি: /এক্টা পনেরো, সোয়া এক্টা/ ৫ই /পাঁচোই/। ১:২০ মি: /এক্টা বিশ, এক্টা কুড়ি/ ৬ই /ছওই/। ১:২</def>
-          <def>মি: /এক্টা পঁচিশ/ ৭ই /সাতোই/। ১:৩০ মি: /এক্টা ত্রিশ, দেড়টা/ ৮ই /আটোই/। ১:৪</def>
-          <def>14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 25 26 27 28</def>
-          <def>1 2</def>
-          <def>7 8 9 10 3 4 11</def>
-          <def>13 14 15 22</def>
-          <def>29</def>
-          <def>6</def>
-          <def>৩০ 13</def>
-          <def>30 1 2</def>
-          <def>7 8 12 13 14 আষাঢ় 16 17 18</def>
-          <def>July-August 16 17 18 24 25 26 27 28 23 24</def>
-          <def>3 5 30 31</def>
-          <def>10 11 12 6 8</def>
-          <def>14 15 13 14</def>
-          <def>25</def>
-          <def>19 20 21</def>
-          <def>26 27 28 29</def>
-          <def>২০ 3</def>
-          <def>9 10 11</def>
-          <def>12 15 ভাদ্র August September আশ্বিন September-October</def>
-          <def>8 8</def>
-          <def>16 18 20</def>
-          <def>23 24 25 26 27 28</def>
-          <def>30 31 1 2 3 4 22</def>
-          <def>28</def>
-          <def>6 7 8 9 10 11 12 16 17 19 29 23 24 25</def>
-          <def>30 1</def>
-          <def>২৩ 7 8</def>
-          <def>26 27 28 29</def>
-          <def>১৯ 3</def>
-          <def>10 11</def>
-          <def>12 13</def>
-          <def>13 14 15 14 15 কার্তিক October - November অগ্রহায়ণ November-December 8 1 8</def>
-          <def>16 19 22 15 16 20 21</def>
-          <def>23 24</def>
-          <def>30 31</def>
-          <def>28 6 7</def>
-          <def>26 27 28 29</def>
-          <def>২০ 2 3 4</def>
-          <def>8 9 10 11 Am 22</def>
-          <def>22 23 24 25 26 27 28</def>
-          <def>29 30</def>
-          <def>1</def>
-          <def>20 2 3 5</def>
-          <def>6 7 10 11 12</def>
-          <def>30 13 14 13 14</def>
-          <def>বঙ্গাব্দ ও প্রতিসঙ্গী গ্রেগোরীয় বর্ষপঞ্জি পৌষ December - January 15 22 23 24 25</def>
-          <def>29 30 31 16 17 18 19 20 21</def>
-          <def>26 27</def>
-          <def>1 2 8</def>
-          <def>9 10 11 14 15 5 16 17 18 19</def>
-          <def>21</def>
-          <def>28 29 22 4</def>
-          <def>January-February</def>
-          <def>1 20 22 23 24 25 26 27</def>
-          <def>30 31 1</def>
-          <def>6 7 8 9 3</def>
-          <def>10 12 5</def>
-          <def>6 12 13 ফাল্গুন</def>
-          <def>6 February-March চৈত্র 4 16 17 18 19</def>
-          <def>21 22 23 24 25 26</def>
-          <def>28 1</def>
-          <def>28 7 8 March April 15 16 19 21</def>
-          <def>23 24 25 26 27 28</def>
-          <def>3 4 29 30 31 1 2 3 4</def>
-          <def>10 11 12 7 8 10 11</def>
-          <def>৩০ 13 14 ফাল্গুন (অধিবর্ষে) 13 20</def>
-          <def>21 27 28 29 12</def>
-          <def>24 6</def>
-          <def>13 14 February - March</def>
-          <def>18 19</def>
-          <def>23 24 25 26</def>
-          <def>20 2 3 4</def>
-          <def>ইঞ্চি = ২৫.</def>
-          <def>সেন্টিমিটার</def>
-          <def>ফুট =</def>
-          <def>ইঞ্চি = ৩০.৪</def>
-          <def>সেন্টিমিটার</def>
-          <def>গজ =</def>
-          <def>ফুট = ০.৯১৪</def>
-          <def>মিটার = ৯১.৪</def>
-          <def>সেন্টিমিটার</def>
-          <def>মাইল =</def>
-          <def>গজ = ১.৬০</def>
-          <def>কিলোমিটার</def>
-          <def>নটিক্যাল মাইল = ১.১৫০৭৭</def>
-          <def>মাইল = ১.৮৫</def>
-          <def>কিলোমিটার</def>
-          <def>ক্রোশ =</def>
-          <def>গজ = ২.২</def>
-          <def>মাইল = ৩.৬৫</def>
-          <def>কিলোমিটার</def>
-          <def>ইঞ্চি</def>
-          <def>সেন্টিমিটার =</def>
-          <def>ইঞ্চি</def>
-          <def>ডেসিমিটার =</def>
-          <def>সেন্টিমিটার = ৩.১</def>
-          <def>ইঞ্চি</def>
-          <def>মিটার =</def>
-          <def>সেন্টিমিটার = ১.০৯</def>
-          <def>গজ</def>
-          <def>কিলোমিটার =</def>
-          <def>মিটার = ০.৬২১</def>
-          <def>মাইল ক্ষেত্রফল</def>
-          <def>বর্গ ইঞ্চি = ৬.৪</def>
-          <def>বর্গসেন্টিমিটার</def>
-          <def>বর্গফুট =</def>
-          <def>বর্গইঞ্চি = ১২৯.০</def>
-          <def>বর্গসেন্টিমিটার</def>
-          <def>বর্গগজ =</def>
-          <def>বর্গফুট = ০.৮৩</def>
-          <def>বর্গমিটার</def>
-          <def>একর =</def>
-          <def>বর্গগজ = ০.৪০</def>
-          <def>হেক্টর</def>
-          <def>বর্গমাইল =</def>
-          <def>একর =</def>
-          <def>হেক্টর</def>
-          <def>বর্গমিটার = ১০, বর্গসেন্টিমিটার = ১.১৯</def>
-          <def>বর্গগজ</def>
-          <def>বর্গকিলোমিটার =</def>
-          <def>হেক্টর = ০.৩৮</def>
-          <def>বর্গমাইল জমির পরিমাপ (দেশীয়)</def>
-          <def>কাঠা =</def>
-          <def>ছটাক =</def>
-          <def>বর্গফুট = ৬৬.৮</def>
-          <def>বর্গমিটার</def>
-          <def>বিঘা =</def>
-          <def>কাঠা = ১৪, বর্গফুট</def>
-          <def>ঘনইঞ্চি = ১৬.</def>
-          <def>ঘনসেন্টিমিটার</def>
-          <def>ঘনফুট =</def>
-          <def>ঘনইঞ্চি = ০.০২৮</def>
-          <def>ঘনমিটার</def>
-          <def>ঘনগজ =</def>
-          <def>ঘনফুট = ০.৭৬</def>
-          <def>ঘনমিটার তরল</def>
-          <def>পাইন্ট (মার্কিন) = ০.৪৭</def>
-          <def>লিটার</def>
-          <def>গ্যালন (মার্কিন) = ৩.৭৮</def>
-          <def>লিটার</def>
-          <def>পাইন্ট (ব্রিটিশ) = ০.৫৬</def>
-          <def>লিটার</def>
-          <def>গ্যালন (ব্রিটিশ) = ৪.৫৪</def>
-          <def>লিটার ওজন (সোনা ও রুপা)</def>
-          <def>ভরি (তোলা) =</def>
-          <def>আনা = ১১.৬৬</def>
-          <def>গ্রাম</def>
-          <def>আনা = ০.৭২</def>
-          <def>গ্রাম = ১.৩৭</def>
-          <def>আনা</def>
-          <def>সের =</def>
-          <def>তোলা = ৯৩১.৭</def>
-          <def>গ্রাম</def>
-          <def>মন =</def>
-          <def>সের = ৩৭.২</def>
-          <def>কিলোগ্রাম ওজন (সাধারণ)</def>
-          <def>গ্রেইন = ০.০৬৪</def>
-          <def>গ্রাম</def>
-          <def>আউন্স =</def>
-          <def>ড্রাম = ২৮.৩</def>
-          <def>গ্রাম</def>
-          <def>পাউন্ড =</def>
-          <def>আউন্স = ০.৪৫৩</def>
-          <def>কিলোগ্রাম</def>
-          <def>স্টোন (stone) =</def>
-          <def>পাউন্ড = ৬.৩</def>
-          <def>কিলোগ্রাম</def>
-          <def>হন্দর =</def>
-          <def>পাউন্ড = ৫০.৮০ কিলোগ্রাম</def>
-          <def>লং টন =</def>
-          <def>পাউন্ড = ১০১৬.০৬</def>
-          <def>কিলোগ্রাম</def>
-          <def>শর্ট টন = ২, পাউন্ড = ৯০৭.১৮</def>
-          <def>কিলোগ্রাম</def>
-          <def>মিলিগ্রাম = ০.০১৫৪</def>
-          <def>গ্রেইন (grain)</def>
-          <def>গ্রাম = ১, মিলিগ্রাম = ১৫.৪</def>
-          <def>গ্রেইন (grain)</def>
-          <def>ডেকাগ্রাম =</def>
-          <def>গ্রাম = ২.৫</def>
-          <def>ড্রাম</def>
-          <def>হেক্টোগ্রাম =</def>
-          <def>গ্রাম = ৩.৫২</def>
-          <def>আউন্স</def>
-          <def>কিলোগ্রাম = ১, গ্রাম = ২.২০৪</def>
-          <def>পাউন্ড</def>
-          <def>টন (মেট্রিকটন) = ১, কিলোগ্রাম =</def>
-          <def>কুইন্টাল = ০.৯৮৪</def>
-          <def>×</def>
-          <def>৩৩.</def>
-          <def>× ৪৬.</def>
-          <def>A-1</def>
-          <def>×</def>
-          <def>২৩.</def>
-          <def>× ৩৩.</def>
-          <def>A-2</def>
-          <def>×</def>
-          <def>১৬.</def>
-          <def>× ২৩.</def>
-          <def>A-3</def>
-          <def>×</def>
-          <def>১১.</def>
-          <def>× ১৬.</def>
-          <def>A-4</def>
-          <def>×</def>
-          <def>৮.</def>
-          <def>× ১১.</def>
-          <def>A-5</def>
-          <def>×</def>
-          <def>A-6</def>
-          <def>×</def>
-          <def>৪.</def>
-          <def>× ৫.</def>
-          <def>A-7</def>
-          <def>×</def>
-          <def>২.</def>
-          <def>× ৪.১</def>
+          <def>এক হাজার এক</def>
           <cit type="translation" xml:lang="en"><quote>1001 (One thousand and one)</quote></cit>
           <cit type="example"><quote>আরব্য রজনীর ১০০১টি গল্প বিশ্ববিখ্যাত।</quote></cit>
         </sense>

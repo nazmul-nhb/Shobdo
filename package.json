@@ -1,6 +1,6 @@
 {
   "name": "project-shobdo",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
   "main": "scripts/index.mjs",
   "type": "module",
@@ -28,6 +28,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "better-sqlite3": "^13.2.0",
+    "bn-en-dictionary": "^1.0.2",
     "nhb-scripts": "^1.9.2",
     "toolbox-x": "^2.10.0"
   }

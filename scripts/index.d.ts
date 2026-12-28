@@ -1,4 +1,5 @@
 import type { Nullable } from "toolbox-x/types";
+import type { TupleOf } from "toolbox-x/types/utils";
 
 declare global {
 	interface Word {
@@ -14,5 +15,14 @@ declare global {
 	interface Etymology {
 		source_language: Nullable<string>;
 		derivation: string;
+	}
+
+	interface Word2 {
+		pron: TupleOf<Nullable<string>, 2>;
+		bn: string;
+		en: string;
+		bn_syns: string[];
+		en_syns: string[];
+		sents: string[];
 	}
 }

@@ -99,7 +99,7 @@
 	border-radius: 8px;
 }
 
-.simple-counterpart span {
+.simple-counterpart > span:first-child {
 	font-size: 0.78em;
 	font-weight: 700;
 	text-transform: uppercase;

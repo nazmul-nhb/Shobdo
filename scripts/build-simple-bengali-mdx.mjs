@@ -24,7 +24,7 @@ function nonEmptyStrings(value) {
 
 /** @param {unknown} value */
 function pronunciation(value) {
-	return isString(value) ? value.trim() : "";
+	return isString(value) ? `/${value.trim()}/` : "";
 }
 
 /**
@@ -98,14 +98,16 @@ function renderEntry(entry, lookupLanguage) {
 		'<article class="simple-entry" style="--simple-scale: 1">',
 		'<header class="simple-header"><div class="simple-heading">',
 		`<h1 class="simple-word" lang="${lookupLanguage}">${escapeHtml(headword)}</h1>`,
-		pron ? `<span class="simple-pron">/${escapeHtml(pron)}/</span>` : "",
+		pron
+			? `<span class="simple-pron">${isBanglaLookup ? escapeHtml(pron).toLowerCase() : escapeHtml(pron)}</span>`
+			: "",
 		"</div>",
 		'<div class="simple-actions" aria-label="Font size">',
 		'<button class="simple-btn" type="button" data-simple-font="down" title="Smaller text">A−</button>',
 		'<button class="simple-btn" type="button" data-simple-font="up" title="Larger text">A+</button>',
 		"</div></header>",
 		counterpart
-			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b> ${pron ? `<span class="simple-pron">/${escapeHtml(counterPron)}/</span>` : ""}</p>`
+			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b> ${pron ? `<span class="simple-pron">${isBanglaLookup ? escapeHtml(counterPron) : escapeHtml(counterPron).toLowerCase()}</span>` : ""}</p>`
 			: "",
 		renderPanels(entry),
 		"</article>",

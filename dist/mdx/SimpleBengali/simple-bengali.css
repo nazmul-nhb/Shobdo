@@ -100,10 +100,8 @@
 }
 
 .simple-counterpart > span:first-child {
-	font-size: 0.78em;
+	font-size: 1em;
 	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.03em;
 	color: var(--simple-en-text);
 }
 

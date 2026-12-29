@@ -73,7 +73,7 @@ pnpm run build:mdx:ba
 Build the Simple Bengali dictionary from `data/BengaliDictionary.json`:
 
 ```bash
-pnpm run build:mdx:simple-bengali
+pnpm run build:mdx:sb
 ```
 
 Build the ProjectShobdo JSON, CSV, SQL, and XML distributions:

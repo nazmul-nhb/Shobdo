@@ -5,6 +5,7 @@ import fs from "node:fs";
 import fsp from "node:fs/promises";
 import path from "node:path";
 import { estimator } from "nhb-scripts";
+import { isNonEmptyString, isString, isValidArray } from "toolbox-x/guards";
 import { green, MDX_DIR, ROOT_DIR } from "./constants.mjs";
 import { ensureDir, escapeHtml, packMdx } from "./utils.mjs";
 
@@ -12,20 +13,18 @@ const OUTPUT_DIR = path.join(MDX_DIR, "SimpleBengali");
 const SOURCE_FILE = path.join(ROOT_DIR, "data", "BengaliDictionary.json");
 const SOURCE_URL = "https://github.com/MinhasKamal/BengaliDictionary";
 const OUTPUT_NAME = "Simple Bengali Dictionary";
-const FONT_SOURCE = path.join(MDX_DIR, "Shobdo", "TiroBangla-Regular.ttf");
+// const FONT_SOURCE = path.join(MDX_DIR, "Shobdo", "TiroBangla-Regular.ttf");
 const STYLESHEET = "simple-bengali.css";
 const SCRIPT = "simple-bengali.js";
 
 /** @param {unknown} value */
 function nonEmptyStrings(value) {
-	return Array.isArray(value)
-		? value.filter((item) => typeof item === "string" && item.trim())
-		: [];
+	return isValidArray(value) ? value.filter(isNonEmptyString) : [];
 }
 
 /** @param {unknown} value */
 function pronunciation(value) {
-	return typeof value === "string" ? value.trim() : "";
+	return isString(value) ? value.trim() : "";
 }
 
 /**
@@ -55,8 +54,8 @@ function renderPanels(entry) {
 		: "";
 	return [
 		'<div class="simple-tabs" role="tablist" aria-label="Meanings and synonyms">',
-		'<button class="simple-tab is-active" type="button" role="tab" aria-selected="true" data-simple-tab="bn">বাংলা অর্থ ও সমার্থক</button>',
-		'<button class="simple-tab" type="button" role="tab" aria-selected="false" data-simple-tab="en">English meanings &amp; synonyms</button>',
+		'<button class="simple-tab is-active" type="button" role="tab" aria-selected="true" data-simple-tab="bn">বাংলা</button>',
+		'<button class="simple-tab" type="button" role="tab" aria-selected="false" data-simple-tab="en">English</button>',
 		"</div>",
 		'<section class="simple-panel is-active" role="tabpanel" data-simple-panel="bn">',
 		'<h3 class="simple-panel-title">বাংলা অর্থ ও সমার্থক</h3>',
@@ -78,18 +77,19 @@ function renderPanels(entry) {
  */
 function renderEntry(entry, lookupLanguage) {
 	const isBanglaLookup = lookupLanguage === "bn";
-	const headword =
-		typeof entry[lookupLanguage] === "string"
-			? entry[lookupLanguage].trim()
-			: "";
-	const pron = Array.isArray(entry.pron)
+	const headword = isString(entry[lookupLanguage])
+		? entry[lookupLanguage].trim()
+		: "";
+	const pron = isValidArray(entry.pron)
 		? pronunciation(entry.pron[isBanglaLookup ? 1 : 0])
 		: "";
+	const counterPron = isValidArray(entry.pron)
+		? pronunciation(entry.pron[isBanglaLookup ? 0 : 1])
+		: "";
 	const counterpartField = isBanglaLookup ? "en" : "bn";
-	const counterpart =
-		typeof entry[counterpartField] === "string"
-			? entry[counterpartField].trim()
-			: "";
+	const counterpart = isString(entry[counterpartField])
+		? entry[counterpartField].trim()
+		: "";
 	const counterpartLabel = isBanglaLookup ? "English" : "বাংলা";
 	const counterpartLang = isBanglaLookup ? "en" : "bn";
 	return [
@@ -98,14 +98,14 @@ function renderEntry(entry, lookupLanguage) {
 		'<article class="simple-entry" style="--simple-scale: 1">',
 		'<header class="simple-header"><div class="simple-heading">',
 		`<h1 class="simple-word" lang="${lookupLanguage}">${escapeHtml(headword)}</h1>`,
-		pron ? `<span class="simple-pron">${escapeHtml(pron)}</span>` : "",
+		pron ? `<span class="simple-pron">/${escapeHtml(pron)}/</span>` : "",
 		"</div>",
 		'<div class="simple-actions" aria-label="Font size">',
 		'<button class="simple-btn" type="button" data-simple-font="down" title="Smaller text">A−</button>',
 		'<button class="simple-btn" type="button" data-simple-font="up" title="Larger text">A+</button>',
 		"</div></header>",
 		counterpart
-			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b></p>`
+			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b> ${pron ? `<span class="simple-pron">/${escapeHtml(counterPron)}/</span>` : ""}</p>`
 			: "",
 		renderPanels(entry),
 		"</article>",
@@ -122,10 +122,9 @@ async function writeSource(dictionary) {
 	let count = 0;
 	for (const entry of dictionary) {
 		for (const lookupLanguage of ["bn", "en"]) {
-			const headword =
-				typeof entry[lookupLanguage] === "string"
-					? entry[lookupLanguage].trim().replace(/[\r\n]+/g, " ")
-					: "";
+			const headword = isString(entry[lookupLanguage])
+				? entry[lookupLanguage].trim().replace(/[\r\n]+/g, " ")
+				: "";
 			if (!headword) continue;
 			const html = renderEntry(entry, lookupLanguage);
 			if (!stream.write(`${headword}\n${html}\n</>\n`))
@@ -143,10 +142,10 @@ async function writeSource(dictionary) {
 await ensureDir(OUTPUT_DIR);
 const source = (await fsp.readFile(SOURCE_FILE, "utf8")).replace(/^\uFEFF/, "");
 const dictionary = JSON.parse(source);
-await fsp.copyFile(
-	FONT_SOURCE,
-	path.join(OUTPUT_DIR, "TiroBangla-Regular.ttf"),
-);
+// await fsp.copyFile(
+// 	FONT_SOURCE,
+// 	path.join(OUTPUT_DIR, "TiroBangla-Regular.ttf"),
+// );
 await fsp.writeFile(
 	path.join(OUTPUT_DIR, `${OUTPUT_NAME} title.html`),
 	`${OUTPUT_NAME}\n`,

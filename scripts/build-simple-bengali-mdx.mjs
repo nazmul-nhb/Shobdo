@@ -162,7 +162,9 @@ const { txtPath, count } = await estimator(
 	writeSource(dictionary),
 	green.toANSI("Generating Simple Bengali dictionary source"),
 );
+
 green.log(`✓ Generated ${txtPath} with ${count} lookup entries.`);
+
 await estimator(
 	packMdx(
 		`SimpleBengali/${OUTPUT_NAME}.mdx`,

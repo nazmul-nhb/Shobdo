@@ -1,5 +1,5 @@
 // @ts-check
-import "./index.d.ts";
+/// <reference path="./index.d.ts" />
 
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -9,6 +9,7 @@ import { ROOT_DIR } from "./constants.mjs";
 import { buildUrls } from "./utils.mjs";
 
 const STATE_FILE = path.join(ROOT_DIR, "data/bdlexicon-node-state.json");
+// const ENTRIES_FILE = path.join(ROOT_DIR, "data/bdlexicon-entries.json");
 
 /**
  *
@@ -38,8 +39,12 @@ const state = JSON.parse(await readFile(STATE_FILE, "utf8"));
 
 const keys = Object.keys(state);
 
-console.log(keys.map((key) => ({ [key]: state[key].length })));
+console.log(
+	keys.map((key) => ({
+		[key]: Array.isArray(state[key]) ? state[key].length : state[key],
+	})),
+);
 
-// const entries = await readExistingEntries();
+// const entries = JSON.parse(await readFile(ENTRIES_FILE, "utf8"));
 
 // console.log(entries.length);

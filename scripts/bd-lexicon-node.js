@@ -276,6 +276,9 @@ async function readExistingEntries() {
 		const entries = JSON.parse(await readFile(ENTRIES_FILE, "utf8"));
 		if (!Array.isArray(entries))
 			throw new Error(`${ENTRIES_FILE} must contain a JSON array`);
+
+		// console.dir(entries.length);
+
 		return entries;
 	} catch (error) {
 		if (error.code === "ENOENT") return [];

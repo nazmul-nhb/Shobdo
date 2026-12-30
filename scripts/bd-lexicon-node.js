@@ -1,4 +1,4 @@
-import { open, readFile, rename, writeFile } from "node:fs/promises";
+import { copyFile, open, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { green, red } from "./constants.mjs";
@@ -22,18 +22,18 @@ const CONFIRMED_VISITED_PREFIXES = new Set([
 ]);
 const WORD_WRITE_BATCH = 100;
 const ENTRY_WRITE_BATCH = 50;
-const CONCURRENCY = positiveInt(process.env.BDLEXICON_CONCURRENCY, 3);
-const DELAY_MS = positiveInt(process.env.BDLEXICON_DELAY_MS, 150);
-const MAX_RETRIES = positiveInt(process.env.BDLEXICON_MAX_RETRIES, 5);
+const CONCURRENCY = 10;
+const DELAY_MS = 150;
+const MAX_RETRIES = 5;
 
 const characters = Array.from({ length: 0x80 }, (_, i) =>
 	String.fromCodePoint(0x0980 + i),
 );
 
-function positiveInt(value, fallback) {
-	const number = Number(value);
-	return Number.isInteger(number) && number > 0 ? number : fallback;
-}
+// function positiveInt(value, fallback) {
+// 	const number = Number(value);
+// 	return Number.isInteger(number) && number > 0 ? number : fallback;
+// }
 
 function sleep(ms) {
 	return new Promise((resolve) => setTimeout(resolve, ms));
@@ -292,7 +292,9 @@ async function initializeEntriesFile() {
 }
 
 async function appendJsonBatch(batch) {
-	const file = await open(ENTRIES_FILE, "a+");
+	const temporary = `${ENTRIES_FILE}.tmp`;
+	await copyFile(ENTRIES_FILE, temporary);
+	const file = await open(temporary, "r+");
 	try {
 		const stat = await file.stat();
 		if (stat.size === 0) {
@@ -317,6 +319,7 @@ async function appendJsonBatch(batch) {
 	} finally {
 		await file.close();
 	}
+	await rename(temporary, ENTRIES_FILE);
 }
 
 async function fetchEntries(words, state) {
@@ -325,15 +328,22 @@ async function fetchEntries(words, state) {
 	const completedWords = new Set(
 		entries.map((entry) => entry?.word).filter(Boolean),
 	);
-	const seedWords = new Set(state.seedWords);
-	const targets = words.filter(
-		(word) => !seedWords.has(word) && !completedWords.has(word),
-	);
+	// The seed list only prevents duplicate word_list discovery. Every word in
+	// that list still needs a get_one entry unless it is already in the JSON.
+	const targets = words.filter((word) => !completedWords.has(word));
 	const buffered = [];
 	let savedThisRun = 0;
-	const failedEntries = new Set(state.failedEntries ?? []);
+	const targetSet = new Set(targets);
+	const failedEntries = new Set(
+		(state.failedEntries ?? []).filter((word) => targetSet.has(word)),
+	);
+	state.entryPhase = "fetching";
+	state.entryTargetCount = targets.length;
+	state.entrySavedCount = completedWords.size;
+	state.entryStartedAt ??= new Date().toISOString();
+	await saveState(state);
 	green.log(
-		`[ENTRIES] Starting: ${targets.length} new words (seed words and saved entries skipped); output: ${ENTRIES_FILE}`,
+		`[ENTRIES] Starting: ${targets.length} words missing from saved entries; output: ${ENTRIES_FILE}`,
 	);
 
 	for (let i = 0; i < targets.length; i += CONCURRENCY) {
@@ -360,15 +370,24 @@ async function fetchEntries(words, state) {
 				red.log(`[ENTRY ERROR] ${batch[j]}: ${result.reason}`);
 			}
 		}
-		if (buffered.length >= ENTRY_WRITE_BATCH) {
-			await appendJsonBatch(buffered.splice(0, buffered.length));
+		while (buffered.length >= ENTRY_WRITE_BATCH) {
+			const toWrite = buffered.splice(0, ENTRY_WRITE_BATCH);
+			await appendJsonBatch(toWrite);
+			state.entrySavedCount += toWrite.length;
 			state.failedEntries = [...failedEntries];
 			await saveState(state);
 		}
 		await sleep(DELAY_MS);
 	}
-	if (buffered.length) await appendJsonBatch(buffered);
+	if (buffered.length) {
+		await appendJsonBatch(buffered);
+		state.entrySavedCount += buffered.length;
+		buffered.length = 0;
+	}
 	state.failedEntries = [...failedEntries];
+	state.entryPhase =
+		failedEntries.size > 0 ? "complete-with-errors" : "complete";
+	state.entryFinishedAt = new Date().toISOString();
 	await saveState(state);
 	green.log(
 		`[ENTRIES] New entries saved: ${savedThisRun}; failures recorded: ${failedEntries.size}`,

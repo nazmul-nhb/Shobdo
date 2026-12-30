@@ -25,4 +25,15 @@ declare global {
 		en_syns: string[];
 		sents: string[];
 	}
+
+	interface WikiDictionaryEntry {
+		en: string;
+		bn: string;
+		pos: string;
+		def: string;
+		source: string;
+		license: string;
+		romanised: string;
+		[key: string]: unknown;
+	}
 }

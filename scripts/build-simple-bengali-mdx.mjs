@@ -24,7 +24,7 @@ function nonEmptyStrings(value) {
 
 /** @param {unknown} value */
 function pronunciation(value) {
-	return isString(value) ? `/${value.trim()}/` : "";
+	return isString(value) && value.trim().length > 0 ? `/${value.trim()}/` : "";
 }
 
 /**
@@ -59,11 +59,11 @@ function renderPanels(entry) {
 		"</div>",
 		'<section class="simple-panel is-active" role="tabpanel" data-simple-panel="bn">',
 		'<h3 class="simple-panel-title">বাংলা অর্থ ও সমার্থক</h3>',
-		renderSynonyms(entry.bn_syns, "বাংলা অর্থ বা সমার্থক শব্দ দেওয়া নেই।"),
+		renderSynonyms(entry.bn_syns, "বাংলা অর্থ বা সমার্থক শব্দ পাওয়া যায় নি!"),
 		"</section>",
 		'<section class="simple-panel" role="tabpanel" data-simple-panel="en" hidden>',
 		'<h3 class="simple-panel-title">English meanings &amp; synonyms</h3>',
-		renderSynonyms(entry.en_syns, "No English meanings or synonyms available."),
+		renderSynonyms(entry.en_syns, "No English meanings or synonyms not found!"),
 		examples,
 		"</section>",
 	].join("");
@@ -107,7 +107,7 @@ function renderEntry(entry, lookupLanguage) {
 		'<button class="simple-btn" type="button" data-simple-font="up" title="Larger text">A+</button>',
 		"</div></header>",
 		counterpart
-			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b> ${pron ? `<span class="simple-pron">${isBanglaLookup ? escapeHtml(counterPron) : escapeHtml(counterPron).toLowerCase()}</span>` : ""}</p>`
+			? `<p class="simple-counterpart"><span>${counterpartLabel}</span><b lang="${counterpartLang}">${escapeHtml(counterpart)}</b> ${counterPron ? `<span class="simple-pron">${isBanglaLookup ? escapeHtml(counterPron) : escapeHtml(counterPron).toLowerCase()}</span>` : ""}</p>`
 			: "",
 		renderPanels(entry),
 		"</article>",

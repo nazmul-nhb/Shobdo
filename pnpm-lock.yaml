@@ -14,9 +14,6 @@ importers:
       better-sqlite3:
         specifier: ^13.2.0
         version: 13.2.0
-      bn-en-dictionary:
-        specifier: ^1.0.2
-        version: 1.0.2
       nhb-scripts:
         specifier: ^1.9.2
         version: 1.9.2
@@ -142,9 +139,6 @@ packages:
   better-sqlite3@13.2.0:
     resolution: {integrity: sha512-Z8Q/9x/uNyKxA1v4FNodyItRVRw1TeKBrmj32JhxhR0ceNcBY+wMobt/Bv7M7TzwPAXjnZRtNaEsATnUZSKWZQ==}
     engines: {node: '>=22'}
-
-  bn-en-dictionary@1.0.2:
-    resolution: {integrity: sha512-DWdDNO9NbMDLaLuMZWHQW6e4m0OFgWh+cs0EpgTFgEli7rsMrHrX3ev/NPf03JUAnX+UcvsFkhZmgeAw4Nu2aw==}
 
   brace-expansion@5.1.6:
     resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
@@ -535,8 +529,6 @@ snapshots:
   better-sqlite3@13.2.0:
     dependencies:
       node-addon-api: 8.9.2
-
-  bn-en-dictionary@1.0.2: {}
 
   brace-expansion@5.1.6:
     dependencies:

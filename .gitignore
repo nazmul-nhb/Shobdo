@@ -14,3 +14,4 @@ Thumbs.db
 # because this repository serves as a dataset distribution point.
 
 .estimator
+__test.ts

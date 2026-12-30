@@ -76,7 +76,7 @@ function renderSynonymTabs(sense) {
 		`<h3 class="bd-panel-title">সমার্থক শব্দ</h3>${renderChips(sense.synonyms, "সমার্থক শব্দ পাওয়া যায় নি!")}`,
 		"</section>",
 		'<section class="bd-synonym-panel" role="tabpanel" data-bd-syn-panel="en" hidden>',
-		`<h3 class="bd-panel-title">English Synonyms</h3>${renderChips(sense.translations, "No English translations found.")}`,
+		`<h3 class="bd-panel-title">Synonyms</h3>${renderChips(sense.translations, "No English synonyms found.")}`,
 		"</section>",
 		"</section>",
 	].join("");

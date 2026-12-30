@@ -2,7 +2,7 @@
 
 ![Project Shobdo Banner](assets/banner.png)
 
-This repository brings together Bengali dictionary data and offline MDict editions. It currently includes the ProjectShobdo lexical corpus and three Bangla Academy dictionaries distributed through Accessible Dictionary. More Bengali dictionary collections may be added over time.
+This repository brings together Bengali dictionary data and offline MDict editions. It currently includes the ProjectShobdo lexical corpus, the BD Lexicon corpus, and three Bangla Academy dictionaries distributed through Accessible Dictionary. More Bengali dictionary collections may be added over time.
 
 > [!NOTE]
 > This repository is an actively developed fork of [ProjectShobdo](https://inanxr.github.io/ProjectShobdo/), maintained by **Nazmul Hassan**.
@@ -43,6 +43,16 @@ These dictionaries share `academy.css` and `SolaimanLipi.ttf` in `dist/mdx/Bangl
 
 The dictionary uses the shared `simple-bengali.css`, `simple-bengali.js`, and `TiroBangla-Regular.ttf` files in `dist/mdx/SimpleBengali/`.
 
+### BD Lexicon
+
+[`data/bdlexicon-entries.json`](data/bdlexicon-entries.json) contains Bengali headwords with frequency, year introduced, and senses grouped by part of speech. Each sense can include a Bengali meaning, examples, synonyms, and English translations. The source corpus is the [bdLexicon corpus](https://corpus.bangla.gov.bd/corpus/bd-lexicon).
+
+| Dictionary | MDict file |
+| --- | --- |
+| Bengali | [`dist/mdx/BDLexicon/BD Lexicon Bangla Dictionary.mdx`](dist/mdx/BDLexicon/BD%20Lexicon%20Bangla%20Dictionary.mdx) |
+
+The entry view uses its own `bd-lexicon.css` and `bd-lexicon.js`. A single-sense entry shows its meaning directly; multiple senses get underlined tabs labeled by sense number and part of speech. Each sense contains its meaning, Bangla and English synonym tabs, and briefly animated collapsible examples. Positive frequency has a badge, and the year introduced appears when present. Keep those two assets and `TiroBangla-Regular.ttf` beside the MDX.
+
 ## Building
 
 ### Requirements
@@ -74,6 +84,12 @@ Build the Simple Bengali dictionary from `data/BengaliDictionary.json`:
 
 ```bash
 pnpm run build:mdx:sb
+```
+
+Build the BD Lexicon dictionary from `data/bdlexicon-entries.json`:
+
+```bash
+pnpm run build:mdx:bl
 ```
 
 Build the ProjectShobdo JSON, CSV, SQL, and XML distributions:

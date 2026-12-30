@@ -32,7 +32,7 @@ const characters = Array.from({ length: 0x80 }, (_, i) =>
 
 // function positiveInt(value, fallback) {
 // 	const number = Number(value);
-// 	return Number.isInteger(number) && number > 0 ? number : fallback;
+// 	return isPositiveInteger(number) ? number : fallback;
 // }
 
 function sleep(ms) {

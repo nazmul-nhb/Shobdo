@@ -1,0 +1,297 @@
+@font-face {
+	font-family: "TiroBangla";
+	src: url("TiroBangla-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+:root {
+	--bd-bg: #ffffff;
+	--bd-surface: #f8fafc;
+	--bd-surface-alt: #f1f5f9;
+	--bd-border: #e2e8f0;
+	--bd-text: #0f172a;
+	--bd-muted: #475569;
+	--bd-accent: #0f766e;
+	--bd-accent-soft: #ccfbf1;
+	--bd-accent-text: #115e59;
+	--bd-en-bg: #eff6ff;
+	--bd-en-border: #bfdbfe;
+	--bd-en-text: #1e40af;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bd-bg: #0f172a;
+		--bd-surface: #1e293b;
+		--bd-surface-alt: #334155;
+		--bd-border: #334155;
+		--bd-text: #f1f5f9;
+		--bd-muted: #94a3b8;
+		--bd-accent: #2dd4bf;
+		--bd-accent-soft: #134e4a;
+		--bd-accent-text: #99f6e4;
+		--bd-en-bg: #172554;
+		--bd-en-border: #1e40af;
+		--bd-en-text: #bfdbfe;
+	}
+}
+
+.bd-entry {
+	box-sizing: border-box;
+	max-width: 780px;
+	margin: 8px 0;
+	padding: 18px 20px;
+	border: 1px solid var(--bd-border);
+	border-radius: 12px;
+	background: var(--bd-bg);
+	color: var(--bd-text);
+	font-family:
+		"TiroBangla", "Noto Sans Bengali", "Hind Siliguri", "SolaimanLipi",
+		"Kalpurush", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	font-size: calc(15px * var(--bd-scale, 1));
+	line-height: 1.65;
+}
+
+.bd-header,
+.bd-heading,
+.bd-actions,
+.bd-metadata {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.bd-header {
+	justify-content: space-between;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--bd-border);
+}
+
+.bd-word {
+	margin: 0;
+	color: var(--bd-text);
+	font-size: 1.65em;
+	font-weight: 700;
+}
+
+.bd-button {
+	appearance: none;
+	border: 1px solid var(--bd-border);
+	border-radius: 7px;
+	background: var(--bd-surface);
+	color: var(--bd-muted);
+	font: inherit;
+	font-size: 0.88em;
+	font-weight: 600;
+	padding: 5px 10px;
+	cursor: pointer;
+}
+
+.bd-button:hover,
+.bd-button:focus-visible {
+	background: var(--bd-surface-alt);
+	color: var(--bd-text);
+}
+
+.bd-metadata {
+	margin-top: 12px;
+}
+
+.bd-frequency,
+.bd-year {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	padding: 5px 10px;
+	border: 1px solid var(--bd-border);
+	border-radius: 7px;
+	background: var(--bd-surface);
+	color: var(--bd-muted);
+	font-size: 0.82em;
+}
+
+.bd-frequency-icon {
+	color: var(--bd-accent);
+	font-size: 1.1em;
+	letter-spacing: -2px;
+}
+
+.bd-frequency b,
+.bd-year b {
+	color: var(--bd-text);
+	font-variant-numeric: tabular-nums;
+}
+
+.bd-panel-title {
+	margin: 0 0 9px;
+	color: var(--bd-accent);
+	font-size: 0.98em;
+}
+
+.bd-meaning {
+	margin: 0 0 14px;
+	padding: 2px 0;
+	color: var(--bd-text);
+	font-size: 1.08em;
+}
+
+.bd-sense-tabs,
+.bd-synonym-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 12px 0 10px;
+	padding-bottom: 1px;
+	border-bottom: 1px solid var(--bd-border);
+}
+
+.bd-sense-tabs {
+	flex-wrap: nowrap;
+	overflow-x: auto;
+}
+
+.bd-sense-tab,
+.bd-synonym-tab {
+	appearance: none;
+	flex: 0 0 auto;
+	margin-bottom: -1px;
+	padding: 7px 3px;
+	border: 0;
+	border-bottom: 2px solid transparent;
+	border-radius: 0;
+	background: transparent;
+	color: var(--bd-muted);
+	font: inherit;
+	font-size: 0.9em;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.bd-sense-tab:hover,
+.bd-synonym-tab:hover,
+.bd-sense-tab:focus-visible,
+.bd-synonym-tab:focus-visible {
+	color: var(--bd-text);
+}
+
+.bd-sense-tab.is-active,
+.bd-synonym-tab.is-active {
+	border-bottom-color: var(--bd-accent);
+	color: var(--bd-accent-text);
+}
+
+.bd-synonym-tabs {
+	gap: 12px;
+	margin-top: 14px;
+}
+
+.bd-sense-panel[hidden],
+.bd-synonym-panel[hidden] {
+	display: none;
+}
+
+.bd-synonym-panel {
+	padding: 2px 0;
+}
+
+.bd-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bd-chips li {
+	padding: 5px 10px;
+	border: 1px solid var(--bd-border);
+	border-radius: 7px;
+	background: var(--bd-bg);
+}
+
+.bd-list-title {
+	margin: 0 0 7px;
+	color: var(--bd-muted);
+	font-size: 0.84em;
+}
+
+.bd-empty {
+	margin: 0;
+	padding: 8px 10px;
+	border-radius: 7px;
+	background: var(--bd-surface-alt);
+	color: var(--bd-muted);
+}
+
+.bd-meaning.bd-empty {
+	padding: 0;
+	background: transparent;
+}
+
+.bd-section {
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid var(--bd-border);
+}
+
+.bd-section-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.bd-section-header h3 {
+	margin: 0;
+	color: var(--bd-accent);
+	font-size: 0.95em;
+	font-weight: 700;
+}
+
+.bd-toggle {
+	appearance: none;
+	padding: 2px 6px;
+	border: 0;
+	border-radius: 4px;
+	background: transparent;
+	color: var(--bd-muted);
+	font: inherit;
+	font-size: 0.78em;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.bd-toggle:hover {
+	background: var(--bd-surface-alt);
+	color: var(--bd-text);
+}
+
+.bd-section-body {
+	height: auto;
+	overflow: hidden;
+	opacity: 1;
+	transition: height 0.16s ease, opacity 0.16s ease;
+}
+
+.bd-section.is-collapsed .bd-section-body {
+	height: 0;
+	opacity: 0;
+}
+
+.bd-section-body ol {
+	margin: 0;
+	padding-left: 22px;
+}
+
+.bd-section-body li {
+	margin-bottom: 8px;
+	padding: 8px 11px;
+	border-left: 3px solid var(--bd-en-border);
+	border-radius: 0 7px 7px 0;
+	background: var(--bd-en-bg);
+}

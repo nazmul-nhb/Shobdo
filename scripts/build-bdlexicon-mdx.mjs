@@ -5,6 +5,7 @@ import fs from "node:fs";
 import fsp from "node:fs/promises";
 import path from "node:path";
 import { estimator } from "nhb-scripts";
+import { normalizeNumber } from "toolbox-x";
 import { isPositiveInteger, isString, isValidObject } from "toolbox-x/guards";
 import { green, MDX_DIR, ROOT_DIR } from "./constants.mjs";
 import { ensureDir, escapeHtml, packMdx } from "./utils.mjs";
@@ -55,7 +56,9 @@ function getSenses(entry) {
  */
 function renderChips(value, emptyLabel) {
 	const items = strings(value);
+
 	if (!items.length) return `<p class="bd-empty">${emptyLabel}</p>`;
+
 	return `<ul class="bd-chips">${items
 		.map((item) => `<li>${escapeHtml(item)}</li>`)
 		.join("")}</ul>`;
@@ -128,8 +131,8 @@ function renderSenseContentGroup(senses) {
 /** @param {Record<string, any>} entry */
 function renderEntry(entry) {
 	const word = isString(entry.word) ? entry.word.trim() : "";
-	const frequency = Number(entry.frequency);
-	const year = Number(entry.year_introduced);
+	const frequency = normalizeNumber(entry.frequency);
+	const year = normalizeNumber(entry.year_introduced);
 	const metadata = [];
 
 	if (isPositiveInteger(frequency)) {
@@ -140,7 +143,7 @@ function renderEntry(entry) {
 
 	if (isPositiveInteger(year)) {
 		metadata.push(
-			`<span class="bd-year"><span>Year introduced:?</span><b>${year}</b></span>`,
+			`<span class="bd-year"><span class="bd-year-icon" aria-hidden="true"></span><span>Year introduced:</span><b>${year}</b></span>`,
 		);
 	}
 

@@ -78,6 +78,8 @@ export async function packMdx(
 		],
 		{ maxBuffer: 10 * 1024 * 1024 },
 	);
+
+	await fsp.rm(txtPath);
 }
 
 /**

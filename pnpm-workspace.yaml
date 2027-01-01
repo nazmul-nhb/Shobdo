@@ -1,2 +1,8 @@
 allowBuilds:
   better-sqlite3: false
+
+minimumReleaseAge: 90
+
+minimumReleaseAgeExclude:
+  - "toolbox-x"
+  - "nhb-scripts"

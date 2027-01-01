@@ -23,7 +23,7 @@ The ProjectShobdo corpus is maintained in [`data/dictionary.json`](data/dictiona
 
 ### Bangla Academy dictionaries
 
-The Bangla Academy collection was gathered from [Accessible Dictionary](https://accessibledictionary.gov.bd/), which presents three Bangla Academy dictionaries. The site is a YPSA ICT and Resource Center on Disability (IRCD) project supported by a2i. The collected word entries are in `data/scraped/` as JSON, with both plain-text `definition` and source `html` fields.
+The Bangla Academy collection was gathered from [Accessible Dictionary](https://accessibledictionary.gov.bd/), which presents three Bangla Academy dictionaries. The site is a YPSA ICT and Resource Center on Disability (IRCD) project supported by a2i. The collected word entries are in `data/scraped/` as JSON, with both plain-text `definition` and source `html` fields. The MDX builder combines numbered homonyms into sense tabs and adds MDict links for comma-separated headword variants. Keep `academy.css`, `academy.js`, and `SolaimanLipi.ttf` beside the MDX files.
 
 | Dictionary | MDict file |
 | --- | --- |

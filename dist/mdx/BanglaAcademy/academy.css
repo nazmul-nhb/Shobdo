@@ -81,3 +81,57 @@
 	display: block;
 	margin-bottom: 0.35em;
 }
+
+.ba-group .ba-sense-tabs {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 16px;
+	margin: 0 0 12px;
+	border-bottom: 1px solid var(--academy-border);
+	overflow-x: auto;
+}
+
+.ba-group-title {
+	display: block;
+	margin: 0 0 10px;
+	padding: 0 0 10px;
+	border-bottom: 1px solid var(--academy-border);
+	color: var(--academy-accent);
+	font-size: 1.35em;
+	font-weight: 700;
+	line-height: 1.3;
+}
+
+.ba-group .ba-sense-tab {
+	appearance: none;
+	flex: 0 0 auto;
+	margin-bottom: -1px;
+	padding: 7px 4px;
+	border: 0;
+	border-bottom: 2px solid transparent;
+	border-radius: 0;
+	background: transparent;
+	color: var(--academy-muted);
+	font: inherit;
+	font-size: 0.95em;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.ba-group .ba-sense-tab:hover,
+.ba-group .ba-sense-tab:focus-visible {
+	color: var(--academy-text);
+}
+
+.ba-group .ba-sense-tab.is-active {
+	border-bottom-color: var(--academy-accent);
+	color: var(--academy-accent);
+}
+
+.ba-group .ba-sense-panel[hidden] {
+	display: none;
+}
+
+.ba-group .ba-sense-panel {
+	padding: 2px 0;
+}

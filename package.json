@@ -1,10 +1,11 @@
 {
   "name": "project-shobdo",
-  "version": "3.6.1",
+  "version": "3.7.0",
   "description": "An openly released Bengali lexical corpus providing structured data for language preservation, linguistic research, and NLP development.",
   "main": "scripts/index.mjs",
   "type": "module",
   "scripts": {
+    "crawl:bn-lib": "node scripts/bn-library.crawler.mjs",
     "build:mdx": "node scripts/build-mdx.mjs",
     "build:mdx:ba": "node scripts/build-ba-mdx.mjs",
     "build:mdx:bl": "node scripts/build-bdlexicon-mdx.mjs",
@@ -32,5 +33,8 @@
     "better-sqlite3": "^13.2.0",
     "nhb-scripts": "^1.9.2",
     "toolbox-x": "^2.10.1"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
   }
 }

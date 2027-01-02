@@ -8,6 +8,7 @@ import { isObjectWithProperties, isValidArray } from "toolbox-x/guards";
 import { bnLibAlphabet, green, ROOT_DIR, red } from "./constants.mjs";
 
 const OUTPUT_PATH = path.join(ROOT_DIR, "data", "bn-lib-entries.json");
+const STATE_PATH = path.join(ROOT_DIR, "data", "bn-lib-crawler-state.json");
 const BASE_URL = "https://www.ebanglalibrary.com";
 const DICTIONARY_URL = `${BASE_URL}/category/বাংলা-ডিকশনারি/বাংলা-অভিধান`;
 const ENTRY_SELECTOR = ".entry-content.entry-content-single";
@@ -18,6 +19,7 @@ const MAX_RETRIES = 4;
 
 /** @typedef {{ word: string, text: string, html: string }} DictionaryEntry */
 /** @typedef {{ url: string, word: string }} EntryLink */
+/** @typedef {{ completedUrls: string[], failedUrls: string[], totalUrls: number, phase: string, updatedAt: string }} CrawlerState */
 
 /** @param {number} ms */
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -194,6 +196,51 @@ async function saveEntries(entries) {
 	await rename(temporaryPath, OUTPUT_PATH);
 }
 
+/** @returns {Promise<CrawlerState>} */
+async function loadState() {
+	try {
+		const raw = /** @type {unknown} */ (
+			JSON.parse(await readFile(STATE_PATH, "utf8"))
+		);
+		if (!raw || typeof raw !== "object") throw new Error("invalid state shape");
+		const state = /** @type {Partial<CrawlerState>} */ (raw);
+		return {
+			completedUrls: Array.isArray(state.completedUrls)
+				? state.completedUrls
+				: [],
+			failedUrls: Array.isArray(state.failedUrls) ? state.failedUrls : [],
+			totalUrls: typeof state.totalUrls === "number" ? state.totalUrls : 0,
+			phase: typeof state.phase === "string" ? state.phase : "indexing",
+			updatedAt:
+				typeof state.updatedAt === "string"
+					? state.updatedAt
+					: new Date(0).toISOString(),
+		};
+	} catch (error) {
+		if (
+			isObjectWithProperties(error, { code: (value) => value === "ENOENT" })
+		) {
+			return {
+				completedUrls: [],
+				failedUrls: [],
+				totalUrls: 0,
+				phase: "indexing",
+				updatedAt: new Date(0).toISOString(),
+			};
+		}
+		throw error;
+	}
+}
+
+/** @param {CrawlerState} state */
+async function saveState(state) {
+	await mkdir(path.dirname(STATE_PATH), { recursive: true });
+	state.updatedAt = new Date().toISOString();
+	const temporaryPath = `${STATE_PATH}.tmp`;
+	await writeFile(temporaryPath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
+	await rename(temporaryPath, STATE_PATH);
+}
+
 /** @returns {Promise<EntryLink[]>} */
 async function discoverEntries() {
 	/** @type {EntryLink[]} */ const links = [];
@@ -225,6 +272,7 @@ async function discoverEntries() {
 async function main() {
 	const entries = await loadExistingEntries();
 	const links = await discoverEntries();
+	const state = await loadState();
 
 	const savedWordCounts = new Map();
 
@@ -233,11 +281,23 @@ async function main() {
 
 	const seenWordCounts = new Map();
 
-	const pending = links.filter(({ word }) => {
+	const completedUrls = new Set(state.completedUrls);
+	const pending = links.filter(({ word, url }) => {
 		const occurrence = (seenWordCounts.get(word) ?? 0) + 1;
 		seenWordCounts.set(word, occurrence);
-		return occurrence > (savedWordCounts.get(word) ?? 0);
+		if (occurrence <= (savedWordCounts.get(word) ?? 0)) completedUrls.add(url);
+		return !completedUrls.has(url);
 	});
+	state.completedUrls = [...completedUrls];
+	state.failedUrls = state.failedUrls.filter((url) => !completedUrls.has(url));
+	state.totalUrls = links.length;
+	state.phase = pending.length ? "fetching-missing" : "complete";
+	await saveState(state);
+	let stateSaveChain = Promise.resolve();
+	const checkpointState = () => {
+		stateSaveChain = stateSaveChain.then(() => saveState(state));
+		return stateSaveChain;
+	};
 
 	green.log(
 		`[START] ${entries.length} saved; ${pending.length} entry page(s) queued`,
@@ -249,48 +309,80 @@ async function main() {
 	let failed = 0;
 	const startedAt = Date.now();
 	let saveChain = Promise.resolve();
-	const workers = Array.from(
-		{ length: Math.min(CONCURRENCY, pending.length) },
-		async () => {
-			while (true) {
-				const index = cursor++;
-				if (index >= pending.length) return;
-				const link = pending[index];
-				try {
-					const entry = parseEntry(await fetchHtml(link.url), link.word);
-					if (entry) {
-						entries.push(entry);
-						savedSinceCheckpoint += 1;
+	const runWorkers = async () => {
+		const workers = Array.from(
+			{ length: Math.min(CONCURRENCY, pending.length) },
+			async () => {
+				while (true) {
+					const index = cursor++;
+					if (index >= pending.length) return;
+					const link = pending[index];
+					try {
+						const entry = parseEntry(await fetchHtml(link.url), link.word);
+						if (entry) {
+							entries.push(entry);
+							completedUrls.add(link.url);
+							state.completedUrls = [...completedUrls];
+							state.failedUrls = state.failedUrls.filter(
+								(url) => url !== link.url,
+							);
+							savedSinceCheckpoint += 1;
+						} else {
+							failed += 1;
+							if (!state.failedUrls.includes(link.url))
+								state.failedUrls.push(link.url);
+							red.log(
+								`[EMPTY ENTRY] ${link.url}; dictionary content was empty or missing`,
+							);
+						}
+					} catch (error) {
+						failed += 1;
+						if (!state.failedUrls.includes(link.url))
+							state.failedUrls.push(link.url);
+						red.log(
+							`[FAILED] ${link.url}: ${error instanceof Error ? error.message : String(error)}`,
+						);
 					}
-				} catch (error) {
-					failed += 1;
-					red.log(
-						`[FAILED] ${link.url}: ${error instanceof Error ? error.message : String(error)}`,
-					);
+					processed += 1;
+					if (savedSinceCheckpoint >= WRITE_BATCH_SIZE) {
+						savedSinceCheckpoint = 0;
+						saveChain = saveChain.then(() => saveEntries(entries));
+						await saveChain;
+					}
+					if (
+						processed % WRITE_BATCH_SIZE === 0 ||
+						processed === pending.length
+					) {
+						state.completedUrls = [...completedUrls];
+						state.phase =
+							processed === pending.length ? "complete" : "fetching-missing";
+						await checkpointState();
+					}
+					if (processed % 50 === 0 || processed === pending.length) {
+						const rate = processed / ((Date.now() - startedAt) / 1000 || 1);
+						const remaining = Math.ceil((pending.length - processed) / rate);
+						green.log(
+							`[PROGRESS] ${processed}/${pending.length}; ${entries.length} saved; ${failed} failed; ETA ${Math.floor(remaining / 3600)}h ${Math.floor((remaining % 3600) / 60)}m`,
+						);
+					}
 				}
-				processed += 1;
-				if (savedSinceCheckpoint >= WRITE_BATCH_SIZE) {
-					savedSinceCheckpoint = 0;
-					saveChain = saveChain.then(() => saveEntries(entries));
-					await saveChain;
-				}
-				if (processed % 50 === 0 || processed === pending.length) {
-					const rate = processed / ((Date.now() - startedAt) / 1000 || 1);
-					const remaining = Math.ceil((pending.length - processed) / rate);
-					green.log(
-						`[PROGRESS] ${processed}/${pending.length}; ${entries.length} saved; ${failed} failed; ETA ${Math.floor(remaining / 3600)}h ${Math.floor((remaining % 3600) / 60)}m`,
-					);
-				}
-			}
-		},
+			},
+		);
+		await Promise.all(workers);
+		if (savedSinceCheckpoint > 0 || entries.length > 0) {
+			saveChain = saveChain.then(() => saveEntries(entries));
+			await saveChain;
+		}
+	};
+	await estimator(
+		runWorkers(),
+		green.toANSI(`[PROGRESS] Fetching ${pending.length} missing entries`),
 	);
-	await Promise.all(workers);
-	if (savedSinceCheckpoint > 0 || entries.length > 0) {
-		saveChain = saveChain.then(() => saveEntries(entries));
-		await saveChain;
-	}
+	state.completedUrls = [...completedUrls];
+	state.phase = state.failedUrls.length ? "complete-with-errors" : "complete";
+	await checkpointState();
 	green.log(
-		`[DONE] ${entries.length} entries saved to ${OUTPUT_PATH}; ${failed} failed`,
+		`[DONE] ${entries.length} entries saved to ${OUTPUT_PATH}; ${failed} failed; ${state.failedUrls.length} URL(s) remain retryable`,
 	);
 }
 

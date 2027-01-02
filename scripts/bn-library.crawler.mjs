@@ -374,13 +374,17 @@ async function main() {
 			await saveChain;
 		}
 	};
+
 	await estimator(
 		runWorkers(),
 		green.toANSI(`[PROGRESS] Fetching ${pending.length} missing entries`),
 	);
+
 	state.completedUrls = [...completedUrls];
 	state.phase = state.failedUrls.length ? "complete-with-errors" : "complete";
+
 	await checkpointState();
+
 	green.log(
 		`[DONE] ${entries.length} entries saved to ${OUTPUT_PATH}; ${failed} failed; ${state.failedUrls.length} URL(s) remain retryable`,
 	);
